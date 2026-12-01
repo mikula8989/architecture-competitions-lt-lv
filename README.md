@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-11-30**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-28 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-01**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-29 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -9,9 +9,9 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 ## Turinys
 
 - 5 projektų konkursai pagrindinėje lentelėje (LT 3, LV 2).
-- 70 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 26 papildomi).
+- 71 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 27 papildomi).
 - 2 įgyvendintų darbų apdovanojimų konkursai.
-- 5 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
+- 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
 - Paieška, šalies ir srities filtrai, rikiavimas, vietinė konkursų atranka bei CSV eksportas.
 
 ## Naudojimas
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-01
+
+Aplankyti visi 70 ankstesni katalogo šaltiniai ir naujas „Baronese 84“ puslapis: iš viso 71 šaltinis, 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.29. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo pagrindinės lentelės konkurso nepatvirtinta. LAS paskelbtas Barona g. 84 konkursas Rygoje perkeltas iš stebėjimo į atrankos pastabas: I etapo paraiškos iki 2026.12.11 18:00, liko 10 dienų, nors konkursas trunka iki 2027.03.18. Stebėjimo skiltyje lieka 4 kvietimai. Birštono dokumentų sąraše tebėra nutraukimo pranešimas; PDF turinys neprieinamas. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. Jelgavos rajono mokyklų 2026.11.30 terminai jau praėję. LAAAB grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; Archidea pradinis ir A4D pakartotinis atvėrimas – timeout. Pasiekiami alternatyvūs adresai ir tikslinė paieška peržiūrėti. Pilnos CVP IS / EIS sąlygos, TED turinys ir visa registrų paieška neprieinami; dalis puslapių kopijų senesnės.
 
 ## Patikra · 2026-11-30
 
