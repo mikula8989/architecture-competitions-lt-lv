@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-01**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-29 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-02**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-30 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-02
+
+Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 48 iš dalies, 2 nepasiekiami. Atrankos riba 2026.12.30. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2); jų pateikimo terminai nepasikeitė. Naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Savivaldybės 2026.12.01 naujiena patvirtina Šiaulių 2027.01.29 11:00 terminą ir elektroninį pateikimą per CVP IS. Per LAS perskaitytos Barona g. 84 sąlygos: 12 000 € be PVM atlygių ir premijų fondas, iki 10 000 € be PVM projektavimo sutartis; iki privalomų I etapo paraiškų liko tik 9 dienos, konkursas lieka pastabose. „Mano erdvės“ terminas pratęstas iki 12.08 (6 dienos); Latvijos dizaino apdovanojimams FOLD skelbia pratęsimą iki 12.10, pirminis puslapis neatnaujintas. Abu apdovanojimai aprašyti tik atrankos pastabose ir tik LT/LV objektams. Birštono dokumentų sąraše tebėra nutraukimo pranešimas. Stebėjime 4 kvietimai, apdovanojimų skiltyje 2. Archidea ir „Jelgavniekiem“ turinio patvirtinti nepavyko; Stacijas, RRTS bei dalis pradinių adresų neprieinami, alternatyvos patikrintos. Pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis nepatvirtinti; dalis puslapių kopijų senesnės.
 
 ## Patikra · 2026-12-01
 
