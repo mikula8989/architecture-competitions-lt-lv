@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-02**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-30 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-03**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-31 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-03
+
+Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.31. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), 2 apdovanojimai ir 4 stebėjimo kortelės. Esamų konkursų pateikimo terminai ir žinomos sumos nepasikeitė; naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Filaretams liko 40 dienų, Tauralaukiui 48, Šiauliams 57, Ulbrokai 39, Daugpiliui 41. Šiaulių CVP IS pagrindinė kortelė šį kartą neprieinama; terminą ir elektroninį pateikimą patvirtina savivaldybės skelbimas. Birštono dokumentų sąraše nurodyta NUTRAUKTAS ir tebėra nutraukimo pranešimas. Per LAS perskaitytos Barona g. 84 sąlygos ir naujas pranešimas apie 12.10 10:00 susitikimą; iki privalomų I etapo paraiškų liko 8 dienos, todėl konkursas lieka pastabose. Latvijos dizaino apdovanojimų pirminis puslapis patvirtina 12.10 pratęsimą ir žiemos priėmimą 2027.02.15–03.20, FOLD nurodo 03.15; aktuali atranka apribota Latvijos aplinkos objektais. Archidea alternatyvos ir RDPAD pradinis puslapis vėl pasiekti. „Jelgavniekiem“ nepavyko pasiekti; Stacijas, dalis pradinių adresų, pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis lieka riboti. Dalis pateiktų puslapių kopijų senesnės už šią patikrą.
 
 ## Patikra · 2026-12-02
 
