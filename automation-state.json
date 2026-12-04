@@ -4,40 +4,28 @@
   "minimum_preparation_days": 28,
   "initialized_at": "2026-10-19",
   "last_run": {
-    "started_at": "2026-12-04T06:58:35Z",
-    "finished_at": "2026-12-04T07:04:30Z",
+    "started_at": "2026-12-04T08:54:46.714Z",
+    "finished_at": null,
     "status": "partial",
-    "checked_source_count": 71,
+    "scope": "targeted_correction",
+    "checked_source_count": 2,
     "total_source_count": 71,
-    "successful_source_count": 21,
-    "partial_source_count": 49,
-    "unavailable_source_count": 1,
-    "new_competition_keys": [],
-    "new_watch_keys": [
+    "new_competition_keys": [
       "cvp:10712325"
     ],
-    "removed_awards": [
-      "auksine-palete-2026"
+    "promoted_from_watch": [
+      "cvp:10712325"
     ],
-    "removed_from_active": [],
-    "restored_to_active": [],
-    "notification_status": "not_needed",
-    "error_summary": "Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.01. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), jų terminai ir žinomos sumos nepasikeitė. Šiaulių CVP IS pagrindinė kortelė vėl pasiekta. Rasta nauja 2026.12.03 paskelbta Birštono procedūra CVP IS 10712325, pateikimas iki 2027.02.26 15:00 (84 dienos), klausimai iki 02.03 15:00. Objekto vieta Birštone patvirtinta, tačiau naujos sąlygos ir TED turinys neprieinami: kvietimas pridėtas į stebėjimą, ankstesnės premijos ir honoraras neperkelti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Naujo patvirtinto pagrindinės lentelės konkurso neįtraukta, boto eilė nepildyta. „Auksinė paletė“ iškelta į pastabas: iki privalomos 12.31 registracijos liko 27 dienos; apdovanojimų skiltyje lieka 1 įrašas, stebėjime 5. Savanorių pr. 178B organizatoriaus puslapyje paskelbti uždarų konkursų nugalėtojai. FOLD 2026.12.03 suvestinė peržiūrėta pagal fizinės LT/LV vietos kriterijų. „Jelgavniekiem“, dalis pradinių adresų ir pilni CVP IS / EIS bei TED dokumentai neprieinami; pilnos registrų paieškos aprėptis nepatvirtinta, dalis puslapių kopijų senesnės. Viešo domeno patikra naršyklėje grąžino ERR_HTTP2_PROTOCOL_ERROR; GitHub Pages diegimas sėkmingas.",
+    "notification_status": "pending",
+    "error_summary": "Papildoma Birštono patikra 2026.12.04: perskaitytas naujos procedūros CVP IS 10712325 oficialus 4 p. skelbimas apie projekto konkursą. Patvirtinta atvira procedūra, fizinė vieta Birštone, pateikimas 2027.02.26 15:00 (84 dienos), klausimai iki 2027.02.03 15:00 ir 25 000 € prizų fondas (12 000 / 8 000 / 5 000 €; PVM nenurodytas). Konkursas perkeltas iš stebėjimo į pagrindinę lentelę: dabar 6 konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Bendra pirkimo vertė 413 223,14 € neįvardyta kaip atskiras projektavimo honoraras; pilnos sąlygos ir statybos biudžetas nepatvirtinti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Tai tikslinė papildoma patikra, ne pakartotinė visų 71 šaltinio peržiūra.",
+    "limitations": [
+      "Pilnas naujos procedūros sąlygų paketas nepasiekiamas.",
+      "Pakartotinė visų 71 šaltinio patikra neatlikta."
+    ],
     "site_verification": {
-      "cname": "konkursai.aimm.lt",
-      "index_commit": "dc2d34ccf75251856f1c206e83b0b467fd145009",
-      "index_readback": "matched",
-      "readme_readback": "matched",
-      "pages_conclusion": "success",
-      "pages_workflow_run_id": 47286083945,
-      "pages_source_commit": "e058ebbf3ee40a3d566b589c331814d7e1e785be",
-      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47286083945",
-      "live_site_read": "ERR_HTTP2_PROTOCOL_ERROR",
-      "notification_delivery": "not_needed",
-      "outbox_readback": "unchanged",
-      "deliveries_readback": "unchanged",
-      "automation_enabled_verified": true,
-      "validation": "JavaScript, LT/LV filtrai, terminai ir penki skirtukai patikrinti: 5 konkursai (LT 3, LV 2), 1 apdovanojimas, 5 stebėjimo kortelės, 71 šaltinis ir patikra. Stiliai bei CNAME išsaugoti."
+      "index_readback": "pending",
+      "pages_conclusion": "pending",
+      "notification_delivery": "pending"
     }
   },
   "known_competitions": [
@@ -156,6 +144,15 @@
       "first_seen": "2026-11-26",
       "notification": "sent",
       "notified_at": "2026-11-26T07:08:32.463527+00:00"
+    },
+    {
+      "key": "cvp:10712325",
+      "title": "Birštono savivaldybės administracinis pastatas ir viešoji erdvė",
+      "first_seen": "2026-12-04",
+      "notification": "pending",
+      "deadline": "2027-02-26",
+      "project_country": "LT",
+      "related_competition_key": "cvp:10070039"
     }
   ],
   "source_checks": [
@@ -220,7 +217,7 @@
       "url": "https://www.laskaunas.lt/category/konkursai/",
       "checked_at": "2026-12-04T07:01:04Z",
       "status": "ok",
-      "note": "Peržiūrėta konkursų rubrika ir Birštono straipsnis. Straipsnis vis dar nukreipia į nutrauktą 10070039. Nauja CVP IS procedūra 10712325 paskelbta 12.03; dokumentai neprieinami, įtraukta į stebėjimą."
+      "note": "Peržiūrėta konkursų rubrika ir Birštono straipsnis. Straipsnis vis dar nukreipia į nutrauktą 10070039. Nauja CVP IS procedūra 10712325 paskelbta 12.03; dokumentai neprieinami, įtraukta į stebėjimą. Papildoma 2026.12.04 oficialaus CVP IS PDF patikra patvirtino konkursą ir premijas; dabartinė jo vieta – pagrindinė lentelė."
     },
     {
       "name": "Architektams · LAS Klaipėda",
@@ -239,9 +236,9 @@
     {
       "name": "CVP IS / Viešieji pirkimai",
       "url": "https://viesiejipirkimai.lt/",
-      "checked_at": "2026-12-04T07:01:04Z",
+      "checked_at": "2026-12-04T08:54:46.714Z",
       "status": "partial",
-      "note": "Patikrintos oficialios LT kortelės. Šiaulių CVP IS kortelė vėl pasiekta. Birštono 10070039 dokumentuose yra nutraukimo pranešimas; nauja 10712325 kortelė iki 2027.02.26 15:00 įtraukta į stebėjimą, nes sąlygos neprieinamos. Visos registro paieškos ir dokumentų aprėptis nepatvirtinta."
+      "note": "Ryto patikra papildyta naujos Birštono procedūros 10712325 oficialiu 4 p. projekto konkurso skelbimu: patvirtintas atvirumas, terminas 2027.02.26 15:00 ir 25 000 € premijų fondas; konkursas pagrindinėje lentelėje. Pilnas sąlygų paketas ir visos registro paieškos aprėptis lieka nepatvirtinti."
     },
     {
       "name": "Vilniaus vystymo kompanija",
@@ -521,7 +518,7 @@
       "url": "https://pirkimuradaras.lt/pirkimai/projektavimas",
       "checked_at": "2026-12-04T07:01:04Z",
       "status": "partial",
-      "note": "Peržiūrėtas projektavimo sąrašas ir nauja LAS Kauno skyriaus pirkimų suvestinė. Birštono 10712325 terminas patikrintas CVP IS; sąlygos nepasiekiamos, kvietimas stebėjime. Visa bazės aprėptis ribota."
+      "note": "Peržiūrėtas projektavimo sąrašas ir nauja LAS Kauno skyriaus pirkimų suvestinė. Birštono 10712325 terminas patikrintas CVP IS; sąlygos nepasiekiamos, kvietimas stebėjime. Visa bazės aprėptis ribota. Papildoma 2026.12.04 oficialaus CVP IS PDF patikra patvirtino konkursą ir premijas; dabartinė jo vieta – pagrindinė lentelė."
     },
     {
       "name": "Savanorių pr. 178B · organizatorius",
@@ -640,7 +637,7 @@
       "url": "https://www.archnews.lt/konkursai/",
       "checked_at": "2026-12-04T07:01:04Z",
       "status": "partial",
-      "note": "Peržiūrėti naujausi 12.04 bendrųjų planų koregavimo pirkimai ir nauja 12.03 Birštono procedūra 10712325. Plungė ir Lazdijai – paslaugų pirkimai; Birštono dokumentai neprieinami, jis įtrauktas į stebėjimą. Viso archyvo aprėptis ribota."
+      "note": "Peržiūrėti naujausi 12.04 bendrųjų planų koregavimo pirkimai ir nauja 12.03 Birštono procedūra 10712325. Plungė ir Lazdijai – paslaugų pirkimai; Birštono dokumentai neprieinami, jis įtrauktas į stebėjimą. Viso archyvo aprėptis ribota. Papildoma 2026.12.04 oficialaus CVP IS PDF patikra patvirtino konkursą ir premijas; dabartinė jo vieta – pagrindinė lentelė."
     },
     {
       "name": "Latvijos kraštovaizdžio architektų asociacija · konkursai",
@@ -744,7 +741,7 @@
       "deadline": "2027-02-25",
       "status": "termination_notice",
       "official_url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10070039",
-      "note": "2026.12.04 ankstesnio pirkimo dokumentų sąraše tebėra nutraukimo pranešimas. Nauja 2026.12.03 procedūra CVP IS 10712325 yra atskiras įrašas, kol jos sąlygos nepatvirtintos, ji stebėjime. Ankstesnis pirkimas negrąžintas į aktyvią lentelę.",
+      "note": "Ankstesnė 10070039 procedūra lieka nutraukta. Nauja 10712325 procedūra 2026.12.04 papildomai patvirtinta oficialiu projekto konkurso skelbimu ir įtraukta į pagrindinę lentelę; seno pirkimo sąlygos jai automatiškai netaikomos.",
       "days_remaining": 83,
       "last_confirmed_at": "2026-12-04"
     },
@@ -820,16 +817,19 @@
     {
       "key": "cvp:10712325",
       "country": "LT",
-      "checked_at": "2026-12-04T07:01:04Z",
+      "checked_at": "2026-12-04T08:54:46.714Z",
       "last_confirmed_at": "2026-12-04",
       "deadline": "2027-02-26",
       "time": "15:00",
       "timezone": "Europe/Vilnius",
       "days_remaining": 84,
-      "status": "unconfirmed_conditions",
+      "status": "active",
       "official_url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10712325",
       "related_competition_key": "cvp:10070039",
-      "note": "Patvirtinta fizinė vieta Birštone ir naujos procedūros pateikimo bei klausimų terminai. Numatoma vertė 413 223,14 €, PVM kortelėje nenurodytas. Naujas dokumentų sąrašas ir TED 839151-2026 neprieinami, todėl registracijos, dalyvavimo sąlygos, premijos ir atskiras honoraras nepatvirtinti. Įtraukta tik į watch; į known_competitions ir outbox nepridėta."
+      "note": "2026.12.04 papildomai perskaityta oficiali CVP IS kortelė ir 4 p. skelbimas apie projekto konkursą: patvirtintas atviras konkursas, terminas, elektroninis pateikimas ir visos trys premijos. Perkelta iš „Reikia patikslinti“ į pagrindinę lentelę. Dokumentų sąrašo nepavyko atverti.",
+      "prize": 25000,
+      "official_notice_url": "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=10712325",
+      "conditions_status": "partial"
     }
   ],
   "run_history": [
@@ -2165,6 +2165,43 @@
         "automation_enabled_verified": true,
         "validation": "JavaScript ir veikimas patikrinti: 5 skirtukai; 5 konkursai (LT 3, LV 2); 2 apdovanojimai; 4 stebėjimo kortelės; 71 šaltinis ir patikra; LT/LV filtrai, unikalūs įrašai, datos ir >=28 dienų kriterijus atitinka. Stiliai ir CNAME išsaugoti."
       }
+    },
+    {
+      "started_at": "2026-12-04T06:58:35Z",
+      "finished_at": "2026-12-04T07:04:30Z",
+      "status": "partial",
+      "checked_source_count": 71,
+      "total_source_count": 71,
+      "successful_source_count": 21,
+      "partial_source_count": 49,
+      "unavailable_source_count": 1,
+      "new_competition_keys": [],
+      "new_watch_keys": [
+        "cvp:10712325"
+      ],
+      "removed_awards": [
+        "auksine-palete-2026"
+      ],
+      "removed_from_active": [],
+      "restored_to_active": [],
+      "notification_status": "not_needed",
+      "error_summary": "Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.01. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), jų terminai ir žinomos sumos nepasikeitė. Šiaulių CVP IS pagrindinė kortelė vėl pasiekta. Rasta nauja 2026.12.03 paskelbta Birštono procedūra CVP IS 10712325, pateikimas iki 2027.02.26 15:00 (84 dienos), klausimai iki 02.03 15:00. Objekto vieta Birštone patvirtinta, tačiau naujos sąlygos ir TED turinys neprieinami: kvietimas pridėtas į stebėjimą, ankstesnės premijos ir honoraras neperkelti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Naujo patvirtinto pagrindinės lentelės konkurso neįtraukta, boto eilė nepildyta. „Auksinė paletė“ iškelta į pastabas: iki privalomos 12.31 registracijos liko 27 dienos; apdovanojimų skiltyje lieka 1 įrašas, stebėjime 5. Savanorių pr. 178B organizatoriaus puslapyje paskelbti uždarų konkursų nugalėtojai. FOLD 2026.12.03 suvestinė peržiūrėta pagal fizinės LT/LV vietos kriterijų. „Jelgavniekiem“, dalis pradinių adresų ir pilni CVP IS / EIS bei TED dokumentai neprieinami; pilnos registrų paieškos aprėptis nepatvirtinta, dalis puslapių kopijų senesnės. Viešo domeno patikra naršyklėje grąžino ERR_HTTP2_PROTOCOL_ERROR; GitHub Pages diegimas sėkmingas.",
+      "site_verification": {
+        "cname": "konkursai.aimm.lt",
+        "index_commit": "dc2d34ccf75251856f1c206e83b0b467fd145009",
+        "index_readback": "matched",
+        "readme_readback": "matched",
+        "pages_conclusion": "success",
+        "pages_workflow_run_id": 47286083945,
+        "pages_source_commit": "e058ebbf3ee40a3d566b589c331814d7e1e785be",
+        "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47286083945",
+        "live_site_read": "ERR_HTTP2_PROTOCOL_ERROR",
+        "notification_delivery": "not_needed",
+        "outbox_readback": "unchanged",
+        "deliveries_readback": "unchanged",
+        "automation_enabled_verified": true,
+        "validation": "JavaScript, LT/LV filtrai, terminai ir penki skirtukai patikrinti: 5 konkursai (LT 3, LV 2), 1 apdovanojimas, 5 stebėjimo kortelės, 71 šaltinis ir patikra. Stiliai bei CNAME išsaugoti."
+      }
     }
   ],
   "last_confirmed_records": {
@@ -2598,7 +2635,7 @@
           "https://ted.europa.eu/udl?uri=TED:NOTICE:800326-2026:TEXT:LT:HTML"
         ]
       ],
-      "verification_note": "2026.12.04 ankstesnio pirkimo dokumentų sąraše tebėra nutraukimo pranešimas. Nauja 2026.12.03 procedūra CVP IS 10712325 yra atskiras įrašas, kol jos sąlygos nepatvirtintos, ji stebėjime. Ankstesnis pirkimas negrąžintas į aktyvią lentelę."
+      "verification_note": "Ankstesnė 10070039 procedūra lieka nutraukta. Nauja 10712325 procedūra 2026.12.04 papildomai patvirtinta oficialiu projekto konkurso skelbimu ir įtraukta į pagrindinę lentelę; seno pirkimo sąlygos jai automatiškai netaikomos."
     },
     "cvp:10263799": {
       "id": "filaretu-darzelis",
@@ -2722,6 +2759,49 @@
         [
           "Savivaldybė · DVP 2026/199",
           "https://www.daugavpils.lv/pasvaldiba/publiskie-iepirkumi/izsludinatie-iepirkumi-un-iepirkuma-proceduras?purchase=10246"
+        ]
+      ]
+    },
+    "cvp:10712325": {
+      "id": "birstonas-administracija-10712325",
+      "key": "cvp:10712325",
+      "name": "Birštono savivaldybės administracinis pastatas ir viešoji erdvė",
+      "country": "LT",
+      "city": "Birštonas · Jaunimo g. 14, Prienų g. 27A",
+      "type": "Pastatai",
+      "client": "Birštono savivaldybė · organizuoja LAS Kauno skyrius",
+      "deadline": "2027-02-26",
+      "time": "15:00",
+      "timezone": "Europe/Vilnius",
+      "checked_at": "2026-12-04",
+      "prize": 25000,
+      "prizeText": "25 000 €",
+      "prizeNote": "I / II / III: 12 000 / 8 000 / 5 000 € · naujos procedūros oficialus skelbimas, 5.1.12 p.; premijų PVM nenurodytas.",
+      "fee": "Atskira suma nepatvirtinta",
+      "feeNote": "CVP IS numatoma bendra pirkimo vertė – 413 223,14 €; kortelėje PVM ir sumos išskaidymas nenurodyti. Tai nelaikoma patvirtintu atskiru projektavimo honoraru. Po konkurso numatoma paslaugų sutartis su vienu iš laimėtojų.",
+      "build": "—",
+      "buildNote": "Naujos procedūros statybos / realizacijos biudžetas nepatvirtintas; ankstesnio pirkimo sumos neperkeltos.",
+      "requirements": "Atviras tarptautinės vertės architektūrinės ir urbanistinės idėjos projekto konkursas. Oficialus skelbimas patvirtina elektroninį pateikimą per CVP IS lietuvių kalba; daugiau kaip vienas pasiūlymas draudžiamas. Pilnas kvalifikacijos, anonimiškumo ir grafikos reikalavimų paketas dar neperskaitytas.",
+      "questions": "Klausimai iki 2027.02.03 15:00 (Europe/Vilnius).",
+      "registration": "Atskiras ankstesnis registracijos ar privalomos apžiūros terminas peržiūrėtame oficialiame skelbime nenurodytas. Pilnos sąlygos nepasiekiamos: prieš dalyvaujant šiuos reikalavimus būtina patikslinti.",
+      "next": "Nauja procedūra CVP IS 10712325 paskelbta 2026.12.03. Ankstesnė 10070039 nutraukta; jos nutraukimas ir sąlygos naujai procedūrai automatiškai netaikomi.",
+      "verification_note": "2026.12.04 papildomai perskaityta oficiali CVP IS kortelė ir 4 p. skelbimas apie projekto konkursą: patvirtintas atviras konkursas, terminas, elektroninis pateikimas ir visos trys premijos. Perkelta iš „Reikia patikslinti“ į pagrindinę lentelę. Dokumentų sąrašo nepavyko atverti.",
+      "links": [
+        [
+          "CVP IS · 10712325",
+          "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10712325"
+        ],
+        [
+          "Oficialus projekto konkurso skelbimas · PDF",
+          "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=10712325"
+        ],
+        [
+          "Naujos sąlygos ir priedai",
+          "https://viesiejipirkimai.lt/epps/cft/listContractDocuments.do?resourceId=10712325"
+        ],
+        [
+          "TED · 839151-2026",
+          "https://ted.europa.eu/en/notice/-/detail/839151-2026"
         ]
       ]
     }
