@@ -5,7 +5,7 @@
   "initialized_at": "2026-10-19",
   "last_run": {
     "started_at": "2026-12-04T08:54:46.714Z",
-    "finished_at": null,
+    "finished_at": "2026-12-04T08:56:29.287Z",
     "status": "partial",
     "scope": "targeted_correction",
     "checked_source_count": 2,
@@ -16,16 +16,29 @@
     "promoted_from_watch": [
       "cvp:10712325"
     ],
-    "notification_status": "pending",
+    "notification_status": "sent",
     "error_summary": "Papildoma Birštono patikra 2026.12.04: perskaitytas naujos procedūros CVP IS 10712325 oficialus 4 p. skelbimas apie projekto konkursą. Patvirtinta atvira procedūra, fizinė vieta Birštone, pateikimas 2027.02.26 15:00 (84 dienos), klausimai iki 2027.02.03 15:00 ir 25 000 € prizų fondas (12 000 / 8 000 / 5 000 €; PVM nenurodytas). Konkursas perkeltas iš stebėjimo į pagrindinę lentelę: dabar 6 konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Bendra pirkimo vertė 413 223,14 € neįvardyta kaip atskiras projektavimo honoraras; pilnos sąlygos ir statybos biudžetas nepatvirtinti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Tai tikslinė papildoma patikra, ne pakartotinė visų 71 šaltinio peržiūra.",
     "limitations": [
       "Pilnas naujos procedūros sąlygų paketas nepasiekiamas.",
       "Pakartotinė visų 71 šaltinio patikra neatlikta."
     ],
     "site_verification": {
-      "index_readback": "pending",
-      "pages_conclusion": "pending",
-      "notification_delivery": "pending"
+      "index_commit": "00ed37e1385c614dd2720c6cfef750600ccdd54f",
+      "index_readback": "matched",
+      "automation_rules_readback": "matched",
+      "readme_readback": "matched",
+      "pages_conclusion": "success",
+      "pages_workflow_run_id": 47301709892,
+      "pages_source_commit": "fc9a57ebe7aca1e80e8dcdedee1490840fc2e225",
+      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47301709892",
+      "cname": "konkursai.aimm.lt",
+      "live_site_read": "unavailable_via_web_tool",
+      "notification_delivery": "sent",
+      "notification_workflow_run_id": 47301786793,
+      "notification_workflow_conclusion": "success",
+      "outbox_readback": "matched",
+      "deliveries_readback": "sent",
+      "validation": "JavaScript sintaksė ir DOM atvaizdavimas patikrinti. 6 konkursai (LT 4, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai, 71 šaltinis; Birštono eilutė, paieška, LT/LV filtrai ir rikiavimas veikia; išsaugoti stiliai ir CNAME."
     }
   },
   "known_competitions": [
@@ -149,10 +162,11 @@
       "key": "cvp:10712325",
       "title": "Birštono savivaldybės administracinis pastatas ir viešoji erdvė",
       "first_seen": "2026-12-04",
-      "notification": "pending",
+      "notification": "sent",
       "deadline": "2027-02-26",
       "project_country": "LT",
-      "related_competition_key": "cvp:10070039"
+      "related_competition_key": "cvp:10070039",
+      "notified_at": "2026-12-04T08:55:39.593460+00:00"
     }
   ],
   "source_checks": [
