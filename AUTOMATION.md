@@ -31,3 +31,10 @@ Istorinius already-sent įrašus known_competitions ir pranešimų pristatymo is
 ## Pradinė būsena
 
 2026-10-19 turimi penki CVP IS konkursai pažymėti baseline. Tai apsaugo nuo pakartotinių pranešimų pradėjus automatizaciją. last_run: null reiškia, kad pirmoji suplanuota pilna patikra dar neįvyko. Kasdienės patikros laikas yra pradžios, ne garantuotas užbaigimo laikas.
+
+
+### Patvirtintas konkursas ir neperskaitytas sąlygų paketas
+
+Konkurso įtraukimą atskirk nuo visų jo dalyvavimo detalių patikros. Kai naujausias oficialus skelbimas patvirtina atvirą projekto / idėjų konkursą, fizinę vietą LT arba LV ir bent 28 dienų terminą, o nėra žinomo nutraukimo, uždaro etapo ar pasibaigusios privalomos registracijos, įtrauk jį į pagrindinę lentelę. Vien nepavykęs pilno sąlygų paketo atsisiuntimas, nežinomas honoraras ar prizai nėra pagrindas laikyti tokį konkursą tik watch. Prie įrašo tiksliai pažymėk, kurie reikalavimai dar nepatikrinti; nepatvirtinto ankstesnio registracijos termino nepaversk teiginiu, kad jo nėra. Jei oficialiuose šaltiniuose neaiškus pats atvirumas ar yra prieštaringa informacija dėl teisės dar prisijungti, palik watch, kol tai patikslinta.
+
+Jei CVP IS dokumentų sąrašas ar TED puslapis neatsiveria, prieš sprendimą palikti watch bandyk oficialų skelbimo PDF: https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=PIRKIMO_ID. Perskaityk jo turinį, ypač formos tipą, pateikimo sąlygas, premijas ir sutartį po konkurso. Pakartotinę procedūrą su nauju pirkimo ID tikrink atskirai: ankstesnės procedūros nutraukimas, terminai, biudžetai ir kvalifikacijos sąlygos automatiškai naujajai netaikomi. Birštono cvp:10070039 yra ankstesnė nutraukta procedūra; cvp:10712325 – naujas 2026.12.03 paskelbtas atviras projekto konkursas, patvirtintas oficialiu PDF 2026.12.04.
