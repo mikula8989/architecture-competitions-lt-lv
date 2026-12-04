@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-03**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2026-12-31 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-04**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-01 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -10,8 +10,8 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 
 - 5 projektų konkursai pagrindinėje lentelėje (LT 3, LV 2).
 - 71 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 27 papildomi).
-- 2 įgyvendintų darbų apdovanojimų konkursai.
-- 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
+- 1 įgyvendintų darbų apdovanojimų konkursas.
+- 5 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
 - Paieška, šalies ir srities filtrai, rikiavimas, vietinė konkursų atranka bei CSV eksportas.
 
 ## Naudojimas
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-04
+
+Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.01. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), jų terminai ir žinomos sumos nepasikeitė. Šiaulių CVP IS pagrindinė kortelė vėl pasiekta. Rasta nauja 2026.12.03 paskelbta Birštono procedūra CVP IS 10712325, pateikimas iki 2027.02.26 15:00 (84 dienos), klausimai iki 02.03 15:00. Objekto vieta Birštone patvirtinta, tačiau naujos sąlygos ir TED turinys neprieinami: kvietimas pridėtas į stebėjimą, ankstesnės premijos ir honoraras neperkelti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Naujo patvirtinto pagrindinės lentelės konkurso neįtraukta, boto eilė nepildyta. „Auksinė paletė“ iškelta į pastabas: iki privalomos 12.31 registracijos liko 27 dienos; apdovanojimų skiltyje lieka 1 įrašas, stebėjime 5. Savanorių pr. 178B organizatoriaus puslapyje paskelbti uždarų konkursų nugalėtojai. FOLD 2026.12.03 suvestinė peržiūrėta pagal fizinės LT/LV vietos kriterijų. „Jelgavniekiem“, dalis pradinių adresų ir pilni CVP IS / EIS bei TED dokumentai neprieinami; pilnos registrų paieškos aprėptis nepatvirtinta, dalis puslapių kopijų senesnės.
 
 ## Patikra · 2026-12-03
 
