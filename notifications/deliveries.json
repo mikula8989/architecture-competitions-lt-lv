@@ -40,6 +40,10 @@
     "competition:eis:186809": {
       "status": "sent",
       "updated_at": "2026-11-26T07:08:32.463527+00:00"
+    },
+    "competition:cvp:10712325": {
+      "status": "sending",
+      "updated_at": "2026-12-04T08:55:38.377116+00:00"
     }
   }
 }
