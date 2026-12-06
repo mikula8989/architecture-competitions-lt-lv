@@ -5,7 +5,7 @@
   "initialized_at": "2026-10-19",
   "last_run": {
     "started_at": "2026-12-06T06:57:50Z",
-    "finished_at": "2026-12-06T07:02:11.621Z",
+    "finished_at": "2026-12-06T07:03:06.676Z",
     "status": "partial",
     "checked_source_count": 71,
     "total_source_count": 71,
@@ -15,8 +15,8 @@
     "new_competition_keys": [
       "cvp:10624589"
     ],
-    "notification_status": "pending",
-    "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė.",
+    "notification_status": "sent",
+    "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė. Naujo Gargždų pranešimo pristatymas patvirtintas deliveries status sent ir sėkmingu Slack bot notifications Actions vykdymu. Pages publikavimas sėkmingas; viešo domeno tiesiogiai perskaityti nepavyko.",
     "limitations": [
       "Pilna CVP IS/EIS/IUB paieškų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta.",
       "Jelgavniekiem turinys neprieinamas; dalis kitų adresų pasiekti tik per oficialias alternatyvas.",
@@ -27,10 +27,18 @@
       "index_commit": "929dd4e9f83b40691580c4d82c70adc5d1401b71",
       "index_readback": "matched",
       "cname": "konkursai.aimm.lt",
-      "pages_conclusion": "queued",
+      "pages_conclusion": "success",
       "live_site_read": "unavailable_via_web_tool",
-      "notification_delivery": "pending",
-      "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 7 konkursai, LT 5 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai ir CNAME išsaugoti."
+      "notification_delivery": "sent",
+      "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 7 konkursai, LT 5 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai ir CNAME išsaugoti.",
+      "notification_workflow_run_id": 47620870024,
+      "notification_workflow_conclusion": "success",
+      "outbox_readback": "matched",
+      "deliveries_readback": "sent",
+      "readme_readback": "matched",
+      "pages_workflow_run_id": 47620800164,
+      "pages_source_commit": "77b548585800ef648980fefd6e81104d56e4581d",
+      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47620800164"
     }
   },
   "known_competitions": [
@@ -167,7 +175,8 @@
       "project_country": "LT",
       "deadline": "2027-02-26",
       "first_seen": "2026-12-06",
-      "notification": "pending"
+      "notification": "sent",
+      "notified_at": "2026-12-06T07:02:43.625676+00:00"
     }
   ],
   "source_checks": [
@@ -2291,6 +2300,44 @@
         "outbox_readback": "unchanged",
         "deliveries_readback": "unchanged; all messages sent",
         "validation": "JavaScript sintaksė ir DOM atvaizdavimas patikrinti iš GitHub įrašyto ir atgal nuskaityto turinio: 6 konkursai (LT 4, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai, 71 šaltinis. Visi aktualūs objektai LT/LV, terminai >=28 dienų. Skirtukų perjungimas ir LV filtras veikia. CNAME bei stiliai nepakeisti."
+      }
+    },
+    {
+      "started_at": "2026-12-06T06:57:50Z",
+      "finished_at": "2026-12-06T07:03:06.676Z",
+      "status": "partial",
+      "checked_source_count": 71,
+      "total_source_count": 71,
+      "successful_source_count": 21,
+      "partial_source_count": 49,
+      "unavailable_source_count": 1,
+      "new_competition_keys": [
+        "cvp:10624589"
+      ],
+      "notification_status": "sent",
+      "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė. Naujo Gargždų pranešimo pristatymas patvirtintas deliveries status sent ir sėkmingu Slack bot notifications Actions vykdymu. Pages publikavimas sėkmingas; viešo domeno tiesiogiai perskaityti nepavyko.",
+      "limitations": [
+        "Pilna CVP IS/EIS/IUB paieškų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta.",
+        "Jelgavniekiem turinys neprieinamas; dalis kitų adresų pasiekti tik per oficialias alternatyvas.",
+        "Pilnas naujo Gargždų konkurso sąlygų paketas neprieinamas; premijos ir atskiras honoraras nepatvirtinti.",
+        "Viešo domeno šios patikros įrankiu pasiekti nepavyko."
+      ],
+      "site_verification": {
+        "index_commit": "929dd4e9f83b40691580c4d82c70adc5d1401b71",
+        "index_readback": "matched",
+        "cname": "konkursai.aimm.lt",
+        "pages_conclusion": "success",
+        "live_site_read": "unavailable_via_web_tool",
+        "notification_delivery": "sent",
+        "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 7 konkursai, LT 5 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai ir CNAME išsaugoti.",
+        "notification_workflow_run_id": 47620870024,
+        "notification_workflow_conclusion": "success",
+        "outbox_readback": "matched",
+        "deliveries_readback": "sent",
+        "readme_readback": "matched",
+        "pages_workflow_run_id": 47620800164,
+        "pages_source_commit": "77b548585800ef648980fefd6e81104d56e4581d",
+        "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47620800164"
       }
     }
   ],
