@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-04**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-01 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-06**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-03 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -8,7 +8,7 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 
 ## Turinys
 
-- 6 projektų konkursai pagrindinėje lentelėje (LT 4, LV 2).
+- 7 projektų konkursai pagrindinėje lentelėje (LT 5, LV 2).
 - 71 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 27 papildomi).
 - 1 įgyvendintų darbų apdovanojimų konkursas.
 - 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-06
+
+Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė.
 
 ## Papildoma Birštono patikra · 2026-12-04
 
