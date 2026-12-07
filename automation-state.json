@@ -5,7 +5,7 @@
   "initialized_at": "2026-10-19",
   "last_run": {
     "started_at": "2026-12-07T06:59:00Z",
-    "finished_at": null,
+    "finished_at": "2026-12-07T07:09:12Z",
     "status": "partial",
     "checked_source_count": 71,
     "total_source_count": 71,
@@ -15,8 +15,8 @@
     "new_competition_keys": [
       "cvp:10741989"
     ],
-    "notification_status": "pending",
-    "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė. Puslapio įrašymas patvirtintas; boto pristatymas ir Pages publikavimas dar tikrinami.",
+    "notification_status": "sent",
+    "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė. Naujo Bagaslaviškio pranešimo pristatymas patvirtintas deliveries status sent ir sėkmingu Slack bot notifications Actions vykdymu. Pages indeksą paskelbė sėkmingai; viešo domeno tiesiogiai perskaityti nepavyko. Kasdienė automatizacija patikrinta: įjungta.",
     "limitations": [
       "Pilna CVP IS/EIS/IUB paieškų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta.",
       "Dalis pradinių adresų ir Jelgavniekiem straipsnis neprieinami; pasiektos oficialios alternatyvos.",
@@ -27,10 +27,18 @@
       "index_commit": "34f8d5e36606cc96cda6306201bda93683b92338",
       "index_readback": "matched",
       "cname": "konkursai.aimm.lt",
-      "pages_conclusion": "pending",
+      "pages_conclusion": "success",
       "live_site_read": "unavailable_via_web_tool",
-      "notification_delivery": "pending",
-      "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 8 konkursai, LT 6 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai išsaugoti."
+      "notification_delivery": "sent",
+      "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 8 konkursai, LT 6 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai išsaugoti.",
+      "notification_workflow_run_id": 47769391168,
+      "notification_workflow_conclusion": "success",
+      "outbox_readback": "matched",
+      "deliveries_readback": "sent",
+      "readme_readback": "matched",
+      "pages_workflow_run_id": 47769187647,
+      "pages_source_commit": "34f8d5e36606cc96cda6306201bda93683b92338",
+      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47769187647"
     },
     "automation_enabled": true
   },
@@ -178,7 +186,8 @@
       "project_country": "LT",
       "deadline": "2027-02-10",
       "first_seen": "2026-12-07",
-      "notification": "pending"
+      "notification": "sent",
+      "notified_at": "2026-12-07T07:08:26.853148+00:00"
     }
   ],
   "source_checks": [
@@ -2359,6 +2368,45 @@
         "pages_source_commit": "77b548585800ef648980fefd6e81104d56e4581d",
         "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47620800164"
       }
+    },
+    {
+      "started_at": "2026-12-07T06:59:00Z",
+      "finished_at": "2026-12-07T07:09:12Z",
+      "status": "partial",
+      "checked_source_count": 71,
+      "total_source_count": 71,
+      "successful_source_count": 21,
+      "partial_source_count": 50,
+      "unavailable_source_count": 0,
+      "new_competition_keys": [
+        "cvp:10741989"
+      ],
+      "notification_status": "sent",
+      "error_summary": "Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė. Naujo Bagaslaviškio pranešimo pristatymas patvirtintas deliveries status sent ir sėkmingu Slack bot notifications Actions vykdymu. Pages indeksą paskelbė sėkmingai; viešo domeno tiesiogiai perskaityti nepavyko. Kasdienė automatizacija patikrinta: įjungta.",
+      "limitations": [
+        "Pilna CVP IS/EIS/IUB paieškų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta.",
+        "Dalis pradinių adresų ir Jelgavniekiem straipsnis neprieinami; pasiektos oficialios alternatyvos.",
+        "Bagaslaviškio skelbimo PDF, TED ir pilnas sąlygų paketas neprieinami; premijos, atskiras honoraras bei PVM nepatvirtinti.",
+        "Viešo domeno šios patikros įrankiu perskaityti nepavyko."
+      ],
+      "site_verification": {
+        "index_commit": "34f8d5e36606cc96cda6306201bda93683b92338",
+        "index_readback": "matched",
+        "cname": "konkursai.aimm.lt",
+        "pages_conclusion": "success",
+        "live_site_read": "unavailable_via_web_tool",
+        "notification_delivery": "sent",
+        "validation": "Patikrinta GitHub įrašyto ir atgal nuskaityto puslapio JavaScript sintaksė ir DOM: 8 konkursai, LT 6 ir LV 2 filtrai, 1 apdovanojimas, 4 stebėjimo kortelės, 71 šaltinis, skirtukų perjungimas. Visi aktualūs objektai LT/LV, terminai >=28 dienų, unikalūs raktai; stiliai išsaugoti.",
+        "notification_workflow_run_id": 47769391168,
+        "notification_workflow_conclusion": "success",
+        "outbox_readback": "matched",
+        "deliveries_readback": "sent",
+        "readme_readback": "matched",
+        "pages_workflow_run_id": 47769187647,
+        "pages_source_commit": "34f8d5e36606cc96cda6306201bda93683b92338",
+        "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/47769187647"
+      },
+      "automation_enabled": true
     }
   ],
   "last_confirmed_records": {
