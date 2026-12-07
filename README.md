@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-06**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-03 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-07**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-04 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -8,7 +8,7 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 
 ## Turinys
 
-- 7 projektų konkursai pagrindinėje lentelėje (LT 5, LV 2).
+- 8 projektų konkursai pagrindinėje lentelėje (LT 6, LV 2).
 - 71 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 27 papildomi).
 - 1 įgyvendintų darbų apdovanojimų konkursas.
 - 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
@@ -22,9 +22,13 @@ Atidarykite `index.html` naršyklėje. Nereikia diegimo, priklausomybių ar suri
 
 Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvieno konkurso pateiktos originalių šaltinių nuorodos. Oficialūs CVP IS / EIS skelbimai ir jų pakeitimai turi pirmenybę prieš portalų santraukas.
 
-Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Latvijoje patvirtinti Ozolnieku vidurinės ir Aizupės pagrindinės mokyklų priestatų konkursai: iki 2026-11-30 11:00 Europe/Riga, po 10 000 € be PVM prizų fondo. Patikrintos 2026-10-06 sąlygų redakcijos; senesnio pranešimo lapkričio 2 d. data pakeista.
+Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-07
+
+Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė.
 
 ## Patikra · 2026-12-06
 
