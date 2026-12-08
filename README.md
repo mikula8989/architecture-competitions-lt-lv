@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-07**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-04 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-08**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-05 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-08
+
+Aplankyti visi 71 LT/LV katalogo šaltinis: 19 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.05. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė. Naujų patvirtintų konkursų neaptikta, boto eilė nepildyta. Šiandien pirmą kartą pasiektas Bagaslaviškio 10741989 oficialus projekto konkurso PDF: 14 000 € premijų fondas (7 000 / 5 000 / 2 000 €), premijų PVM nenurodytas; elektroninis vieno pasiūlymo pateikimas lietuvių kalba iki 2027.02.10 00:00 (64 dienos), sutartis su vienu laimėtojų. Atskiras honoraras ir pilni dalyvavimo reikalavimai nepatvirtinti. Perskaityti šeši LT skelbimų PDF ir abu LV IUB skelbimai. Kretingos kiemų 10774986 ir Tauragės bibliotekos 10726620 pirkimai nėra patvirtinti projekto konkursai, neįtraukti. Barona g. 84 privalomos paraiškos iki 12.11 (3 dienos) neleidžia grąžinti į aktualius. Mišrūs portalai tikrinti pagal fizinę projekto vietą. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta; dalis išrašų skirtingo aktualumo. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Patikra dalinė.
 
 ## Patikra · 2026-12-07
 
