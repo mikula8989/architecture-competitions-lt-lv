@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-08**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-05 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-09**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-06 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-09
+
+Aplankyti visi 71 LT/LV katalogo šaltiniai: 18 patikrintų pagal prieinamą turinį, 52 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.06. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė; naujų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. Perskaitytos šešios LT oficialios kortelės bei skelbimų PDF ir abi aktualios LV kortelės bei IUB skelbimai. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. LAS Kauno organizatoriaus Birštono straipsnis atnaujintas 2026.12.07 ir jau patvirtina naujos procedūros 10712325 terminą 2027.02.26 15:00; pridėta nuoroda. Ankstesnė 10070039 procedūra negrąžinta. Barona g. 84 privalomos paraiškos iki 12.11 18:00 (2 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna CVP IS/EIS/IUB paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pagrindinis puslapis neprieinamas, naujienų ir tarybos sprendimo alternatyvos pasiektos. Dizaino apdovanojimų paraiškų puslapis rodo prieigos tikrinimą, oficialus datų puslapis pasiektas. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Dalis interneto kopijų ankstesnio aktualumo. Patikra dalinė.
 
 ## Patikra · 2026-12-08
 
