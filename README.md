@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-09**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-06 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-10**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-07 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -9,7 +9,7 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 ## Turinys
 
 - 8 projektų konkursai pagrindinėje lentelėje (LT 6, LV 2).
-- 71 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 27 papildomi).
+- 72 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 28 papildomi).
 - 1 įgyvendintų darbų apdovanojimų konkursas.
 - 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
 - Paieška, šalies ir srities filtrai, rikiavimas, vietinė konkursų atranka bei CSV eksportas.
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-10
+
+Aplankyti visi 71 iki patikros buvę LT/LV katalogo šaltiniai ir papildomai rastas oficialus Turaidos muziejaus konkursų puslapis; kataloge dabar 72 šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.07. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus. Tauralaukio klausimų data pataisyta į 2026.12.27 23:59 pagal oficialų pakeitimo PDF; kortelėje likusi ankstesnė data pažymėta kaip neatitikimas. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. Turaidos ekspozicijos idėjos konkursas Siguldoje iki 2027.01.06 14:00 turi tik 27 dienas, todėl į aktualią lentelę neįtrauktas. Barona g. 84 privalomoms paraiškoms liko 1 diena; „Hartmaņa kvartāls“ – 5 dienos. Naujausia FOLD 2026.12.10 suvestinė tikrinta pagal objekto vietą. Plikių ir Tauragės projektavimo paslaugų pirkimai neįtraukti kaip nepatvirtinti idėjos konkursai. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna registrų paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pradinis puslapis ir dizaino apdovanojimų paraiškų puslapis šįkart skaitomi. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami, dalis kitų adresų pasiekta per alternatyvas; pakartotiniai agregatorių išrašai skirtingo aktualumo. Patikra dalinė.
 
 ## Patikra · 2026-12-09
 
