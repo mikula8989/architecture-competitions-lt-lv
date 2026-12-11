@@ -5,522 +5,522 @@
 </style></head><body>
 <main><div id="stale" class="stale"></div>
 <nav class="tabs" aria-label="Skiltys"><button class="active" data-tab="competitions" aria-pressed="true">Projektų konkursai <small>8</small></button><button data-tab="awards" aria-pressed="false">Apdovanojimai <small>1</small></button><button data-tab="watch" aria-pressed="false">Reikia patikslinti <small>4</small></button><button data-tab="sources" aria-pressed="false">Šaltinių katalogas</button><button data-tab="audit" aria-pressed="false">Atrankos pastabos</button></nav>
-<section class="panel" id="competitions"><div class="notice">Patvirtinti <strong>8 projektų konkursai (LT 6, LV 2)</strong>. Tik patvirtintos fizinės LT/LV projekto vietos. Darbų terminas nuo <strong>2027.01.07</strong>, bent 28 dienos nuo 2026.12.10. Aplankyti 72 šaltiniai: 20 patikrintų, 51 iš dalies, 1 nepasiekiamas. Naujų tinkamų konkursų nerasta; darbų terminai nepasikeitė. Tauralaukio klausimų data patikslinta pagal oficialų PDF. Dalinė registrų ir dokumentų aprėptis.</div>
+<section class="panel" id="competitions"><div class="notice">Patvirtinti <strong>8 projektų konkursai (LT 6, LV 2)</strong>. Tik patvirtintos fizinės LT/LV projekto vietos. Darbų terminas nuo <strong>2027.01.08</strong>, bent 28 dienos nuo 2026.12.11. Aplankyti 72 šaltiniai: 20 patikrintų, 51 iš dalies, 1 nepasiekiamas. Naujų tinkamų konkursų nerasta; darbų terminai nepasikeitė. Dalinė registrų ir dokumentų aprėptis.</div>
 <div class="toolbar"><label class="search"><span class="sr">Ieškoti konkurso</span><input id="query" type="search" placeholder="Ieškoti pagal pavadinimą, miestą, užsakovą…"></label><label><span class="sr">Objekto šalis</span><select id="country"><option value="">Visos šalys</option><option value="LT">Lietuva</option><option value="LV">Latvija</option></select></label><label><span class="sr">Konkurso tipas</span><select id="type"><option value="">Visos sritys</option><option value="Pastatai">Pastatai</option><option value="Urbanistika">Urbanistika</option><option value="Kraštovaizdis">Kraštovaizdis</option><option value="Viešasis menas">Viešasis menas</option></select></label><label><span class="sr">Rikiavimas</span><select id="sort"><option value="date">Artimiausias terminas</option><option value="prize">Didžiausias prizų fondas</option><option value="name">Pavadinimas A–Ž</option></select></label><button id="saved" aria-pressed="false">☆ Atrinkti</button><button id="export" class="primary">Eksportuoti CSV ↓</button></div>
-<div class="resultline"><span id="resultCount" aria-live="polite"></span><span>Laikas – konkurso vietos, jei nurodyta (LT/LV: EET, UTC+2). Dienos – nuo 2026.12.10.</span></div><div class="tablewrap" tabindex="0" aria-label="Konkursų lentelė, slinkite horizontaliai"><table><thead><tr><th><span class="sr">Atrinkti</span>☆</th><th>Konkursas / vieta</th><th>Darbų terminas</th><th>Prizų fondas</th><th>Projektavimas / honoraras</th><th>Statyba / realizacija</th><th>Sąlygos ir kiti terminai</th><th>Šaltinis / dokumentai</th></tr></thead><tbody id="rows"></tbody></table></div><p class="caption">☆ išsaugo atranką šiame įrenginyje. Tuščia suma reiškia, kad jos patikrintuose viešuose šaltiniuose nerasta. Sumos pateiktos originalia šaltinių PVM formuluote. Lentelę galima slinkti horizontaliai.</p></section>
+<div class="resultline"><span id="resultCount" aria-live="polite"></span><span>Laikas – konkurso vietos, jei nurodyta (LT/LV: EET, UTC+2). Dienos – nuo 2026.12.11.</span></div><div class="tablewrap" tabindex="0" aria-label="Konkursų lentelė, slinkite horizontaliai"><table><thead><tr><th><span class="sr">Atrinkti</span>☆</th><th>Konkursas / vieta</th><th>Darbų terminas</th><th>Prizų fondas</th><th>Projektavimas / honoraras</th><th>Statyba / realizacija</th><th>Sąlygos ir kiti terminai</th><th>Šaltinis / dokumentai</th></tr></thead><tbody id="rows"></tbody></table></div><p class="caption">☆ išsaugo atranką šiame įrenginyje. Tuščia suma reiškia, kad jos patikrintuose viešuose šaltiniuose nerasta. Sumos pateiktos originalia šaltinių PVM formuluote. Lentelę galima slinkti horizontaliai.</p></section>
 <section class="panel" id="awards" hidden><div class="sectionhead"><h2>Įgyvendintų darbų apdovanojimai</h2><p>Terminas atitinka ≥ 4 savaites; naujos projektavimo sutarties nenumatyta.</p></div><div class="cards" id="awardCards"></div></section>
 <section class="panel" id="watch" hidden><div class="sectionhead"><h2>Prieš pradedant – patikslinti</h2><p>Neįskaičiuota į 8 patvirtintus konkursus.</p></div><div class="notice amber">Čia yra potencialiai aktualių kvietimų, bet jų atvirumo naujiems dalyviams ar tikslaus termino patvirtinti nepavyko. Ateities data savaime nepatvirtina galimybės dalyvauti.</div><div class="cards" id="watchCards"></div></section>
 <section class="panel sources" id="sources" hidden><div class="sectionhead"><h2>Kur ieškoti konkursų</h2><p>Profesinės organizacijos, oficialūs registrai, organizatoriai ir redakciniai portalai.</p></div><div class="toolbar"><label class="search"><span class="sr">Ieškoti šaltinio</span><input id="sourceQuery" type="search" placeholder="Ieškoti šaltinio…"></label><label><span class="sr">Šaltinio šalis</span><select id="sourceCountry"><option value="">LT ir LV</option><option value="LT">Lietuva</option><option value="LV">Latvija</option></select></label></div><div class="tablewrap"><table><thead><tr><th>Šaltinis</th><th>Šalis</th><th>Tipas</th><th>Ką skelbia / patikros pastaba</th></tr></thead><tbody id="sourceRows"></tbody></table></div><p class="caption">Tai patikros metu rastų pagrindinių šaltinių katalogas, o ne garantija, kad apimtas kiekvienas savivaldybės ar privataus užsakovo puslapis. Bendrieji registrai apima ir įprastus projektavimo pirkimus – jie nėra automatiškai architektūriniai konkursai.</p></section>
-<section class="panel" id="audit" hidden><div class="sectionhead"><h2>Atrankos logika ir neatitikimai</h2><p>Paskutinė patikra 2026.12.10 · dalinė aprėptis</p></div><details open id="latestReview"><summary>Šaltinių patikra · 2026.12.10 · dalinė</summary><p>Aplankyti visi 71 iki patikros buvę LT/LV katalogo šaltiniai ir papildomai rastas oficialus Turaidos muziejaus konkursų puslapis; kataloge dabar 72 šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.07. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus. Tauralaukio klausimų data pataisyta į 2026.12.27 23:59 pagal oficialų pakeitimo PDF; kortelėje likusi ankstesnė data pažymėta kaip neatitikimas. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. Turaidos ekspozicijos idėjos konkursas Siguldoje iki 2027.01.06 14:00 turi tik 27 dienas, todėl į aktualią lentelę neįtrauktas. Barona g. 84 privalomoms paraiškoms liko 1 diena; „Hartmaņa kvartāls“ – 5 dienos. Naujausia FOLD 2026.12.10 suvestinė tikrinta pagal objekto vietą. Plikių ir Tauragės projektavimo paslaugų pirkimai neįtraukti kaip nepatvirtinti idėjos konkursai. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna registrų paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pradinis puslapis ir dizaino apdovanojimų paraiškų puslapis šįkart skaitomi. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami, dalis kitų adresų pasiekta per alternatyvas; pakartotiniai agregatorių išrašai skirtingo aktualumo. Patikra dalinė.</p></details><details id="review20261209"><summary>Šaltinių patikra · 2026.12.09 · dalinė</summary><p>Aplankyti visi 71 LT/LV katalogo šaltiniai: 18 patikrintų pagal prieinamą turinį, 52 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.06. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė; naujų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. Perskaitytos šešios LT oficialios kortelės bei skelbimų PDF ir abi aktualios LV kortelės bei IUB skelbimai. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. LAS Kauno organizatoriaus Birštono straipsnis atnaujintas 2026.12.07 ir jau patvirtina naujos procedūros 10712325 terminą 2027.02.26 15:00; pridėta nuoroda. Ankstesnė 10070039 procedūra negrąžinta. Barona g. 84 privalomos paraiškos iki 12.11 18:00 (2 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna CVP IS/EIS/IUB paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pagrindinis puslapis neprieinamas, naujienų ir tarybos sprendimo alternatyvos pasiektos. Dizaino apdovanojimų paraiškų puslapis rodo prieigos tikrinimą, oficialus datų puslapis pasiektas. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Dalis interneto kopijų ankstesnio aktualumo. Patikra dalinė.</p></details><details id="review20261208"><summary>Šaltinių patikra · 2026.12.08 · dalinė</summary><p>Aplankyti visi 71 LT/LV katalogo šaltinis: 19 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.05. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė. Naujų patvirtintų konkursų neaptikta, boto eilė nepildyta. Šiandien pirmą kartą pasiektas Bagaslaviškio 10741989 oficialus projekto konkurso PDF: 14 000 € premijų fondas (7 000 / 5 000 / 2 000 €), premijų PVM nenurodytas; elektroninis vieno pasiūlymo pateikimas lietuvių kalba iki 2027.02.10 00:00 (64 dienos), sutartis su vienu laimėtojų. Atskiras honoraras ir pilni dalyvavimo reikalavimai nepatvirtinti. Perskaityti šeši LT skelbimų PDF ir abu LV IUB skelbimai. Kretingos kiemų 10774986 ir Tauragės bibliotekos 10726620 pirkimai nėra patvirtinti projekto konkursai, neįtraukti. Barona g. 84 privalomos paraiškos iki 12.11 (3 dienos) neleidžia grąžinti į aktualius. Mišrūs portalai tikrinti pagal fizinę projekto vietą. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta; dalis išrašų skirtingo aktualumo. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Patikra dalinė.</p></details><details id="review20261207"><summary>Šaltinių patikra · 2026.12.07 · dalinė</summary><p>Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė.</p></details><details id="review20261206"><summary>Šaltinių patikra · 2026.12.06 · dalinė</summary><p>Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė.</p></details><details id="review20261205"><summary>Šaltinių patikra · 2026.12.05 · dalinė</summary><p>Aplankyti visi 71 katalogo LT/LV šaltiniai: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.02. Lieka 6 projektų konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių aktualių konkursų oficialūs terminai nepasikeitė. Naujų patvirtintų konkursų nerasta, boto eilė nepildyta. Birštono 10712325 pristatymas jau patvirtintas sent ankstesnėje patikroje ir nekartotas. Naujas Kazlų Rūdos 10727737 pirkimas atmestas: kainos pagrindu perkamos projektavimo paslaugos. Barona g. 84 privalomas I etapas iki 12.11 18:00 (6 dienos), Tarandė iki 12.22 (17 dienų) – nepakanka pasirengimo laiko. Perskaityti Filaretų, Tauralaukio ir Šiaulių oficialūs skelbimų PDF bei Ulbrokos ir Daugpilio IUB skelbimai. Birštono naujas PDF šįkart neprieinamas, ankstesnio tos pačios procedūros skelbimo duomenys išsaugoti. IUB bendroji paieška neskaitoma; pilnos CVP IS/EIS paieškos, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis ribota. Jelgavniekiem neprieinamas; keli nepasiekiami adresai papildyti oficialiomis alternatyvomis. Tai dalinė patikra, ne patvirtinimas, kad visuose šaltiniuose naujienų nėra.</p></details><details id="review20261204Supplement"><summary>Birštono papildoma patikra · 2026.12.04</summary><p>Papildoma Birštono patikra 2026.12.04: perskaitytas naujos procedūros CVP IS 10712325 oficialus 4 p. skelbimas apie projekto konkursą. Patvirtinta atvira procedūra, fizinė vieta Birštone, pateikimas 2027.02.26 15:00 (84 dienos), klausimai iki 2027.02.03 15:00 ir 25 000 € prizų fondas (12 000 / 8 000 / 5 000 €; PVM nenurodytas). Konkursas perkeltas iš stebėjimo į pagrindinę lentelę: dabar 6 konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Bendra pirkimo vertė 413 223,14 € neįvardyta kaip atskiras projektavimo honoraras; pilnos sąlygos ir statybos biudžetas nepatvirtinti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Tai tikslinė papildoma patikra, ne pakartotinė visų 71 šaltinio peržiūra.</p></details><details id="review20261204Morning"><summary>Šaltinių patikra · 2026.12.04 · rytinė · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.01. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), jų terminai ir žinomos sumos nepasikeitė. Šiaulių CVP IS pagrindinė kortelė vėl pasiekta. Rasta nauja 2026.12.03 paskelbta Birštono procedūra CVP IS 10712325, pateikimas iki 2027.02.26 15:00 (84 dienos), klausimai iki 02.03 15:00. Objekto vieta Birštone patvirtinta, tačiau naujos sąlygos ir TED turinys neprieinami: kvietimas pridėtas į stebėjimą, ankstesnės premijos ir honoraras neperkelti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Naujo patvirtinto pagrindinės lentelės konkurso neįtraukta, boto eilė nepildyta. „Auksinė paletė“ iškelta į pastabas: iki privalomos 12.31 registracijos liko 27 dienos; apdovanojimų skiltyje lieka 1 įrašas, stebėjime 5. Savanorių pr. 178B organizatoriaus puslapyje paskelbti uždarų konkursų nugalėtojai. FOLD 2026.12.03 suvestinė peržiūrėta pagal fizinės LT/LV vietos kriterijų. „Jelgavniekiem“, dalis pradinių adresų ir pilni CVP IS / EIS bei TED dokumentai neprieinami; pilnos registrų paieškos aprėptis nepatvirtinta, dalis puslapių kopijų senesnės.</p></details><details id="review20261203"><summary>Šaltinių patikra · 2026.12.03 · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.31. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), 2 apdovanojimai ir 4 stebėjimo kortelės. Esamų konkursų pateikimo terminai ir žinomos sumos nepasikeitė; naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Filaretams liko 40 dienų, Tauralaukiui 48, Šiauliams 57, Ulbrokai 39, Daugpiliui 41. Šiaulių CVP IS pagrindinė kortelė šį kartą neprieinama; terminą ir elektroninį pateikimą patvirtina savivaldybės skelbimas. Birštono dokumentų sąraše nurodyta NUTRAUKTAS ir tebėra nutraukimo pranešimas. Per LAS perskaitytos Barona g. 84 sąlygos ir naujas pranešimas apie 12.10 10:00 susitikimą; iki privalomų I etapo paraiškų liko 8 dienos, todėl konkursas lieka pastabose. Latvijos dizaino apdovanojimų pirminis puslapis patvirtina 12.10 pratęsimą ir žiemos priėmimą 2027.02.15–03.20, FOLD nurodo 03.15; aktuali atranka apribota Latvijos aplinkos objektais. Archidea alternatyvos ir RDPAD pradinis puslapis vėl pasiekti. „Jelgavniekiem“ nepavyko pasiekti; Stacijas, dalis pradinių adresų, pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis lieka riboti. Dalis pateiktų puslapių kopijų senesnės už šią patikrą.</p></details><details id="review20261202"><summary>Šaltinių patikra · 2026.12.02 · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 48 iš dalies, 2 nepasiekiami. Atrankos riba 2026.12.30. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2); jų pateikimo terminai nepasikeitė. Naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Savivaldybės 2026.12.01 naujiena patvirtina Šiaulių 2027.01.29 11:00 terminą ir elektroninį pateikimą per CVP IS. Per LAS perskaitytos Barona g. 84 sąlygos: 12 000 € be PVM atlygių ir premijų fondas, iki 10 000 € be PVM projektavimo sutartis; iki privalomų I etapo paraiškų liko tik 9 dienos, konkursas lieka pastabose. „Mano erdvės“ terminas pratęstas iki 12.08 (6 dienos); Latvijos dizaino apdovanojimams FOLD skelbia pratęsimą iki 12.10, pirminis puslapis neatnaujintas. Abu apdovanojimai aprašyti tik atrankos pastabose ir tik LT/LV objektams. Birštono dokumentų sąraše tebėra nutraukimo pranešimas. Stebėjime 4 kvietimai, apdovanojimų skiltyje 2. Archidea ir „Jelgavniekiem“ turinio patvirtinti nepavyko; Stacijas, RRTS bei dalis pradinių adresų neprieinami, alternatyvos patikrintos. Pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis nepatvirtinti; dalis puslapių kopijų senesnės.</p></details><details id="review20261201"><summary>Šaltinių patikra · 2026.12.01 · dalinė</summary><p>Aplankyti visi 70 ankstesni katalogo šaltiniai ir naujas „Baronese 84“ puslapis: iš viso 71 šaltinis, 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.29. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo pagrindinės lentelės konkurso nepatvirtinta. LAS paskelbtas Barona g. 84 konkursas Rygoje perkeltas iš stebėjimo į atrankos pastabas: I etapo paraiškos iki 2026.12.11 18:00, liko 10 dienų, nors konkursas trunka iki 2027.03.18. Stebėjimo skiltyje lieka 4 kvietimai. Birštono dokumentų sąraše tebėra nutraukimo pranešimas; PDF turinys neprieinamas. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. Jelgavos rajono mokyklų 2026.11.30 terminai jau praėję. LAAAB grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; Archidea pradinis ir A4D pakartotinis atvėrimas – timeout. Pasiekiami alternatyvūs adresai ir tikslinė paieška peržiūrėti. Pilnos CVP IS / EIS sąlygos, TED turinys ir visa registrų paieška neprieinami; dalis puslapių kopijų senesnės.</p></details><details id="review20261130"><summary>Šaltinių patikra · 2026.11.30 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.28. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą, nors pagrindinė kortelė rodo 2027.02.25; PDF turinys neprieinamas, todėl konkursas lieka atrankos pastabose. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. Abiejų Jelgavos rajono mokyklų EIS terminas 2026.11.30 11:00; jos lieka atrankos pastabose. Archidea pradinis ir alternatyvus adresai šiandien pasiekti. LAAAB tolesnė turinio peržiūra grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Dalies CVP IS ir EIS sąlygų, TED turinio bei pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. Peržiūrėti pasiekiami alternatyvūs adresai ir papildoma konkursų paieška.</p></details><details id="review20261129"><summary>Šaltinių patikra · 2026.11.29 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 46 iš dalies, 2 nepasiekiami. Atrankos riba 2026.12.27. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą, nors pagrindinė kortelė rodo 2027.02.25; PDF turinys neprieinamas, todėl konkursas lieka atrankos pastabose. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. LAAAB ir Klaipėdos rajono pradinis puslapis šiandien pasiekti. Archidea pradinis ir alternatyvus adresai grąžino timeout, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Dalies CVP IS ir EIS sąlygų, TED turinio bei pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. Peržiūrėti pasiekiami alternatyvūs adresai ir papildoma konkursų paieška.</p></details><details id="review20261128"><summary>Šaltinių patikra · 2026.11.28 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.26. Lentelėje lieka 5 konkursai (LT 3, LV 2); jų oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą; konkursas lieka atrankos pastabose, nors pagrindinė kortelė teberodo 2027.02.25. PDF turinys neprieinamas. Ulbrokos ir Daugpilio terminai bei premijos patikrinti oficialiose EIS / IUB kortelėse. Dalies CVP IS ir EIS sąlygų, TED turinio ir pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. LAAAB grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Klaipėdos rajono pradinis puslapis grąžino timeout, alternatyvi naujienų skiltis pateikė tik dalį turinio. Pasiekiami alternatyvūs adresai ir tikslinė paieška peržiūrėti.</p></details><details id="review20261127"><summary>Šaltinių patikra · 2026.11.27 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.25. Pagrindinėje lentelėje 5 konkursai (LT 3, LV 2). Birštono konkursas iškeltas: CVP IS dokumentų sąraše rastas papildymas Nr. 2 „Pranešimas Tiekėjams dėl pirkimo nutraukimo“ ir dokumentas „Dėl pirkimo nutraukimo_2026_11_20.pdf“, kurio aprašymas nurodo nutraukimą. Pagrindinėje kortelėje tebėra 2027.02.25, paties PDF turinio perskaityti nepavyko. Kitų penkių aktyvių konkursų terminai nepasikeitė. Ulbrokos ir Daugpilio terminai bei premijos papildomai patikrinti IUB. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS ir EIS sąlygų, TED turinio ir pilnos registrų paieškos pasiekti nepavyko. LAAAB turinio tikslinimas grąžino HTTP 429; „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Alternatyvūs adresai ir paieška peržiūrėti.</p></details><details id="review20261126"><summary>Šaltinių patikra · 2026.11.26 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 47 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.24. Pagrindinėje lentelėje 6 konkursai (LT 4, LV 2). Naujas Daugpilio kultūros rūmų lauko erdvės konkursas DVP 2026/199: 2027.01.13 14:00, 48 dienos, 6 000 € premijų fondas; projektavimo vertė nepaskelbta. Ulbrokos terminas pratęstas iki 2027.01.11 12:00, liko 46 dienos, todėl grąžintas į aktualią lentelę. Kitų aktyvių konkursų terminai nepasikeitė. Tarandės 12.22 terminas lieka per artimas (26 dienos). Perskaitytas Daugpilio oficialus IUB skelbimas, bet pilnų EIS ir dalies CVP IS sąlygų, TED turinio bei visos registrų paieškos aprėpties patvirtinti nepavyko. Archidea ir Ulbrokos užsakovo kortelė grąžino timeout; „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; pasiekiami alternatyvūs adresai ir paieškos peržiūrėti.</p></details><details id="review20261125"><summary>Šaltinių patikra · 2026.11.25 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 47 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.23. Pagrindinėje lentelėje 4 projektų konkursai, visi Lietuvoje; jų oficialūs pateikimo terminai nepasikeitė. Tarandės progimnazijos CVP IS terminas pratęstas iki 2026.12.22 10:00, tačiau liko 27 dienos, todėl konkursas lieka atrankos pastabose. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS ir EIS dokumentų, TED turinio, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. LAR ir Archidea pradinių puslapių timeout; alternatyvūs adresai pasiekti. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261124"><summary>Šaltinių patikra · 2026.11.24 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 23 patikrinti, 46 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.22. Pagrindinėje lentelėje liko 4 projektų konkursai, visi Lietuvoje. Ulbrokos konkurso EIS terminas 2026.12.21 12:00 nepasikeitė, tačiau liko 27 dienos, todėl jis perkeltas į atrankos pastabas. Kitų konkursų pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. Archidea ir Ulbrokos užsakovo kortelė grąžino timeout, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; alternatyvūs šaltiniai ir paieškos patikrinti.</p></details><details id="review20261123"><summary>Šaltinių patikra · 2026.11.23 · dalinė</summary><p>Aplankyti visi 69 ankstesni katalogo šaltiniai ir papildoma Latvijos kraštovaizdžio architektų asociacijos konkursų skiltis: iš viso 70 šaltinių, 23 patikrinti, 46 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.21. Lentelėje 5 projektų konkursai (LT 4, LV 1), oficialūs terminai nepasikeitė. Ulbrokai liko lygiai 28 dienos. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. VUGD saugos klasių konkurso rezultatai paskelbti, naujo kvietimo nėra. Dalies CVP IS, EIS ir TED dokumentų, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis puslapių kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. „Jelgavniekiem“ HTTP 403, Stacijas HTTP 406; RRTS puslapis nepateikė sąlygų, oficialios organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261122"><summary>Šaltinių patikra · 2026.11.22 · dalinė</summary><p>Aplankyti visi 69 katalogo šaltiniai: 25 patikrinti, 43 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.20. Lentelėje 5 projektų konkursai (LT 4, LV 1); oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Šiaulių dokumentų sąraše matomi 11.18 termino pratęsimo DOCX ir „12_Kubai_04“ PDF; jų turinys neperskaitytas. Panerių teritorijos sąnaudų ir naudos analizė yra įprastas paslaugų pirkimas. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko; kai kurių kopijų nuskaitymo datos ankstesnės. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261121"><summary>Šaltinių patikra · 2026.11.21 · dalinė</summary><p>Aplankyti visi 68 ankstesni katalogo šaltiniai ir papildomas „Archnews“ konkursų katalogas: iš viso 69 šaltiniai, 25 patikrinti, 43 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.19. Lentelėje 5 projektų konkursai (LT 4, LV 1); oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Pridėtos oficialių Birštono ir Šiaulių termino pakeitimų TED nuorodos, jų pilnas turinys neprieinamas. Dalies CVP IS ir EIS sąlygų bei pilnos registrų paieškos perskaityti nepavyko; kai kurių kopijų nuskaitymo datos ankstesnės. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261120"><summary>Šaltinių patikra · 2026.11.20 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai: 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.18. Lentelėje 5 projektų konkursai (LT 4, LV 1). Šiaulių meninių akcentų terminas CVP IS pratęstas iki 2027.01.29 11:00, todėl konkursas grąžintas į lentelę; liko 70 dienų. Tai pradinis įrašas, pranešimas nekartojamas. Kitų keturių konkursų terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko; kai kurių paieškų kopijos senesnės už patikrą. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; alternatyvūs organizatorių šaltiniai peržiūrėti.</p></details><details id="review20261119"><summary>Šaltinių patikra · 2026.11.19 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.17. Lentelėje 4 projektų konkursai (LT 3, LV 1); oficialūs pateikimo terminai ir paskelbtos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Tarandės ir Rygos stogo sodo konkursams iki 12.15 liko 26 dienos, jie lieka atrankos pastabose. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko. „Jelgavniekiem“ grąžino HTTP 403; Stacijas ir RRTS puslapiams HTTP 406, rezultatų informaciją pateikė organizatoriai.</p></details><details id="review20261118"><summary>Šaltinių patikra · 2026.11.18 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.16. Lentelėje liko 4 konkursai (LT 3, LV 1). Birštono pateikimo terminas CVP IS pratęstas iki 2027.02.25 15:00, klausimai iki 2027.02.02 15:00. Tarandės progimnazija ir Rygos „Hartmaņa kvartāls“ stogo sodas perkelti į pastabas, iki 12.15 liko 27 dienos. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko.</p></details><details id="review20261117"><summary>Šaltinių patikra · 2026.11.17 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.15. Lentelėje liko šeši konkursai (LT 4, LV 2). Tarandės progimnazijos ir Rygos stogo sodo konkursams liko po 28 dienas. Kitų terminų ar paskelbtų sumų pakeitimų nerasta. Kernavės Kerniaus g. konkurso rezultatai patikrinti CVP IS ir įtraukti į atrankos pastabas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos atverti nepavyko.</p></details><details id="review20261116"><summary>Šaltinių patikra · 2026.11.16 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.14. Pagrindinėje lentelėje liko 6 projektų konkursai (LT 4, LV 2). Naujo tinkamo projekto konkurso nepatvirtinta, esamų pateikimo terminai nesikeitė. „Bonava“ patvirtina Rygos stogo sodo konkurso adresą, terminą ir 2 400 € premijų fondą. „Structum“ 13-ajam ciklui skelbia 15 000 € premijų fondą, pateikimo data nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei kai kurių paieškų nepasiekiami.</p></details><details id="review20261115"><summary>Šaltinių patikra · 2026.11.15 · dalinė</summary><p>Aplankytas visas 65 šaltinių katalogas. 25 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.13. Pagrindinėje lentelėje 6 projektų konkursai (LT 4, LV 2). Pridėtas „Hartmaņa kvartāls“ stogo sodo eskizų konkursas Rygoje. Pateikimo terminas 2026.12.15, premijų fondas 2 400 €. Anksčiau įtrauktų konkursų terminų pakeitimų nerasta. Dalis CVP IS, EIS, TED ir naujo Rygos konkurso dokumentų liko neprieinami.</p></details><details id="review20261114"><summary>Šaltinių patikra · 2026.11.14 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 24 šaltiniai patikrinti, 38 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.12. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir paskelbtų sumų pakeitimų nerasta. Plikakalnio atodangos aikštelės projektavimas Vilniuje pažymėtas atrankos pastabose kaip pagal kainą vertinamas paslaugų pirkimas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261113"><summary>Šaltinių patikra · 2026.11.13 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 23 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.11. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir paskelbtų sumų pakeitimų nerasta. Ulbrokos terminą 2026.12.21 12:00 patvirtina EIS ir IUB. Oficialios „JUNG loves“ taisyklės patvirtina terminą 2027.02.12 ir Lietuvoje įgyvendintų projektų kriterijų. Trijų kviestinių konkursų Savanorių pr. 178B pateikimas baigėsi 2026.11.12 12:00. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261112"><summary>Šaltinių patikra · 2026.11.12 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 23 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.10. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir žinomų sumų pakeitimų nerasta. Sendvario konkursas baigtas ir pasirašyta projektavimo sutartis. Katalogas papildytas Klaipėdos rajono savivaldybe ir Latvijos IUB duomenimis paremtu CPV 71 katalogu. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261111"><summary>Šaltinių patikra · 2026.11.11 · dalinė</summary><p>Aplankytas visas 61 šaltinių katalogas. 23 šaltiniai patikrinti, 37 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.09. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir žinomų sumų pakeitimų nerasta. Ulbrokos darbų terminą 2026.12.21 12:00 patvirtina EIS ir IUB. SIRIN Park Airport perkeltas iš stebėjimo į atrankos pastabas, nes toliau dalyvauja šešios atrinktos komandos. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261110"><summary>Šaltinių patikra · 2026.11.10 · dalinė</summary><p>Aplankytas visas 61 šaltinių katalogas: 24 patikrinti, 36 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.08. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Pateikimo terminų ir žinomų sumų pakeitimų nerasta. Ulbrokos darbų terminą 2026.12.21 12:00 patvirtina IUB. Gervėčių g. 4 uždaras konkursas ir Klaipėdos karininkų ramovės projektavimo paslaugų pirkimas paaiškinti atrankos pastabose. Katalogas papildytas „Linstow Baltic“ ir LVRTC šaltiniais. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos patvirtinti nepavyko.</p></details><details id="review20261109"><summary>Šaltinių patikra · 2026.11.09 · dalinė</summary><p>Aplankyti visi 58 šaltiniai: 24 patikrinti, 31 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.07. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Pateikimo terminai ir žinomos sumos nepasikeitė. Ulbrokos EIS kortelėje apžiūra numatyta 2026.11.10 10:00. Pagal anksčiau perskaitytas sąlygas į ją registruojamasi iki 2026.11.09 16:00 Rygos laiku. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos patvirtinti nepavyko.</p></details><details id="review20261108"><summary>Šaltinių patikra · 2026.11.08 · dalinė</summary><p>Aplankyti visi 57 šaltiniai: 24 patikrinti, 30 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.06. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1); terminai nepasikeitė. Ropažų savivaldybės kortelė patvirtina Ulbrokos terminą ir fizinį pristatymo adresą; IUB nurodo elektroninį pateikimą, todėl prieš teikiant reikia užsakovo patvirtinimo. Klaipėdos savivaldybė patvirtina Tauralaukio terminą ir 40 000 € premijų fondą. Į stebėjimą įtrauktas Salaspilio parkas: taryba patvirtino 30 000 € premijų fondą, viešas pateikimo terminas nepatvirtintas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei registrų paieškų nepasiekiami.</p></details><details id="review20261107"><summary>Šaltinių patikra · 2026.11.07 · dalinė</summary><p>Aplankyti visi 56 šaltiniai: 24 patikrinti, 29 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.05. Aktualūs 5 projektų konkursai (LT 4, LV 1). Ulbroka grąžinta į lentelę: EIS ir IUB patvirtino 2026.12.21 12:00, tačiau pateikimo būdą dar reikia tikslinti. Du Rygos konkursai stebėjime, nes rasti sąlygų derinimo sprendimai, o vieši pateikimo terminai nepatvirtinti. Įgyvendintų darbų skiltis papildyta „JUNG loves“ apdovanojimais (iki 2027.02.12). Naujų patvirtintų projektų konkursų nerasta. Pilna registrų ir dalies sąlygų dokumentų aprėptis nepatvirtinta. Stacijas, RRTS ir Jelgavniekiem puslapiai nepasiekiami.</p></details><details id="review20261106"><summary>Šaltinių patikra · 2026.11.06 · dalinė</summary><p>Aplankyti visi 53 katalogo šaltiniai: 20 patikrinti, 30 iš dalies, 3 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje; oficialūs terminai nepasikeitė. Vilniaus savivaldybė patvirtino 26 000 € Filaretų g. 19 darželio premijų fondą, iš jo 11 000 € nugalėtojui. PVM ir projektavimo sutarties vertė nepatvirtinti. Naujo tinkamo projekto konkurso nepatvirtinta. Atrankos riba 2026.12.04. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami; antrinis katalogas rodo 12.21 terminą. CVP IS dokumentų paketų, dalies TED skelbimų ir pilnų registrų paieškų aprėptis nepatvirtinta. Nepasiekiami Stacijas, RRTS ir Jelgavniekiem puslapiai.</p></details><details id="review20261105"><summary>Šaltinių patikra · 2026.11.05 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 29 iš dalies, 3 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje; oficialūs terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta, boto eilė nepildyta. Atrankos riba 2026.12.04. Tauralaukiui liko 76 dienos, Tarandei 40, Filaretų darželiui 68, Birštonui 82. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami, nors antrinis katalogas teberodo 12.21 terminą. CVP IS dokumentų paketų, TED turinio ir pilnų registrų paieškų aprėptis nepatvirtinta; dalis pateiktų interneto kopijų senesnės už patikros datą. Stacijas ir RRTS HTTP 406, Jelgavniekiem HTTP 403. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261104"><summary>Šaltinių patikra · 2026.11.04 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje. Tauralaukio terminas CVP IS pratęstas iki 2027.01.20 15:00 (77 dienos), todėl konkursas grąžintas į lentelę; tai baseline įrašas, boto pranešimas nekartojamas. Utenai liko 27 dienos, ji perkelta į pastabas. „Mano erdvė“ apdovanojimui iki 12.01 liko 27 dienos, jis taip pat perkeltas į pastabas. Naujų patvirtintų LT/LV projektų konkursų neaptikta. Atrankos riba 2026.12.04. Ulbrokos EIS/IUB ir DOCX nepasiekiami; lieka stebėjime. CVP IS dokumentų paketų, TED ir pilnų registrų paieškų aprėptis nepatvirtinta; dalis interneto įrankio kopijų senesnės už patikros datą. Stacijas ir RRTS puslapiai HTTP 406. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261103"><summary>Šaltinių patikra · 2026.11.03 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 4 konkursai, visi Lietuvoje. Abiem Jelgavos mokykloms liko 27 dienos, todėl jos perkeltos į atrankos pastabas; Utenai liko lygiai 28 dienos. Oficialūs terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Ulbroka lieka stebėjime: VissVienā rastas 12.21 įrašas, bet pirminiai EIS/IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai, EIS mokyklų DOCX ir pilnos registrų paieškos nepasiekiami arba riboti; dalis interneto įrankio kopijų senesnės už šios patikros datą. Stacijas ir RRTS puslapiai HTTP 406. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261102"><summary>Šaltinių patikra · 2026.11.02 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 29 iš dalies, 3 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2), oficialių kortelių terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Abiem Jelgavos mokykloms liko lygiai 28 dienos, Utenai 29. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai ir EIS mokyklų DOCX nepasiekiami, todėl pilna dokumentų redakcijų bei registrų paieškų patikra nepatvirtinta. Stacijas ir RRTS puslapiai HTTP 406; Lietuvos architektų rūmų pradinis ir alternatyvus puslapis nepasiekiami. Dalis interneto įrankio kopijų nuskaitytos anksčiau už šios patikros datą. Tik patvirtintos fizinės LT/LV projektų vietos. Pataisyta pasenusi CUTOFF reikšmė ir suvienodintos šaltinių patikrų datos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261101"><summary>Šaltinių patikra · 2026.11.01 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2), oficialių kortelių terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Abiem Jelgavos mokykloms liko 29 dienos, Utenai 30. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai ir EIS mokyklų DOCX nepasiekiami, todėl pilna dokumentų redakcijų bei registrų paieškų patikra nepatvirtinta. Stacijas ir RRTS puslapiai HTTP 406; LAS skelbia ankstesnius RRTS rezultatus. Dalis interneto įrankio kopijų nuskaitytos anksčiau už šios patikros datą. Tik patvirtintos fizinės LT/LV projektų vietos.</p></details><details id="review20261031"><summary>Šaltinių patikra · 2026.10.31 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 22 patikrinti pagal prieinamą turinį, 28 iš dalies, 2 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2). Naujas Filaretų g. 19 darželio rekonstrukcijos konkursas patvirtintas CVP IS 10263799: iki 2027.01.12 11:00, 73 dienos. Sąlygų ZIP ir TED turinys nepasiekiami, todėl sumos ir detalūs reikalavimai nepatvirtinti. Šiauliai perkelti į atrankos pastabas: 27 dienos. Ulbroka lieka stebėjime, EIS/IUB ir DOCX nepasiekiami. Pilna CVP IS, IUB/EIS paieškų ir dokumentų redakcijų aprėptis nepatvirtinta; Stacijas/RRTS HTTP 406. Šaltinių kopijų nuskaitymo datos gali būti ankstesnės už šios patikros datą. Tik patvirtintos fizinės LT/LV projekto vietos.</p></details><details id="review20261030"><summary>Šaltinių patikra · 2026.10.30 · dalinė</summary><p>Istorinė patikra: 6 konkursai, naujų nepatvirtinta. Naujausia patikros apimtis pateikta aukščiau.</p></details><details id="review20261028"><summary>Šaltinių patikra · 2026.10.28 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261027"><summary>Šaltinių patikra · 2026.10.27 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261026"><summary>Šaltinių patikra · 2026.10.26 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261025"><summary>Visų šaltinių patikra · 2026.10.25</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261024"><summary>Visų šaltinių patikra · 2026.10.24</summary><p>Aplankyti visi 50 katalogo LT/LV šaltinių: 38 sėkmingai, 12 iš dalies. Visi 10 esamų konkursų oficialūs terminai nepasikeitė ir atitinka ≥28 dienas. CVP IS paieškoje nuo 2026.11.21 perskaityti visi 19 rezultatų dviejuose puslapiuose; šeši tinkami konkursai jau sąraše. EIS patikrintos trys Latvijos kortelės ir dokumentų metaduomenys, Ulbrokos naujo paaiškinimo dėl pateikimo neatitikimų nėra. VVK naujienos ir apžvalga šiandien tiesiogiai pasiekti HTTP 200: S. Daukanto 10.22 straipsnis pristato jau pateiktus darbus. FOLD #4 kvietimai peržiūrėti, naujo tinkamo projekto konkurso nepatvirtinta. Pranešimų eilė nepildyta. RDPAD tiesioginės prieigos peradresavimo kilpa; Rygos, Jelgavos, Kultūros ministerijos ir vienos OPP užklausos 503; ribota IUB/EIS bendrų paieškų, mokamų katalogų ir Alytaus/Utenos archyvų aprėptis. Detalės prie kiekvieno šaltinio.</p></details><details id="review20261023"><summary>Visų šaltinių patikra · 2026.10.23</summary><p>Aplankyti visi 49 ankstesni katalogo šaltiniai ir nauja OPP IUB duomenų paieška: iš viso 50, 37 sėkmingai, 13 iš dalies. CVP IS paieškoje nuo 2026.11.20 perskaitytas 21 rezultatas trijuose puslapiuose. Naujas Ulbrokos kompleksas patvirtintas pagal EIS, IUB ir perskaitytą DOCX: iki 2026.12.21 12:00, 18 000 € prizų su PVM. Oficialiose sąlygose ir IUB skiriasi pateikimo būdas, voko pavyzdyje likusi 11.19 data; neatitikimai pažymėti įraše. Devynių ankstesnių konkursų terminai nepasikeitė. Tauralaukio atsakyme patikslintas brėžinio ir maketo mastelis bei pridėtos SHP ribos. FOLD spalio #4 parodos, gaminių dizainas ir finansavimo kvietimai atskirti. VVK tiesioginė prieiga 521 / timeout, RDPAD peradresavimo kilpa, Rygos/Jelgavos/Kultūros ministerijos 503, IUB ir EIS bendros paieškos aprėptis ribota; taip pat mokami katalogai, OPP ir savivaldybių archyvai. Detalės kataloge.</p></details><details id="review20261022"><summary>Visų šaltinių patikra · 2026.10.22</summary><p>Patikrinti visi 49 katalogo šaltiniai: 39 sėkmingai, 10 iš dalies. CVP IS paieškoje nuo 2026.11.19 perskaityti visi 18 rezultatų abiejuose puslapiuose. Rastas ir pagal oficialias sąlygas bei TED patvirtintas naujas Birštono administracinio pastato konkursas iki 2027.01.26. Aštuonių ankstesnių konkursų oficialūs terminai nepasikeitė. RDPAD paieška pateko į peradresavimo kilpą; Rygos, Jelgavos ir Kultūros ministerijos puslapiai grąžino 503. IUB pateikė tik JavaScript apvalkalą, EIS pilna paieška grąžino sistemos klaidą, bet abi mokyklų kortelės pasiektos. Dalies mokamų katalogų ir Alytaus/Utenos archyvų aprėptis ribota. Išsami kiekvieno šaltinio pastaba pateikta kataloge.</p></details><details id="review20261021"><summary>Visų šaltinių patikra · 2026.10.21</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="previousReview"><summary>Visų šaltinių patikra · 2026.10.20</summary><p>Aplankyti visi 44 pradiniai šaltiniai ir 5 nauji. CVP IS paieškoje nuo 2026.11.17 patikrinta 10 rezultatų; EIS metu konkursų paieškoje – 2. Patvirtinti 2 nauji konkursai Latvijoje. IUB API grąžino HTTP 500, RDPAD adresai pateko į peradresavimo kilpą; Iepirkumi/LookUP pilna bazė ribojama, Alytaus/Klaipėdos/Utenos savivaldybių archyvų aprėptis dalinė. Šaltinių būsenos ir tikros patikros datos pateiktos kataloge. Toliau palikta istorinė 2026.10.19 keturių šaltinių patikra ir ankstesnės atrankos pastabos.</p></details><details open id="sourceReview"><summary>Pakartotinė keturių šaltinių patikra · 2026.10.19</summary><p>Patikrinti visi keturi papildomai nurodyti puslapiai ir aktualių konkursų įrašai. Naujo kriterijus atitinkančio konkurso nerasta: pagrindinėje lentelėje lieka 5 konkursai. Pasikartojantys kvietimai nedubliuojami.</p><div class="tablewrap"><table class="exclusions"><thead><tr><th>Patikrintas šaltinis</th><th>Patikros rezultatas</th></tr></thead><tbody><tr><td><a href="https://www.archkon.lt/" target="_blank" rel="noopener noreferrer">Arch.kon. ↗</a></td><td>Alytaus biblioteka ir Utenos sporto kompleksas jau pagrindinėje lentelėje. Švenčionėliai neatitinka termino pagal CVP IS; Islandijos g. konkursas ir archyviniai kvietimai pasibaigę.</td></tr><tr><td><a href="https://pilotas.lt/kategorija/architektura/konkursai/" target="_blank" rel="noopener noreferrer">PILOTAS.LT · konkursai ↗</a></td><td>Naujausi brigados mokyklos, VU ir Rokiškio straipsniai skelbia jau pateiktas idėjas. Papildomo kvietimo su bent 28 dienomis pasirengti nerasta.</td></tr><tr><td><a href="https://www.vilniausvystymas.lt/architekturiniai-konkursai/" target="_blank" rel="noopener noreferrer">Vilniaus vystymas · architektūriniai konkursai ↗</a></td><td>Senesnė apžvalga papildomai tikrinta su 2026 m. konkursų naujienomis. Tarandė jau įtraukta; brigados mokyklos, Medeinos ir Pavilnionių darbai pateikti, S. Daukanto terminas praėjęs.</td></tr><tr><td><a href="https://www.architektusajunga.lt/category/konkursai/las-konkursai/" target="_blank" rel="noopener noreferrer">LAS · LAS konkursai ↗</a></td><td>Priešpilio II etapo projektai eksponuojami, Palangos nugalėtojai paskelbti, „Žvilgsnis į save 2026“ jau vertinamas. Papildomo tinkamo atviro kvietimo nerasta.</td></tr></tbody></table></div></details><details open><summary>Kaip atrinkti konkursai</summary><p>Darbų pateikimas nuo 2027-01-03, skaičiuojant bent 28 kalendorines dienas nuo 2026-12-06. Riba kiekvienos patikros metu slenka pagal Europe/Vilnius kalendorinę datą. Pagrindinėje lentelėje – oficialiai patvirtinti projektų ir idėjų konkursai. Rezultatų parodos, rangos pirkimai, rinkos konsultacijos ir vien kainos pagrindu perkamas projektavimas neįtraukti. Keliuose šaltiniuose pasikartojantis konkursas rodomas vieną kartą.</p></details><details open><summary>Kodėl biudžetai atskiruose stulpeliuose</summary><p>Prizų fondas yra konkursinių premijų suma. Projektavimo vertė – galimos tolesnės sutarties arba honoraro dydis. Statybos / realizacijos vertė – pastato statyba arba visas pagaminimo ir įrengimo paketas. Pavyzdžiui, Šiaulių 817 355,37 € apima projektavimą, sukūrimą ir įrengimą; tai nėra vien architekto honoraras.</p></details><details><summary>Kur rasti visas dalyvavimo ir kvalifikacijos sąlygas</summary><p>Pagrindinėje lentelėje pateikta svarbiausia viešai patvirtinta santrauka. Teisinė kvalifikacija, sudėtis, anonimiškumas, darbų apimtis ir aktualūs pakeitimai nustatyti originaliuose konkurso dokumentuose. CVP IS bei EIS skelbimai ir oficialūs pakeitimai turi pirmenybę prieš naujienų portalų santraukas. Atskiro ankstesnio registracijos termino patvirtintų konkursų viešose santraukose nenustatyta; registracijos ir kvalifikacijos dokumentus būtina tikrinti nurodytoje sistemoje.</p></details><h3 style="font:24px Georgia,serif;margin:30px 0 15px">Svarbiausi atmesti ar pataisyti įrašai</h3><div class="tablewrap"><table class="exclusions"><thead><tr><th>Konkursas</th><th>Data / faktas</th><th>Atrankos sprendimas</th><th>Šaltinis</th></tr></thead><tbody id="auditRows"></tbody></table></div></section>
-<div class="notice">Projekto vieta – tik Lietuva arba Latvija. Skelbimas LT ar LV portale savaime neatitinka šio kriterijaus.</div><div class="method"><div><h3>Patikrinta data, o ne automatinis atnaujinimas</h3><p>Ši apžvalga atnaujinta 2026-12-10. Patikros pradžios laikas nėra užbaigimo laikas; paskutinės patikros aprėptis ir ribos pateiktos kataloge. Naršyklė pati netikrina originalių šaltinių. Prie kiekvieno įrašo paliktos originalių dokumentų nuorodos.</p></div><div><h3>Kuo remtasi</h3><p>Profesinių organizacijų ir sektoriaus portalai tikrinti kartu su CVP IS, Latvijos IUB / EIS, savivaldybių ir organizatorių informacija. Nepatvirtintos sumos nebuvo prilygintos nuliui ar išvestos iš kitų metų konkursų.</p></div></div><footer><span>ARCHITEKTŪROS KONKURSAI · LT / LV</span><span>Patikra 2026.12.10 · Riba 2027.01.07 · 72 šaltiniai · dalinė aprėptis</span></footer></main><div id="toast" class="toast" hidden role="status"></div>
+<section class="panel" id="audit" hidden><div class="sectionhead"><h2>Atrankos logika ir neatitikimai</h2><p>Paskutinė patikra 2026.12.11 · dalinė aprėptis</p></div><details open id="latestReview"><summary>Šaltinių patikra · 2026.12.11 · dalinė</summary><p>Aplankyti visi 72 LT/LV katalogo šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.08. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus; žinomų prizų ir projektavimo sumų pakeitimų nepatvirtinta. Tauralaukio klausimų data pagal oficialų PDF lieka 2026.12.27 23:59, kortelėje ankstesnė data. Latvijos dizaino apdovanojimų paraiškų puslapyje rudens terminas pratęstas iki 2026.12.17 (6 dienos); pastaba taikoma tik LV aplinkos objektams, į aktualius apdovanojimus negrąžinta. Barona g. 84 I etapo paraiškos iki šiandien 12.11 18:00; „Hartmaņa kvartāls“ iki 12.15 (4 dienos), Turaidos ekspozicija iki 2027.01.06 (26 dienos). Šie kvietimai neatitinka 28 dienų kriterijaus. Naujausia FOLD suvestinė patikrinta pagal fizinę objekto vietą. Paieškoje rastas LITEXPO 7121989 konkursas baigėsi 2026.04.22; į aktualius negrąžintas. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji forma šįkart skaitoma, tačiau pilna paieškos rezultatų ir dokumentų aprėptis nepatvirtinta; IUB bendras puslapis be skaitomo turinio. Pilni sąlygų paketai, mokamos bazės ir dalis archyvų neperskaityti. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami; kiti sutrikę adresai papildyti alternatyvomis ir tiksline paieška. Dalis interneto išrašų ankstesnio aktualumo. Patikra dalinė.</p></details><details id="review20261210"><summary>Šaltinių patikra · 2026.12.10 · dalinė</summary><p>Aplankyti visi 71 iki patikros buvę LT/LV katalogo šaltiniai ir papildomai rastas oficialus Turaidos muziejaus konkursų puslapis; kataloge dabar 72 šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.07. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus. Tauralaukio klausimų data pataisyta į 2026.12.27 23:59 pagal oficialų pakeitimo PDF; kortelėje likusi ankstesnė data pažymėta kaip neatitikimas. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. Turaidos ekspozicijos idėjos konkursas Siguldoje iki 2027.01.06 14:00 turi tik 27 dienas, todėl į aktualią lentelę neįtrauktas. Barona g. 84 privalomoms paraiškoms liko 1 diena; „Hartmaņa kvartāls“ – 5 dienos. Naujausia FOLD 2026.12.10 suvestinė tikrinta pagal objekto vietą. Plikių ir Tauragės projektavimo paslaugų pirkimai neįtraukti kaip nepatvirtinti idėjos konkursai. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna registrų paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pradinis puslapis ir dizaino apdovanojimų paraiškų puslapis šįkart skaitomi. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami, dalis kitų adresų pasiekta per alternatyvas; pakartotiniai agregatorių išrašai skirtingo aktualumo. Patikra dalinė.</p></details><details id="review20261209"><summary>Šaltinių patikra · 2026.12.09 · dalinė</summary><p>Aplankyti visi 71 LT/LV katalogo šaltiniai: 18 patikrintų pagal prieinamą turinį, 52 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.06. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė; naujų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. Perskaitytos šešios LT oficialios kortelės bei skelbimų PDF ir abi aktualios LV kortelės bei IUB skelbimai. Prizų, honorarų ir bendrų verčių pakeitimų nepatvirtinta. LAS Kauno organizatoriaus Birštono straipsnis atnaujintas 2026.12.07 ir jau patvirtina naujos procedūros 10712325 terminą 2027.02.26 15:00; pridėta nuoroda. Ankstesnė 10070039 procedūra negrąžinta. Barona g. 84 privalomos paraiškos iki 12.11 18:00 (2 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. EIS bendroji paieška neprieinama, IUB bendras puslapis neskaitomas; pilna CVP IS/EIS/IUB paieškų, sąlygų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta. RDPAD pagrindinis puslapis neprieinamas, naujienų ir tarybos sprendimo alternatyvos pasiektos. Dizaino apdovanojimų paraiškų puslapis rodo prieigos tikrinimą, oficialus datų puslapis pasiektas. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Dalis interneto kopijų ankstesnio aktualumo. Patikra dalinė.</p></details><details id="review20261208"><summary>Šaltinių patikra · 2026.12.08 · dalinė</summary><p>Aplankyti visi 71 LT/LV katalogo šaltinis: 19 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.05. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Visų aštuonių darbų terminai nepasikeitė. Naujų patvirtintų konkursų neaptikta, boto eilė nepildyta. Šiandien pirmą kartą pasiektas Bagaslaviškio 10741989 oficialus projekto konkurso PDF: 14 000 € premijų fondas (7 000 / 5 000 / 2 000 €), premijų PVM nenurodytas; elektroninis vieno pasiūlymo pateikimas lietuvių kalba iki 2027.02.10 00:00 (64 dienos), sutartis su vienu laimėtojų. Atskiras honoraras ir pilni dalyvavimo reikalavimai nepatvirtinti. Perskaityti šeši LT skelbimų PDF ir abu LV IUB skelbimai. Kretingos kiemų 10774986 ir Tauragės bibliotekos 10726620 pirkimai nėra patvirtinti projekto konkursai, neįtraukti. Barona g. 84 privalomos paraiškos iki 12.11 (3 dienos) neleidžia grąžinti į aktualius. Mišrūs portalai tikrinti pagal fizinę projekto vietą. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir archyvų aprėptis nepatvirtinta; dalis išrašų skirtingo aktualumo. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Patikra dalinė.</p></details><details id="review20261207"><summary>Šaltinių patikra · 2026.12.07 · dalinė</summary><p>Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas pagal prieinamą turinį, 50 iš dalies. Atrankos riba 2027.01.04. Naujas Bagaslaviškio socialinės globos namų konkursas (CVP IS 10741989), paskelbtas 2026.12.07: darbai iki 2027.02.10 00:00 Europe/Vilnius, liko 65 dienos. Oficialios CVP IS kortelės ir naujausių pirkimų sąrašo duomenys patvirtina atvirą architektūrinį projekto konkursą ir objektą Kaštonų g. 4, Bagaslaviškyje, Širvintų r. sav., Lietuvoje. Bendra numatoma vertė 340 000 €, PVM nenurodytas; premijos, atskiras projektavimo honoraras ir statybos biudžetas nepatvirtinti. Jo skelbimo PDF, TED turinys ir pilnos sąlygos neprieinami; registracijos bei detalūs dalyvavimo reikalavimai nepatikrinti. Lentelėje 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Septynių ankstesnių konkursų terminai nepasikeitė; perskaityti penki LT skelbimų PDF ir abu aktualūs LV IUB skelbimai. Tauralaukio klausimams taikomas PDF terminas 2026.12.27 23:59. Tarandė iki 12.22 (15 dienų), Barona g. 84 I etapo paraiškos iki 12.11 18:00 (4 dienos), todėl lieka pastabose. Mišrių portalų kvietimai tikrinti pagal fizinę objekto vietą. Jelgavniekiem pradinis puslapis šįkart pasiektas, straipsnis neprieinamas. Pilna CVP IS/EIS/IUB paieškų, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis nepatvirtinta. Keli adresai pasiekti tik per oficialias alternatyvas; dalis interneto kopijų ankstesnės už patikrą. Patikra dalinė.</p></details><details id="review20261206"><summary>Šaltinių patikra · 2026.12.06 · dalinė</summary><p>Aplankytas visas 71 LT/LV šaltinio katalogas: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.03. Įtraukta Gargždų parko skulptūrinė kompozicija baronui Eugenijui Renei atminti (CVP IS 10624589): iki 2027.02.26 09:30, 82 dienos; bendra pirkimo vertė 82 644,63 € be PVM, atskiros premijos ir projektavimo honoraras nepatvirtinti. Paskelbta 2026.11.26, šiandien pirmą kartą aptikta šioje apžvalgoje. Oficialus PDF ir kortelė patvirtina atvirumą ir LT vietą; pilnos sąlygos neprieinamos. Lentelėje 7 konkursai (LT 5, LV 2), 1 apdovanojimas, 4 stebėjimo įrašai. Ankstesnių šešių darbų terminai nepasikeitė. Tauralaukio klausimų terminas patikslintas pagal oficialų pakeitimo PDF: 2026.12.27 23:59; kortelėje likęs senas terminas. Birštono naujas PDF vėl pasiektas ir premijos patvirtintos. Tarandė iki 12.22 (16 dienų), Barona g. 84 privalomas I etapas iki 12.11 18:00 (5 dienos), todėl į aktualius negrąžinti. FOLD naujausia suvestinė patikrinta pagal fizinę objekto vietą. IUB bendroji paieška neskaitoma, pilnos CVP IS/EIS paieškos ir dokumentų bei dalies archyvų aprėptis ribota. „Jelgavniekiem“ nepasiekiamas; keli kiti adresai papildyti oficialiomis alternatyvomis. Dalis pateiktų puslapių kopijų senesnės už patikrą. Patikra dalinė.</p></details><details id="review20261205"><summary>Šaltinių patikra · 2026.12.05 · dalinė</summary><p>Aplankyti visi 71 katalogo LT/LV šaltiniai: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.02. Lieka 6 projektų konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių aktualių konkursų oficialūs terminai nepasikeitė. Naujų patvirtintų konkursų nerasta, boto eilė nepildyta. Birštono 10712325 pristatymas jau patvirtintas sent ankstesnėje patikroje ir nekartotas. Naujas Kazlų Rūdos 10727737 pirkimas atmestas: kainos pagrindu perkamos projektavimo paslaugos. Barona g. 84 privalomas I etapas iki 12.11 18:00 (6 dienos), Tarandė iki 12.22 (17 dienų) – nepakanka pasirengimo laiko. Perskaityti Filaretų, Tauralaukio ir Šiaulių oficialūs skelbimų PDF bei Ulbrokos ir Daugpilio IUB skelbimai. Birštono naujas PDF šįkart neprieinamas, ankstesnio tos pačios procedūros skelbimo duomenys išsaugoti. IUB bendroji paieška neskaitoma; pilnos CVP IS/EIS paieškos, dokumentų paketų, mokamų katalogų ir dalies archyvų aprėptis ribota. Jelgavniekiem neprieinamas; keli nepasiekiami adresai papildyti oficialiomis alternatyvomis. Tai dalinė patikra, ne patvirtinimas, kad visuose šaltiniuose naujienų nėra.</p></details><details id="review20261204Supplement"><summary>Birštono papildoma patikra · 2026.12.04</summary><p>Papildoma Birštono patikra 2026.12.04: perskaitytas naujos procedūros CVP IS 10712325 oficialus 4 p. skelbimas apie projekto konkursą. Patvirtinta atvira procedūra, fizinė vieta Birštone, pateikimas 2027.02.26 15:00 (84 dienos), klausimai iki 2027.02.03 15:00 ir 25 000 € prizų fondas (12 000 / 8 000 / 5 000 €; PVM nenurodytas). Konkursas perkeltas iš stebėjimo į pagrindinę lentelę: dabar 6 konkursai (LT 4, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Bendra pirkimo vertė 413 223,14 € neįvardyta kaip atskiras projektavimo honoraras; pilnos sąlygos ir statybos biudžetas nepatvirtinti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Tai tikslinė papildoma patikra, ne pakartotinė visų 71 šaltinio peržiūra.</p></details><details id="review20261204Morning"><summary>Šaltinių patikra · 2026.12.04 · rytinė · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.01. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), jų terminai ir žinomos sumos nepasikeitė. Šiaulių CVP IS pagrindinė kortelė vėl pasiekta. Rasta nauja 2026.12.03 paskelbta Birštono procedūra CVP IS 10712325, pateikimas iki 2027.02.26 15:00 (84 dienos), klausimai iki 02.03 15:00. Objekto vieta Birštone patvirtinta, tačiau naujos sąlygos ir TED turinys neprieinami: kvietimas pridėtas į stebėjimą, ankstesnės premijos ir honoraras neperkelti. Ankstesnis pirkimas 10070039 lieka nutrauktas. Naujo patvirtinto pagrindinės lentelės konkurso neįtraukta, boto eilė nepildyta. „Auksinė paletė“ iškelta į pastabas: iki privalomos 12.31 registracijos liko 27 dienos; apdovanojimų skiltyje lieka 1 įrašas, stebėjime 5. Savanorių pr. 178B organizatoriaus puslapyje paskelbti uždarų konkursų nugalėtojai. FOLD 2026.12.03 suvestinė peržiūrėta pagal fizinės LT/LV vietos kriterijų. „Jelgavniekiem“, dalis pradinių adresų ir pilni CVP IS / EIS bei TED dokumentai neprieinami; pilnos registrų paieškos aprėptis nepatvirtinta, dalis puslapių kopijų senesnės.</p></details><details id="review20261203"><summary>Šaltinių patikra · 2026.12.03 · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.31. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2), 2 apdovanojimai ir 4 stebėjimo kortelės. Esamų konkursų pateikimo terminai ir žinomos sumos nepasikeitė; naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Filaretams liko 40 dienų, Tauralaukiui 48, Šiauliams 57, Ulbrokai 39, Daugpiliui 41. Šiaulių CVP IS pagrindinė kortelė šį kartą neprieinama; terminą ir elektroninį pateikimą patvirtina savivaldybės skelbimas. Birštono dokumentų sąraše nurodyta NUTRAUKTAS ir tebėra nutraukimo pranešimas. Per LAS perskaitytos Barona g. 84 sąlygos ir naujas pranešimas apie 12.10 10:00 susitikimą; iki privalomų I etapo paraiškų liko 8 dienos, todėl konkursas lieka pastabose. Latvijos dizaino apdovanojimų pirminis puslapis patvirtina 12.10 pratęsimą ir žiemos priėmimą 2027.02.15–03.20, FOLD nurodo 03.15; aktuali atranka apribota Latvijos aplinkos objektais. Archidea alternatyvos ir RDPAD pradinis puslapis vėl pasiekti. „Jelgavniekiem“ nepavyko pasiekti; Stacijas, dalis pradinių adresų, pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis lieka riboti. Dalis pateiktų puslapių kopijų senesnės už šią patikrą.</p></details><details id="review20261202"><summary>Šaltinių patikra · 2026.12.02 · dalinė</summary><p>Aplankyti visi 71 katalogo šaltinis: 21 patikrintas, 48 iš dalies, 2 nepasiekiami. Atrankos riba 2026.12.30. Pagrindinėje lentelėje lieka 5 konkursai (LT 3, LV 2); jų pateikimo terminai nepasikeitė. Naujo tinkamo projekto konkurso nepatvirtinta, boto eilė nepildyta. Savivaldybės 2026.12.01 naujiena patvirtina Šiaulių 2027.01.29 11:00 terminą ir elektroninį pateikimą per CVP IS. Per LAS perskaitytos Barona g. 84 sąlygos: 12 000 € be PVM atlygių ir premijų fondas, iki 10 000 € be PVM projektavimo sutartis; iki privalomų I etapo paraiškų liko tik 9 dienos, konkursas lieka pastabose. „Mano erdvės“ terminas pratęstas iki 12.08 (6 dienos); Latvijos dizaino apdovanojimams FOLD skelbia pratęsimą iki 12.10, pirminis puslapis neatnaujintas. Abu apdovanojimai aprašyti tik atrankos pastabose ir tik LT/LV objektams. Birštono dokumentų sąraše tebėra nutraukimo pranešimas. Stebėjime 4 kvietimai, apdovanojimų skiltyje 2. Archidea ir „Jelgavniekiem“ turinio patvirtinti nepavyko; Stacijas, RRTS bei dalis pradinių adresų neprieinami, alternatyvos patikrintos. Pilni CVP IS / EIS dokumentų paketai, TED turinys ir visos registrų paieškos aprėptis nepatvirtinti; dalis puslapių kopijų senesnės.</p></details><details id="review20261201"><summary>Šaltinių patikra · 2026.12.01 · dalinė</summary><p>Aplankyti visi 70 ankstesni katalogo šaltiniai ir naujas „Baronese 84“ puslapis: iš viso 71 šaltinis, 21 patikrintas, 49 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.29. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo pagrindinės lentelės konkurso nepatvirtinta. LAS paskelbtas Barona g. 84 konkursas Rygoje perkeltas iš stebėjimo į atrankos pastabas: I etapo paraiškos iki 2026.12.11 18:00, liko 10 dienų, nors konkursas trunka iki 2027.03.18. Stebėjimo skiltyje lieka 4 kvietimai. Birštono dokumentų sąraše tebėra nutraukimo pranešimas; PDF turinys neprieinamas. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. Jelgavos rajono mokyklų 2026.11.30 terminai jau praėję. LAAAB grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; Archidea pradinis ir A4D pakartotinis atvėrimas – timeout. Pasiekiami alternatyvūs adresai ir tikslinė paieška peržiūrėti. Pilnos CVP IS / EIS sąlygos, TED turinys ir visa registrų paieška neprieinami; dalis puslapių kopijų senesnės.</p></details><details id="review20261130"><summary>Šaltinių patikra · 2026.11.30 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.28. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą, nors pagrindinė kortelė rodo 2027.02.25; PDF turinys neprieinamas, todėl konkursas lieka atrankos pastabose. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. Abiejų Jelgavos rajono mokyklų EIS terminas 2026.11.30 11:00; jos lieka atrankos pastabose. Archidea pradinis ir alternatyvus adresai šiandien pasiekti. LAAAB tolesnė turinio peržiūra grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Dalies CVP IS ir EIS sąlygų, TED turinio bei pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. Peržiūrėti pasiekiami alternatyvūs adresai ir papildoma konkursų paieška.</p></details><details id="review20261129"><summary>Šaltinių patikra · 2026.11.29 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 46 iš dalies, 2 nepasiekiami. Atrankos riba 2026.12.27. Lentelėje lieka 5 konkursai (LT 3, LV 2); oficialūs terminai ir žinomos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą, nors pagrindinė kortelė rodo 2027.02.25; PDF turinys neprieinamas, todėl konkursas lieka atrankos pastabose. Ulbrokos ir Daugpilio terminai bei premijos patikrinti EIS / IUB. LAAAB ir Klaipėdos rajono pradinis puslapis šiandien pasiekti. Archidea pradinis ir alternatyvus adresai grąžino timeout, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Dalies CVP IS ir EIS sąlygų, TED turinio bei pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. Peržiūrėti pasiekiami alternatyvūs adresai ir papildoma konkursų paieška.</p></details><details id="review20261128"><summary>Šaltinių patikra · 2026.11.28 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.26. Lentelėje lieka 5 konkursai (LT 3, LV 2); jų oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Birštono CVP IS dokumentų sąraše tebėra papildymas Nr. 2 apie pirkimo nutraukimą; konkursas lieka atrankos pastabose, nors pagrindinė kortelė teberodo 2027.02.25. PDF turinys neprieinamas. Ulbrokos ir Daugpilio terminai bei premijos patikrinti oficialiose EIS / IUB kortelėse. Dalies CVP IS ir EIS sąlygų, TED turinio ir pilnos registrų paieškos pasiekti nepavyko; dalis pateiktų puslapių kopijų senesnės. LAAAB grąžino HTTP 429, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Klaipėdos rajono pradinis puslapis grąžino timeout, alternatyvi naujienų skiltis pateikė tik dalį turinio. Pasiekiami alternatyvūs adresai ir tikslinė paieška peržiūrėti.</p></details><details id="review20261127"><summary>Šaltinių patikra · 2026.11.27 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 21 patikrintas, 48 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.25. Pagrindinėje lentelėje 5 konkursai (LT 3, LV 2). Birštono konkursas iškeltas: CVP IS dokumentų sąraše rastas papildymas Nr. 2 „Pranešimas Tiekėjams dėl pirkimo nutraukimo“ ir dokumentas „Dėl pirkimo nutraukimo_2026_11_20.pdf“, kurio aprašymas nurodo nutraukimą. Pagrindinėje kortelėje tebėra 2027.02.25, paties PDF turinio perskaityti nepavyko. Kitų penkių aktyvių konkursų terminai nepasikeitė. Ulbrokos ir Daugpilio terminai bei premijos papildomai patikrinti IUB. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS ir EIS sąlygų, TED turinio ir pilnos registrų paieškos pasiekti nepavyko. LAAAB turinio tikslinimas grąžino HTTP 429; „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406. Alternatyvūs adresai ir paieška peržiūrėti.</p></details><details id="review20261126"><summary>Šaltinių patikra · 2026.11.26 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 47 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.24. Pagrindinėje lentelėje 6 konkursai (LT 4, LV 2). Naujas Daugpilio kultūros rūmų lauko erdvės konkursas DVP 2026/199: 2027.01.13 14:00, 48 dienos, 6 000 € premijų fondas; projektavimo vertė nepaskelbta. Ulbrokos terminas pratęstas iki 2027.01.11 12:00, liko 46 dienos, todėl grąžintas į aktualią lentelę. Kitų aktyvių konkursų terminai nepasikeitė. Tarandės 12.22 terminas lieka per artimas (26 dienos). Perskaitytas Daugpilio oficialus IUB skelbimas, bet pilnų EIS ir dalies CVP IS sąlygų, TED turinio bei visos registrų paieškos aprėpties patvirtinti nepavyko. Archidea ir Ulbrokos užsakovo kortelė grąžino timeout; „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; pasiekiami alternatyvūs adresai ir paieškos peržiūrėti.</p></details><details id="review20261125"><summary>Šaltinių patikra · 2026.11.25 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 22 patikrinti, 47 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.23. Pagrindinėje lentelėje 4 projektų konkursai, visi Lietuvoje; jų oficialūs pateikimo terminai nepasikeitė. Tarandės progimnazijos CVP IS terminas pratęstas iki 2026.12.22 10:00, tačiau liko 27 dienos, todėl konkursas lieka atrankos pastabose. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS ir EIS dokumentų, TED turinio, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. LAR ir Archidea pradinių puslapių timeout; alternatyvūs adresai pasiekti. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261124"><summary>Šaltinių patikra · 2026.11.24 · dalinė</summary><p>Aplankyti visi 70 katalogo šaltinių: 23 patikrinti, 46 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.22. Pagrindinėje lentelėje liko 4 projektų konkursai, visi Lietuvoje. Ulbrokos konkurso EIS terminas 2026.12.21 12:00 nepasikeitė, tačiau liko 27 dienos, todėl jis perkeltas į atrankos pastabas. Kitų konkursų pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. Archidea ir Ulbrokos užsakovo kortelė grąžino timeout, „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; alternatyvūs šaltiniai ir paieškos patikrinti.</p></details><details id="review20261123"><summary>Šaltinių patikra · 2026.11.23 · dalinė</summary><p>Aplankyti visi 69 ankstesni katalogo šaltiniai ir papildoma Latvijos kraštovaizdžio architektų asociacijos konkursų skiltis: iš viso 70 šaltinių, 23 patikrinti, 46 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.21. Lentelėje 5 projektų konkursai (LT 4, LV 1), oficialūs terminai nepasikeitė. Ulbrokai liko lygiai 28 dienos. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. VUGD saugos klasių konkurso rezultatai paskelbti, naujo kvietimo nėra. Dalies CVP IS, EIS ir TED dokumentų, IUB bei pilnos registrų paieškos pasiekti nepavyko; dalis puslapių kopijų senesnės. Latvijos LAS puslapiai pateikė tik dalį sąrašų. „Jelgavniekiem“ HTTP 403, Stacijas HTTP 406; RRTS puslapis nepateikė sąlygų, oficialios organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261122"><summary>Šaltinių patikra · 2026.11.22 · dalinė</summary><p>Aplankyti visi 69 katalogo šaltiniai: 25 patikrinti, 43 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.20. Lentelėje 5 projektų konkursai (LT 4, LV 1); oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Šiaulių dokumentų sąraše matomi 11.18 termino pratęsimo DOCX ir „12_Kubai_04“ PDF; jų turinys neperskaitytas. Panerių teritorijos sąnaudų ir naudos analizė yra įprastas paslaugų pirkimas. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko; kai kurių kopijų nuskaitymo datos ankstesnės. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261121"><summary>Šaltinių patikra · 2026.11.21 · dalinė</summary><p>Aplankyti visi 68 ankstesni katalogo šaltiniai ir papildomas „Archnews“ konkursų katalogas: iš viso 69 šaltiniai, 25 patikrinti, 43 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.19. Lentelėje 5 projektų konkursai (LT 4, LV 1); oficialūs pateikimo terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Pridėtos oficialių Birštono ir Šiaulių termino pakeitimų TED nuorodos, jų pilnas turinys neprieinamas. Dalies CVP IS ir EIS sąlygų bei pilnos registrų paieškos perskaityti nepavyko; kai kurių kopijų nuskaitymo datos ankstesnės. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; organizatorių alternatyvos peržiūrėtos.</p></details><details id="review20261120"><summary>Šaltinių patikra · 2026.11.20 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai: 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.18. Lentelėje 5 projektų konkursai (LT 4, LV 1). Šiaulių meninių akcentų terminas CVP IS pratęstas iki 2027.01.29 11:00, todėl konkursas grąžintas į lentelę; liko 70 dienų. Tai pradinis įrašas, pranešimas nekartojamas. Kitų keturių konkursų terminai nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko; kai kurių paieškų kopijos senesnės už patikrą. „Jelgavniekiem“ HTTP 403, Stacijas ir RRTS HTTP 406; alternatyvūs organizatorių šaltiniai peržiūrėti.</p></details><details id="review20261119"><summary>Šaltinių patikra · 2026.11.19 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.17. Lentelėje 4 projektų konkursai (LT 3, LV 1); oficialūs pateikimo terminai ir paskelbtos sumos nepasikeitė. Naujo tinkamo LT/LV projekto konkurso nepatvirtinta. Tarandės ir Rygos stogo sodo konkursams iki 12.15 liko 26 dienos, jie lieka atrankos pastabose. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko. „Jelgavniekiem“ grąžino HTTP 403; Stacijas ir RRTS puslapiams HTTP 406, rezultatų informaciją pateikė organizatoriai.</p></details><details id="review20261118"><summary>Šaltinių patikra · 2026.11.18 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.16. Lentelėje liko 4 konkursai (LT 3, LV 1). Birštono pateikimo terminas CVP IS pratęstas iki 2027.02.25 15:00, klausimai iki 2027.02.02 15:00. Tarandės progimnazija ir Rygos „Hartmaņa kvartāls“ stogo sodas perkelti į pastabas, iki 12.15 liko 27 dienos. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos pasiekti nepavyko.</p></details><details id="review20261117"><summary>Šaltinių patikra · 2026.11.17 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.15. Lentelėje liko šeši konkursai (LT 4, LV 2). Tarandės progimnazijos ir Rygos stogo sodo konkursams liko po 28 dienas. Kitų terminų ar paskelbtų sumų pakeitimų nerasta. Kernavės Kerniaus g. konkurso rezultatai patikrinti CVP IS ir įtraukti į atrankos pastabas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos atverti nepavyko.</p></details><details id="review20261116"><summary>Šaltinių patikra · 2026.11.16 · dalinė</summary><p>Aplankyti visi 68 katalogo šaltiniai. 25 patikrinti, 42 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.14. Pagrindinėje lentelėje liko 6 projektų konkursai (LT 4, LV 2). Naujo tinkamo projekto konkurso nepatvirtinta, esamų pateikimo terminai nesikeitė. „Bonava“ patvirtina Rygos stogo sodo konkurso adresą, terminą ir 2 400 € premijų fondą. „Structum“ 13-ajam ciklui skelbia 15 000 € premijų fondą, pateikimo data nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei kai kurių paieškų nepasiekiami.</p></details><details id="review20261115"><summary>Šaltinių patikra · 2026.11.15 · dalinė</summary><p>Aplankytas visas 65 šaltinių katalogas. 25 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.13. Pagrindinėje lentelėje 6 projektų konkursai (LT 4, LV 2). Pridėtas „Hartmaņa kvartāls“ stogo sodo eskizų konkursas Rygoje. Pateikimo terminas 2026.12.15, premijų fondas 2 400 €. Anksčiau įtrauktų konkursų terminų pakeitimų nerasta. Dalis CVP IS, EIS, TED ir naujo Rygos konkurso dokumentų liko neprieinami.</p></details><details id="review20261114"><summary>Šaltinių patikra · 2026.11.14 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 24 šaltiniai patikrinti, 38 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.12. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir paskelbtų sumų pakeitimų nerasta. Plikakalnio atodangos aikštelės projektavimas Vilniuje pažymėtas atrankos pastabose kaip pagal kainą vertinamas paslaugų pirkimas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261113"><summary>Šaltinių patikra · 2026.11.13 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 23 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.11. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir paskelbtų sumų pakeitimų nerasta. Ulbrokos terminą 2026.12.21 12:00 patvirtina EIS ir IUB. Oficialios „JUNG loves“ taisyklės patvirtina terminą 2027.02.12 ir Lietuvoje įgyvendintų projektų kriterijų. Trijų kviestinių konkursų Savanorių pr. 178B pateikimas baigėsi 2026.11.12 12:00. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261112"><summary>Šaltinių patikra · 2026.11.12 · dalinė</summary><p>Aplankytas visas 63 šaltinių katalogas. 23 šaltiniai patikrinti, 39 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.10. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir žinomų sumų pakeitimų nerasta. Sendvario konkursas baigtas ir pasirašyta projektavimo sutartis. Katalogas papildytas Klaipėdos rajono savivaldybe ir Latvijos IUB duomenimis paremtu CPV 71 katalogu. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261111"><summary>Šaltinių patikra · 2026.11.11 · dalinė</summary><p>Aplankytas visas 61 šaltinių katalogas. 23 šaltiniai patikrinti, 37 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.09. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Terminų ir žinomų sumų pakeitimų nerasta. Ulbrokos darbų terminą 2026.12.21 12:00 patvirtina EIS ir IUB. SIRIN Park Airport perkeltas iš stebėjimo į atrankos pastabas, nes toliau dalyvauja šešios atrinktos komandos. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei pilna registrų paieška neprieinami.</p></details><details id="review20261110"><summary>Šaltinių patikra · 2026.11.10 · dalinė</summary><p>Aplankytas visas 61 šaltinių katalogas: 24 patikrinti, 36 iš dalies, 1 nepasiekiamas. Atrankos riba 2026.12.08. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Pateikimo terminų ir žinomų sumų pakeitimų nerasta. Ulbrokos darbų terminą 2026.12.21 12:00 patvirtina IUB. Gervėčių g. 4 uždaras konkursas ir Klaipėdos karininkų ramovės projektavimo paslaugų pirkimas paaiškinti atrankos pastabose. Katalogas papildytas „Linstow Baltic“ ir LVRTC šaltiniais. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos patvirtinti nepavyko.</p></details><details id="review20261109"><summary>Šaltinių patikra · 2026.11.09 · dalinė</summary><p>Aplankyti visi 58 šaltiniai: 24 patikrinti, 31 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.07. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1). Pateikimo terminai ir žinomos sumos nepasikeitė. Ulbrokos EIS kortelėje apžiūra numatyta 2026.11.10 10:00. Pagal anksčiau perskaitytas sąlygas į ją registruojamasi iki 2026.11.09 16:00 Rygos laiku. Naujo tinkamo projekto konkurso nepatvirtinta. Dalies CVP IS, EIS ir TED dokumentų bei pilnos registrų paieškos patvirtinti nepavyko.</p></details><details id="review20261108"><summary>Šaltinių patikra · 2026.11.08 · dalinė</summary><p>Aplankyti visi 57 šaltiniai: 24 patikrinti, 30 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.06. Pagrindinėje lentelėje 5 projektų konkursai (LT 4, LV 1); terminai nepasikeitė. Ropažų savivaldybės kortelė patvirtina Ulbrokos terminą ir fizinį pristatymo adresą; IUB nurodo elektroninį pateikimą, todėl prieš teikiant reikia užsakovo patvirtinimo. Klaipėdos savivaldybė patvirtina Tauralaukio terminą ir 40 000 € premijų fondą. Į stebėjimą įtrauktas Salaspilio parkas: taryba patvirtino 30 000 € premijų fondą, viešas pateikimo terminas nepatvirtintas. Naujo tinkamo projekto konkurso nepatvirtinta. Dalis CVP IS, EIS ir TED dokumentų bei registrų paieškų nepasiekiami.</p></details><details id="review20261107"><summary>Šaltinių patikra · 2026.11.07 · dalinė</summary><p>Aplankyti visi 56 šaltiniai: 24 patikrinti, 29 iš dalies, 3 nepasiekiami. Atrankos riba 2026.12.05. Aktualūs 5 projektų konkursai (LT 4, LV 1). Ulbroka grąžinta į lentelę: EIS ir IUB patvirtino 2026.12.21 12:00, tačiau pateikimo būdą dar reikia tikslinti. Du Rygos konkursai stebėjime, nes rasti sąlygų derinimo sprendimai, o vieši pateikimo terminai nepatvirtinti. Įgyvendintų darbų skiltis papildyta „JUNG loves“ apdovanojimais (iki 2027.02.12). Naujų patvirtintų projektų konkursų nerasta. Pilna registrų ir dalies sąlygų dokumentų aprėptis nepatvirtinta. Stacijas, RRTS ir Jelgavniekiem puslapiai nepasiekiami.</p></details><details id="review20261106"><summary>Šaltinių patikra · 2026.11.06 · dalinė</summary><p>Aplankyti visi 53 katalogo šaltiniai: 20 patikrinti, 30 iš dalies, 3 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje; oficialūs terminai nepasikeitė. Vilniaus savivaldybė patvirtino 26 000 € Filaretų g. 19 darželio premijų fondą, iš jo 11 000 € nugalėtojui. PVM ir projektavimo sutarties vertė nepatvirtinti. Naujo tinkamo projekto konkurso nepatvirtinta. Atrankos riba 2026.12.04. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami; antrinis katalogas rodo 12.21 terminą. CVP IS dokumentų paketų, dalies TED skelbimų ir pilnų registrų paieškų aprėptis nepatvirtinta. Nepasiekiami Stacijas, RRTS ir Jelgavniekiem puslapiai.</p></details><details id="review20261105"><summary>Šaltinių patikra · 2026.11.05 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 29 iš dalies, 3 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje; oficialūs terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta, boto eilė nepildyta. Atrankos riba 2026.12.04. Tauralaukiui liko 76 dienos, Tarandei 40, Filaretų darželiui 68, Birštonui 82. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami, nors antrinis katalogas teberodo 12.21 terminą. CVP IS dokumentų paketų, TED turinio ir pilnų registrų paieškų aprėptis nepatvirtinta; dalis pateiktų interneto kopijų senesnės už patikros datą. Stacijas ir RRTS HTTP 406, Jelgavniekiem HTTP 403. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261104"><summary>Šaltinių patikra · 2026.11.04 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 4 projektų konkursai, visi Lietuvoje. Tauralaukio terminas CVP IS pratęstas iki 2027.01.20 15:00 (77 dienos), todėl konkursas grąžintas į lentelę; tai baseline įrašas, boto pranešimas nekartojamas. Utenai liko 27 dienos, ji perkelta į pastabas. „Mano erdvė“ apdovanojimui iki 12.01 liko 27 dienos, jis taip pat perkeltas į pastabas. Naujų patvirtintų LT/LV projektų konkursų neaptikta. Atrankos riba 2026.12.04. Ulbrokos EIS/IUB ir DOCX nepasiekiami; lieka stebėjime. CVP IS dokumentų paketų, TED ir pilnų registrų paieškų aprėptis nepatvirtinta; dalis interneto įrankio kopijų senesnės už patikros datą. Stacijas ir RRTS puslapiai HTTP 406. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261103"><summary>Šaltinių patikra · 2026.11.03 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 4 konkursai, visi Lietuvoje. Abiem Jelgavos mokykloms liko 27 dienos, todėl jos perkeltos į atrankos pastabas; Utenai liko lygiai 28 dienos. Oficialūs terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Ulbroka lieka stebėjime: VissVienā rastas 12.21 įrašas, bet pirminiai EIS/IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai, EIS mokyklų DOCX ir pilnos registrų paieškos nepasiekiami arba riboti; dalis interneto įrankio kopijų senesnės už šios patikros datą. Stacijas ir RRTS puslapiai HTTP 406. Tik patvirtintos fizinės LT/LV projektų vietos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261102"><summary>Šaltinių patikra · 2026.11.02 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 29 iš dalies, 3 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2), oficialių kortelių terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Abiem Jelgavos mokykloms liko lygiai 28 dienos, Utenai 29. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai ir EIS mokyklų DOCX nepasiekiami, todėl pilna dokumentų redakcijų bei registrų paieškų patikra nepatvirtinta. Stacijas ir RRTS puslapiai HTTP 406; Lietuvos architektų rūmų pradinis ir alternatyvus puslapis nepasiekiami. Dalis interneto įrankio kopijų nuskaitytos anksčiau už šios patikros datą. Tik patvirtintos fizinės LT/LV projektų vietos. Pataisyta pasenusi CUTOFF reikšmė ir suvienodintos šaltinių patikrų datos. Viešo domeno turinio tiesiogiai patvirtinti nepavyko.</p></details><details id="review20261101"><summary>Šaltinių patikra · 2026.11.01 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 20 patikrinti pagal prieinamą turinį, 30 iš dalies, 2 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2), oficialių kortelių terminai nepasikeitė. Naujo patvirtinto LT/LV projekto konkurso neaptikta; boto eilė nepildyta. Atrankos riba 2026.12.04. Abiem Jelgavos mokykloms liko 29 dienos, Utenai 30. Ulbroka lieka stebėjime: EIS, IUB ir DOCX nepasiekiami. CVP IS dokumentų paketai ir EIS mokyklų DOCX nepasiekiami, todėl pilna dokumentų redakcijų bei registrų paieškų patikra nepatvirtinta. Stacijas ir RRTS puslapiai HTTP 406; LAS skelbia ankstesnius RRTS rezultatus. Dalis interneto įrankio kopijų nuskaitytos anksčiau už šios patikros datą. Tik patvirtintos fizinės LT/LV projektų vietos.</p></details><details id="review20261031"><summary>Šaltinių patikra · 2026.10.31 · dalinė</summary><p>Aplankyti visi 52 katalogo šaltiniai: 22 patikrinti pagal prieinamą turinį, 28 iš dalies, 2 nepasiekiami. Aktualūs 6 konkursai (LT 4, LV 2). Naujas Filaretų g. 19 darželio rekonstrukcijos konkursas patvirtintas CVP IS 10263799: iki 2027.01.12 11:00, 73 dienos. Sąlygų ZIP ir TED turinys nepasiekiami, todėl sumos ir detalūs reikalavimai nepatvirtinti. Šiauliai perkelti į atrankos pastabas: 27 dienos. Ulbroka lieka stebėjime, EIS/IUB ir DOCX nepasiekiami. Pilna CVP IS, IUB/EIS paieškų ir dokumentų redakcijų aprėptis nepatvirtinta; Stacijas/RRTS HTTP 406. Šaltinių kopijų nuskaitymo datos gali būti ankstesnės už šios patikros datą. Tik patvirtintos fizinės LT/LV projekto vietos.</p></details><details id="review20261030"><summary>Šaltinių patikra · 2026.10.30 · dalinė</summary><p>Istorinė patikra: 6 konkursai, naujų nepatvirtinta. Naujausia patikros apimtis pateikta aukščiau.</p></details><details id="review20261028"><summary>Šaltinių patikra · 2026.10.28 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261027"><summary>Šaltinių patikra · 2026.10.27 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261026"><summary>Šaltinių patikra · 2026.10.26 · dalinė</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261025"><summary>Visų šaltinių patikra · 2026.10.25</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="review20261024"><summary>Visų šaltinių patikra · 2026.10.24</summary><p>Aplankyti visi 50 katalogo LT/LV šaltinių: 38 sėkmingai, 12 iš dalies. Visi 10 esamų konkursų oficialūs terminai nepasikeitė ir atitinka ≥28 dienas. CVP IS paieškoje nuo 2026.11.21 perskaityti visi 19 rezultatų dviejuose puslapiuose; šeši tinkami konkursai jau sąraše. EIS patikrintos trys Latvijos kortelės ir dokumentų metaduomenys, Ulbrokos naujo paaiškinimo dėl pateikimo neatitikimų nėra. VVK naujienos ir apžvalga šiandien tiesiogiai pasiekti HTTP 200: S. Daukanto 10.22 straipsnis pristato jau pateiktus darbus. FOLD #4 kvietimai peržiūrėti, naujo tinkamo projekto konkurso nepatvirtinta. Pranešimų eilė nepildyta. RDPAD tiesioginės prieigos peradresavimo kilpa; Rygos, Jelgavos, Kultūros ministerijos ir vienos OPP užklausos 503; ribota IUB/EIS bendrų paieškų, mokamų katalogų ir Alytaus/Utenos archyvų aprėptis. Detalės prie kiekvieno šaltinio.</p></details><details id="review20261023"><summary>Visų šaltinių patikra · 2026.10.23</summary><p>Aplankyti visi 49 ankstesni katalogo šaltiniai ir nauja OPP IUB duomenų paieška: iš viso 50, 37 sėkmingai, 13 iš dalies. CVP IS paieškoje nuo 2026.11.20 perskaitytas 21 rezultatas trijuose puslapiuose. Naujas Ulbrokos kompleksas patvirtintas pagal EIS, IUB ir perskaitytą DOCX: iki 2026.12.21 12:00, 18 000 € prizų su PVM. Oficialiose sąlygose ir IUB skiriasi pateikimo būdas, voko pavyzdyje likusi 11.19 data; neatitikimai pažymėti įraše. Devynių ankstesnių konkursų terminai nepasikeitė. Tauralaukio atsakyme patikslintas brėžinio ir maketo mastelis bei pridėtos SHP ribos. FOLD spalio #4 parodos, gaminių dizainas ir finansavimo kvietimai atskirti. VVK tiesioginė prieiga 521 / timeout, RDPAD peradresavimo kilpa, Rygos/Jelgavos/Kultūros ministerijos 503, IUB ir EIS bendros paieškos aprėptis ribota; taip pat mokami katalogai, OPP ir savivaldybių archyvai. Detalės kataloge.</p></details><details id="review20261022"><summary>Visų šaltinių patikra · 2026.10.22</summary><p>Patikrinti visi 49 katalogo šaltiniai: 39 sėkmingai, 10 iš dalies. CVP IS paieškoje nuo 2026.11.19 perskaityti visi 18 rezultatų abiejuose puslapiuose. Rastas ir pagal oficialias sąlygas bei TED patvirtintas naujas Birštono administracinio pastato konkursas iki 2027.01.26. Aštuonių ankstesnių konkursų oficialūs terminai nepasikeitė. RDPAD paieška pateko į peradresavimo kilpą; Rygos, Jelgavos ir Kultūros ministerijos puslapiai grąžino 503. IUB pateikė tik JavaScript apvalkalą, EIS pilna paieška grąžino sistemos klaidą, bet abi mokyklų kortelės pasiektos. Dalies mokamų katalogų ir Alytaus/Utenos archyvų aprėptis ribota. Išsami kiekvieno šaltinio pastaba pateikta kataloge.</p></details><details id="review20261021"><summary>Visų šaltinių patikra · 2026.10.21</summary><p>Istorinės patikros duomenys išsaugoti tik LT/LV objektams aktualioje atrankos dalyje. Naujausia aprėptis ir taikomas geografinis kriterijus pateikti šios dienos patikroje.</p></details><details id="previousReview"><summary>Visų šaltinių patikra · 2026.10.20</summary><p>Aplankyti visi 44 pradiniai šaltiniai ir 5 nauji. CVP IS paieškoje nuo 2026.11.17 patikrinta 10 rezultatų; EIS metu konkursų paieškoje – 2. Patvirtinti 2 nauji konkursai Latvijoje. IUB API grąžino HTTP 500, RDPAD adresai pateko į peradresavimo kilpą; Iepirkumi/LookUP pilna bazė ribojama, Alytaus/Klaipėdos/Utenos savivaldybių archyvų aprėptis dalinė. Šaltinių būsenos ir tikros patikros datos pateiktos kataloge. Toliau palikta istorinė 2026.10.19 keturių šaltinių patikra ir ankstesnės atrankos pastabos.</p></details><details open id="sourceReview"><summary>Pakartotinė keturių šaltinių patikra · 2026.10.19</summary><p>Patikrinti visi keturi papildomai nurodyti puslapiai ir aktualių konkursų įrašai. Naujo kriterijus atitinkančio konkurso nerasta: pagrindinėje lentelėje lieka 5 konkursai. Pasikartojantys kvietimai nedubliuojami.</p><div class="tablewrap"><table class="exclusions"><thead><tr><th>Patikrintas šaltinis</th><th>Patikros rezultatas</th></tr></thead><tbody><tr><td><a href="https://www.archkon.lt/" target="_blank" rel="noopener noreferrer">Arch.kon. ↗</a></td><td>Alytaus biblioteka ir Utenos sporto kompleksas jau pagrindinėje lentelėje. Švenčionėliai neatitinka termino pagal CVP IS; Islandijos g. konkursas ir archyviniai kvietimai pasibaigę.</td></tr><tr><td><a href="https://pilotas.lt/kategorija/architektura/konkursai/" target="_blank" rel="noopener noreferrer">PILOTAS.LT · konkursai ↗</a></td><td>Naujausi brigados mokyklos, VU ir Rokiškio straipsniai skelbia jau pateiktas idėjas. Papildomo kvietimo su bent 28 dienomis pasirengti nerasta.</td></tr><tr><td><a href="https://www.vilniausvystymas.lt/architekturiniai-konkursai/" target="_blank" rel="noopener noreferrer">Vilniaus vystymas · architektūriniai konkursai ↗</a></td><td>Senesnė apžvalga papildomai tikrinta su 2026 m. konkursų naujienomis. Tarandė jau įtraukta; brigados mokyklos, Medeinos ir Pavilnionių darbai pateikti, S. Daukanto terminas praėjęs.</td></tr><tr><td><a href="https://www.architektusajunga.lt/category/konkursai/las-konkursai/" target="_blank" rel="noopener noreferrer">LAS · LAS konkursai ↗</a></td><td>Priešpilio II etapo projektai eksponuojami, Palangos nugalėtojai paskelbti, „Žvilgsnis į save 2026“ jau vertinamas. Papildomo tinkamo atviro kvietimo nerasta.</td></tr></tbody></table></div></details><details open><summary>Kaip atrinkti konkursai</summary><p>Darbų pateikimas nuo 2027-01-03, skaičiuojant bent 28 kalendorines dienas nuo 2026-12-06. Riba kiekvienos patikros metu slenka pagal Europe/Vilnius kalendorinę datą. Pagrindinėje lentelėje – oficialiai patvirtinti projektų ir idėjų konkursai. Rezultatų parodos, rangos pirkimai, rinkos konsultacijos ir vien kainos pagrindu perkamas projektavimas neįtraukti. Keliuose šaltiniuose pasikartojantis konkursas rodomas vieną kartą.</p></details><details open><summary>Kodėl biudžetai atskiruose stulpeliuose</summary><p>Prizų fondas yra konkursinių premijų suma. Projektavimo vertė – galimos tolesnės sutarties arba honoraro dydis. Statybos / realizacijos vertė – pastato statyba arba visas pagaminimo ir įrengimo paketas. Pavyzdžiui, Šiaulių 817 355,37 € apima projektavimą, sukūrimą ir įrengimą; tai nėra vien architekto honoraras.</p></details><details><summary>Kur rasti visas dalyvavimo ir kvalifikacijos sąlygas</summary><p>Pagrindinėje lentelėje pateikta svarbiausia viešai patvirtinta santrauka. Teisinė kvalifikacija, sudėtis, anonimiškumas, darbų apimtis ir aktualūs pakeitimai nustatyti originaliuose konkurso dokumentuose. CVP IS bei EIS skelbimai ir oficialūs pakeitimai turi pirmenybę prieš naujienų portalų santraukas. Atskiro ankstesnio registracijos termino patvirtintų konkursų viešose santraukose nenustatyta; registracijos ir kvalifikacijos dokumentus būtina tikrinti nurodytoje sistemoje.</p></details><h3 style="font:24px Georgia,serif;margin:30px 0 15px">Svarbiausi atmesti ar pataisyti įrašai</h3><div class="tablewrap"><table class="exclusions"><thead><tr><th>Konkursas</th><th>Data / faktas</th><th>Atrankos sprendimas</th><th>Šaltinis</th></tr></thead><tbody id="auditRows"></tbody></table></div></section>
+<div class="notice">Projekto vieta – tik Lietuva arba Latvija. Skelbimas LT ar LV portale savaime neatitinka šio kriterijaus.</div><div class="method"><div><h3>Patikrinta data, o ne automatinis atnaujinimas</h3><p>Ši apžvalga atnaujinta 2026-12-11. Patikros pradžios laikas nėra užbaigimo laikas; paskutinės patikros aprėptis ir ribos pateiktos kataloge. Naršyklė pati netikrina originalių šaltinių. Prie kiekvieno įrašo paliktos originalių dokumentų nuorodos.</p></div><div><h3>Kuo remtasi</h3><p>Profesinių organizacijų ir sektoriaus portalai tikrinti kartu su CVP IS, Latvijos IUB / EIS, savivaldybių ir organizatorių informacija. Nepatvirtintos sumos nebuvo prilygintos nuliui ar išvestos iš kitų metų konkursų.</p></div></div><footer><span>ARCHITEKTŪROS KONKURSAI · LT / LV</span><span>Patikra 2026.12.11 · Riba 2027.01.08 · 72 šaltiniai · dalinė aprėptis</span></footer></main><div id="toast" class="toast" hidden role="status"></div>
 <script>
-const CHECKED='2026-12-10';
+const CHECKED='2026-12-11';
 const MINIMUM_DAYS=28;
-const CUTOFF='2027-01-07';
+const CUTOFF='2027-01-08';
 const SOURCE_CHECKS=[
   {
     "name": "Statybų naujienos",
     "url": "https://www.statybunaujienos.lt/zyme/Konkursas",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pasiekta konkurso žyma; naujų įrašų ir viso archyvo aprėptis šio įrankio išraše ribota."
   },
   {
     "name": "Architektūros fondas",
     "url": "https://archfondas.lt/zyma/konkursas/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Konkurso žymoje matomi „Dabarties pažadų“ rezultatai ir ankstesni plakatų kvietimai."
   },
   {
     "name": "Nacionalinis architektūros institutas",
     "url": "https://nai.lt/naujienos/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Naujienų sąrašas pasiektas; matomi fotografijos, paskaitų ir kritikos renginiai."
   },
   {
     "name": "OpenProcurements · Lietuva",
     "url": "https://lt.openprocurements.com/cpv/71230000/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "CPV 71230000 archyviniame sąraše 14 pirkimų. Naujausios visų CPV pirkimų aprėpties nepatvirtinta."
   },
   {
     "name": "TenderGlass",
     "url": "https://tenderglass.com/lt/lietuva-salis-lt/architekturos-ir-susijusios-paslaugos-cpv-71200000",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "CPV 71200000 katalogas pasiektas, tačiau pakartotiniai išrašai rodo skirtingo senumo įrašus. Naujausios bazės aprėptis nepatvirtinta."
   },
   {
     "name": "VVK · konkursų naujienos",
     "url": "https://www.vilniausvystymas.lt/naujienos-architekturiniai-konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkursų naujienų skiltyje jau pateikti mokyklų darbai. Aktualūs terminai tikrinti CVP IS; visos naujienų istorijos aprėptis ribota."
   },
   {
     "name": "Arch.kon.",
     "url": "https://www.archkon.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Katalogas ir papildoma paieška peržiūrėti: apklausa, Utena, Alytus ir ankstesni kvietimai. Žyma „vykstantis“ savaime nepatvirtina oficialaus termino."
   },
   {
     "name": "Lietuvos architektų sąjunga",
     "url": "https://www.architektusajunga.lt/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Konkursų rubrikoje „Mano erdvė“, Priešpilio ir „Žvilgsnio į save“ rezultatai. Naujo tinkamo projektų konkurso matomuose įrašuose nepatvirtinta."
   },
   {
     "name": "LAS Kauno skyrius",
     "url": "https://www.laskaunas.lt/category/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Organizatoriaus straipsnis atnaujintas 2026.12.07: naujos procedūros 10712325 terminas 2027.02.26 15:00 jau sutampa su CVP IS. Pilnos sąlygos neprieinamos."
   },
   {
     "name": "Architektams · LAS Klaipėda",
     "url": "https://architektams.lt/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Rubrikoje Priešpilio antro etapo nugalėtojai ir ankstesni įrašai."
   },
   {
     "name": "Lietuvos architektų rūmai",
     "url": "https://www.architekturumai.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis pasiektas ir papildyta konkursų paieška; viso naujienų archyvo aprėptis ribota."
   },
   {
     "name": "CVP IS / Viešieji pirkimai",
     "url": "https://viesiejipirkimai.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Paieškos forma ir indeksuota paieška pasiektos; pilna rezultatų aprėptis ribota, paieškos kopijų aktualumas skiriasi. Perskaitytos šešių aktualių LT konkursų kortelės ir oficialūs PDF; darbų terminai nepasikeitė. Tauralaukio PDF klausimų data 12.27 23:59 skiriasi nuo kortelės. Šiaulių dokumentų sąrašas skaitomas, pilni sąlygų paketai neperskaityti."
   },
   {
     "name": "Vilniaus vystymo kompanija",
     "url": "https://www.vilniausvystymas.lt/architekturiniai-konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkursų apžvalga pasiekta; matomi jau pateikti mokyklų ir viešųjų erdvių projektai. Papildyta konkursų paieška."
   },
   {
     "name": "Vilniaus savivaldybė",
     "url": "https://vilnius.lt/naujienos",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Naujienos, Panerių planuojamo konkurso pranešimas ir papildoma paieška pasiekti. Panerių viešas pateikimo terminas nepatvirtintas."
   },
   {
     "name": "Alytaus savivaldybė",
     "url": "https://alytus.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir papildoma tikslinė paieška pasiekti; pilna savivaldybės archyvo aprėptis nepatvirtinta."
   },
   {
     "name": "Klaipėdos savivaldybė",
     "url": "https://www.klaipeda.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir atvirų architektūrinių konkursų skiltis pasiekti. Tauralaukio 2027.01.20 15:00 terminas ir sumos tikrinti CVP IS."
   },
   {
     "name": "Utenos savivaldybė",
     "url": "https://www.utena.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir papildoma paieška pasiekti; matomi teritorijų planavimo skelbimai nėra projektų konkursai. Viso archyvo aprėptis ribota."
   },
   {
     "name": "Šiaulių savivaldybė",
     "url": "https://www.siauliai.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis pasiektas; Šiaulių CVP IS kortelė ir oficialus pakeitimo PDF patvirtina 2027.01.29 11:00 terminą. Viso savivaldybės archyvo aprėptis ribota."
   },
   {
     "name": "Šiaulių akcentai",
     "url": "https://siauliuakcentai.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Projekto puslapis nurodo Prisikėlimo aikštę ir CVP IS 8035260. Oficiali kortelė ir PDF patvirtina 2027.01.29 11:00 terminą, liko 50 dienų."
+    "note": "Projekto puslapis pasiektas. Oficiali CVP IS 8035260 kortelė ir PDF patvirtina 2027.01.29 11:00 terminą; liko 49 dienos."
   },
   {
     "name": "PILOTAS.LT",
     "url": "https://pilotas.lt/kategorija/architektura/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Konkursų rubrika ir papildoma paieška peržiūrėtos; naujausi matomi projektų pateikimo ir rezultatų pranešimai."
   },
   {
     "name": "SA.lt",
     "url": "https://sa.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir papildoma paieška pasiekti. Naujausios Vilkpėdės naujienos – rezultatai, JUNG loves – įgyvendintų LT darbų apdovanojimai."
   },
   {
     "name": "Structum · konkursai",
     "url": "https://structum.lt/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Rubrika pasiekta. Daliai konceptualių kvietimų objekto fizinė vieta ar aktualus terminas nepatvirtinti; į sąrašus neįtraukti."
   },
   {
     "name": "Structum · Išmanusis miestas",
     "url": "https://structum.lt/ismanusis-miestas/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Registracijos ir 13-ojo ciklo puslapiai pasiekti; Lietuvos teritorijos patvirtintos, tiksli pateikimo data vis dar nepatvirtinta."
   },
   {
     "name": "Interjeras.lt",
     "url": "https://www.interjeras.lt/konkursai",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Organizatoriaus sąlygos perskaitytos: privaloma registracija iki 2026.12.31 (21 diena), darbai iki 2027.01.30. Į aktualius apdovanojimus negrąžintas; taikoma tik LT interjerams."
+    "note": "Sąlygos perskaitytos: privaloma registracija iki 2026.12.31 (20 dienų), darbai iki 2027.01.30. Aktualiems apdovanojimams netinka; taikoma tik LT interjerams."
   },
   {
     "name": "Lrytas · Mano erdvė",
     "url": "https://www.lrytas.lt/bustas/mano-erdve",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Rubrika pasiekta; naujausio viso archyvo ir pratęsimo pakartotinė pilna patikra ribota. Ankstesnio LT interjerų įrašo į aktualų sąrašą negrąžinta."
   },
   {
     "name": "CityNow",
     "url": "https://blog.citynow.org/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Naujienų sąrašas ir papildoma konkursų paieška pasiekti; pilna archyvo aprėptis ribota."
   },
   {
     "name": "Latvijas Arhitektu savienība",
     "url": "https://latarh.lv/konkursi/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Katalogas ir LAS Barona g. 84 skelbimas perskaityti. Privalomos I etapo paraiškos iki 12.11 18:00 (1 diena); netinka 28 dienų kriterijui."
+    "note": "LAS katalogas ir Barona g. 84 skelbimas perskaityti: I etapo paraiškos iki šiandien 12.11 18:00. Mažiau nei 28 dienos, lieka pastabose."
   },
   {
     "name": "LAS · konkursų naujienos",
     "url": "https://latarh.lv/jaunumi/konkursi",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Matomi Salaspilio devizų atvėrimo ir Barona g. 84 susitikimo pranešimai. Barona g. 84 paraiškų terminas 12.11 18:00, liko 1 diena."
+    "note": "Konkursų naujienose Salaspilio devizų atvėrimas ir Barona g. 84 susitikimas. Barona g. 84 paraiškos iki šiandien 12.11 18:00."
   },
   {
     "name": "LAS · užsienio konkursai",
     "url": "https://latarh.lv/konkursi/arzemju",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Tarptautinių skelbimų skiltis pasiekta. Tikrinta pagal fizinę objekto vietą; tinkamo naujo LT/LV kvietimo matomame sąraše nepatvirtinta."
   },
   {
     "name": "FOLD · galimybės",
     "url": "https://www.fold.lv/category/atbalsts/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Galimybių skiltis ir naujausia 2026.12.10 „Decembris #2“ suvestinė perskaitytos pagal objekto vietą. Tinkamo LT/LV architektūros projekto kvietimo joje nepatvirtinta; viso archyvo aprėptis ribota."
+    "note": "Galimybių skiltis ir naujausia 2026.12.10 „Decembris #2“ suvestinė peržiūrėtos pagal objekto vietą. Tinkamo naujo LT/LV projekto kvietimo nepatvirtinta; viso archyvo aprėptis ribota."
   },
   {
     "name": "A4D",
     "url": "https://a4d.lv/tag/konkursi/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkursų žyma pasiekta, matomi archyviniai įrašai; aktualumo ir viso portalo archyvo aprėptis nepatvirtinta."
   },
   {
     "name": "Archidea",
     "url": "https://archidea.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis neprieinamas; /lv/ pasiektas ir papildyta paieška. Pilna aktualaus konkursų archyvo aprėptis nepatvirtinta."
   },
   {
     "name": "Rīgas Pilsētas attīstības departaments",
     "url": "https://www.rdpad.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis, naujienų skiltis ir 11.05 tarybos sprendimo puslapis pasiekti, papildyta konkursų paieška. Pilna archyvo bei priedų aprėptis ribota; ligoninės viešo pateikimo termino nepatvirtinta."
   },
   {
     "name": "Rygos savivaldybė",
     "url": "https://www.riga.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso savivaldybės archyvo aprėptis ribota."
   },
   {
     "name": "IUB / PVS",
     "url": "https://info.iub.gov.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Bendroji paieška be skaitomo turinio. Tiesioginiai Ulbrokos ir Daugpilio IUB skelbimai perskaityti, terminai ir premijos patvirtinti. Turaidos ekspozicijos TMR2026/5 terminas 2027.01.06 14:00 (27 dienos), netinka atrankos ribai. Visos paieškos aprėptis nepatvirtinta."
+    "note": "Bendroji paieška be skaitomo turinio. Tiesioginiai Ulbrokos ir Daugpilio IUB skelbimai perskaityti, terminai ir premijos patvirtinti. Turaidos ekspozicijos TMR2026/5 terminas 2027.01.06 14:00 (26 dienos), netinka atrankos ribai. Visos paieškos aprėptis nepatvirtinta."
   },
   {
     "name": "EIS · tiekėjų sistema",
     "url": "https://www.eis.gov.lv/EKEIS/Supplier/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Bendroji EIS paieška neprieinama. Tiesioginės abiejų aktualių konkursų kortelės bei IUB skelbimai perskaityti; Ulbroka 2027.01.11 12:00, Daugpilis 2027.01.13 14:00. Pilna paieškos ir dokumentų aprėptis nepatvirtinta."
+    "note": "Bendroji EIS paieškos forma šįkart pasiekta, tačiau pilnas rezultatų ir dokumentų sąrašas neperskaitytas. Abi aktualios kortelės ir IUB skelbimai patvirtina Ulbrokos 2027.01.11 12:00 ir Daugpilio 2027.01.13 14:00 terminus."
   },
   {
     "name": "Iepirkumi.lv",
     "url": "https://www.iepirkumi.lv/lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Viešas pradinis puslapis pasiektas; mokamos duomenų bazės ir visų pirkimų aprėptis nepatvirtinta."
   },
   {
     "name": "Metukonkurss.lv · Stacijas laukums",
     "url": "https://stacijaslaukums.metukonkurss.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkurso puslapis neprieinamas. Oficialus Linstow naujienų archyvas pasiektas, pateikia rezultatus; naujo kvietimo nepatvirtinta."
   },
   {
     "name": "Metukonkurss.lv · RRTS tornis",
     "url": "https://rrts-tornis.metukonkurss.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkurso puslapis neprieinamas. Alternatyvi LVRTC pirkimų skiltis pasiekta; pilna bokšto konkurso archyvo aprėptis nepatvirtinta."
   },
   {
     "name": "Latvijos kultūros ministerija",
     "url": "https://www.km.gov.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso archyvo aprėptis ribota. Dizaino apdovanojimų terminai tikrinti organizatoriaus puslapyje."
   },
   {
     "name": "Salaspilio savivaldybė",
     "url": "https://salaspils.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir parko tarybos protokolas pasiekti. Naujo viešo parko konkurso pateikimo termino nepatvirtinta."
   },
   {
     "name": "Daugavpilio viešieji pirkimai",
     "url": "https://www.daugavpils.lv/pasvaldiba/publiskie-iepirkumi/izsludinatie-iepirkumi-un-iepirkuma-proceduras",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pirkimų sąrašas pasiektas; žinomas DVP 2026/199 terminas ir 6 000 € premijos patvirtinti EIS bei IUB. Pilnas sąlygų paketas neperskaitytas."
   },
   {
     "name": "SIRIN · Latvija",
     "url": "https://www.sirin.eu/lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis ir tikslinė paieška pasiekti. „Sirin Park Airport“ pirminiame pranešime – atrinktos komandos ir vertinimas gruodį; naujo atviro kvietimo nepatvirtinta, viso archyvo aprėptis ribota."
   },
   {
     "name": "LAS · LAS konkursai",
     "url": "https://www.architektusajunga.lt/category/konkursai/las-konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "LAS konkursų rubrika pasiekta; matomi apdovanojimų ir užbaigtų projektų konkursų įrašai."
   },
   {
     "name": "Jelgavos rajono savivaldybė · pirkimai",
     "url": "https://www.jelgavasnovads.lv/lv/iepirkumi",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Savivaldybės pirkimų katalogas pasiektas; pilna archyvo aprėptis nepatvirtinta. Ankstesnių mokyklų konkursų į aktualius negrąžinta."
   },
   {
     "name": "VissVienā · pirkimų katalogas",
     "url": "https://vissviena.lv/iepirkumi/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Aktualių pirkimų katalogas pasiektas, matomi gruodžio ir 2027 m. terminai. Pilna bazės aprėptis nepatvirtinta; aktualių konkursų terminai tikrinti EIS/IUB."
   },
   {
     "name": "Zemgales Ziņas / ZZ.lv",
     "url": "https://zz.lv/?s=metu+konkurss",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Paieškos adresas neprieinamas, pradinis puslapis ir papildoma paieška pasiekti. Visos paieškos aprėptis nepatvirtinta."
   },
   {
     "name": "Jelgavniekiem.lv · konkursų skelbimai",
     "url": "https://www.jelgavniekiem.lv/zinas/novadu-zinas/izsludinati-metu-konkursi-aizupes-pamatskolas-un-ozolnieku-vidusskolas-piebuvem/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "unavailable",
     "note": "Straipsnis ir alternatyvus pradinis puslapis neprieinami. Naujausio turinio patvirtinti nepavyko."
   },
   {
     "name": "LookUP · Jelgavos pirkimai",
     "url": "https://lookup.lv/pasutitajs/jelgavas-novada-pasvaldiba-90009118031",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Jelgavos užsakovo katalogas pasiektas; matomi pirkimų statistikos ir kategorijų duomenys, pilna bazė neperskaityta."
   },
   {
     "name": "OPP · IUB pirkimų paieška",
     "url": "https://opp.lv/procurement/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis /procurement/ neprieinamas; /procurement/?lang=lv pasiektas. Viso paieškos rezultatų sąrašo aprėptis ribota."
   },
   {
     "name": "Atradimų konkursai · oficialus puslapis",
     "url": "https://atradimu404.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Organizatoriaus puslapyje pateikti darbai ir rezultatai; balsavimas baigėsi 2026.11.20 15:00, tai ne naujas darbų pateikimo terminas."
   },
   {
     "name": "Pirkimų Radaras · projektavimas",
     "url": "https://pirkimuradaras.lt/pirkimai/projektavimas",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Projektavimo katalogas pasiektas; pakartotiniai išrašai rodo 81–84 pirkimus ir skirtingą aktualumą. Pilna bazės aprėptis nepatvirtinta; projektų konkursai tikrinti CVP IS."
+    "note": "Projektavimo katalogas pasiektas, matomi 84 atviri pirkimai, atnaujinimas 2026.12.10. Pilna bazės aprėptis nepatvirtinta; projektų konkursai tikrinti CVP IS."
   },
   {
     "name": "Savanorių pr. 178B · organizatorius",
     "url": "https://www.savanoriu178b.lt/paskelbimas-2/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Pasiektame pranešime uždarų konkursų pateikimas nukeltas į 2026.11.12 12:00; terminas praėjęs."
   },
   {
     "name": "TenderRoster · architektūra",
     "url": "https://tenderroster.com/lt/viesieji-pirkimai/lietuva/cpv-71/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "CPV 71 katalogas pasiektas, matomas 71 vykstantis pirkimas. Pilna bazės ir dokumentų aprėptis nepatvirtinta."
+    "note": "CPV 71 katalogas pasiektas, matomi 74 vykstantys pirkimai. Pilna bazės ir dokumentų aprėptis nepatvirtinta."
   },
   {
     "name": "El Vínculo · Latvijos pirkimai",
     "url": "https://el-vinculo.com/lv/iepirkumi",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Latvijos viešųjų pirkimų katalogas pasiektas; visa bazė ir dokumentai neperskaityti."
   },
   {
     "name": "JUNG loves · oficialios taisyklės",
     "url": "https://loves.jung.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Organizatoriaus taisyklės patvirtina 2027.02.12 terminą (64 dienos) ir tik Lietuvoje įgyvendintų projektų atranką."
+    "note": "Organizatoriaus taisyklės patvirtina 2027.02.12 terminą (63 dienos) ir tik Lietuvoje įgyvendintus projektus."
   },
   {
     "name": "Ropažų savivaldybė · pirkimai",
     "url": "https://www.ropazi.lv/lv/iepirkumi",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pirkimų sąrašas pasiektas; Ulbrokos terminas ir premijos tikrinti tiesiogiai EIS/IUB. Pilnos užsakovo archyvo aprėpties nepatvirtinta."
   },
   {
     "name": "ES leidinių biuras · viešieji pirkimai",
     "url": "https://op.europa.eu/lv/web/public-procurement",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "ES leidinių biuro paieškos puslapis pasiektas, pilna TED rezultatų aprėptis nepatvirtinta. Šeši LT skelbimai perskaityti per oficialų CVP IS PDF."
   },
   {
     "name": "Gervėčių g. 4 · organizatorius",
     "url": "https://www.gerveciu4.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Organizatoriaus puslapis patvirtina uždarą kviestinį konkursą ir pateikimo datą 2026.09.28 17:00; darbai jau pateikti."
   },
   {
     "name": "Linstow Baltic · naujienos",
     "url": "https://www.linstowbaltic.lv/news/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
     "note": "Oficialiame naujienų archyve 2026.10.15 stoties aikštės konkurso rezultatai; naujo atviro kvietimo matomuose įrašuose nepatvirtinta."
   },
   {
     "name": "LVRTC · viešieji pirkimai",
     "url": "https://www.lvrtc.lv/iepirkumi/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pirkimų skiltis pasiekta; visų pirkimų ir TV bokšto archyvo aprėptis ribota."
   },
   {
     "name": "Klaipėdos rajono savivaldybė",
     "url": "https://klaipedos-r.lt/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Pradinis puslapis šįkart pasiektas ir papildytas konkursų paieška. Gargždų 10624589 oficiali kortelė ir PDF patikrinti; terminas 2027.02.26 09:30 nepasikeitė."
   },
   {
     "name": "Iepirkumu risks · architektūra ir inžinerija",
     "url": "https://uznemejiem.iepirkumurisks.lv/u/71-arhitektura-inzenierija/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "CPV 71 suvestinė pasiekta; pakartotiniai išrašai rodo 72–73 atvirus pirkimus. Pilna bazė ir dokumentai neperskaityti."
+    "note": "CPV 71 katalogas pasiektas, 70 atvirų pirkimų, suvestinė parengta 2026.12.10. Pilna bazė ir dokumentai neperskaityti."
   },
   {
     "name": "Latvijos dailės akademija · konkursų skelbimai",
     "url": "https://www.lma.lv/aktuali/izsludinats-lma-studentu-ideju-skicu-konkurss-hartmana-kvartala-jumta-darzam",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "LMA pratęsimo skelbimo tekstas perskaitytas: terminas 2026.12.15, liko 5 dienos, netinka 28 dienų kriterijui. Pilnas sąlygų DOCX šįkart neperskaitytas."
+    "note": "LMA pratęsimo pranešimo tekstas patvirtina 2026.12.15 terminą; liko 4 dienos, į aktualią lentelę negrąžintas. Pilnos sąlygos šįkart neperskaitytos."
   },
   {
     "name": "Latvijos statybos inžinierių sąjunga · konkurso naujiena",
     "url": "https://blbs.lv/jaunumi/mekle-radosas-un-neparastas-dizaina-idejas-toposajam-jumta-darzam-tornakalna/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkurso publikacija pasiekta; visos naujienų skilties aprėptis ribota. Žinomas stogo sodo kvietimas į aktualią lentelę negrąžintas."
   },
   {
     "name": "„Bonava Latvija“ · konkurso skelbimas",
     "url": "https://www.bonava.lv/ideju-skicu-konkurss-Hartmana-kvartals",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Konkurso adresas neprieinamas, alternatyvus organizatoriaus pradinis puslapis pasiektas. Pilnos konkurso informacijos pakartotinai perskaityti nepavyko."
   },
   {
     "name": "Projektų signalai · viešieji pirkimai",
     "url": "https://projektusignalai.lt/viesieji-pirkimai",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
     "note": "Katalogas pasiektas, pakartotiniai išrašai rodo skirtingą įrašų skaičių. Pilna bazės aprėptis ribota, indeksuota paieška papildyta oficialiomis CVP IS kortelėmis."
   },
   {
     "name": "Latvijos dizaino apdovanojimai · paraiškos",
     "url": "https://dizainabalva.lv/pieteiksanas/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Oficialus paraiškų puslapis skaitomas: rudens priėmimas iki 2026.12.10 (šiandien), žiemos etapas 2027.02.15–03.20 dar neprasidėjęs. Į aktualius apdovanojimus neįtrauktas; vertinami tik LV aplinkos objektai."
+    "note": "Oficialus paraiškų puslapis patvirtina naują rudens terminą 2026.12.17 (6 dienos); žiemos etapas 2027.02.15–03.20 dar neprasidėjęs. Aktualiems apdovanojimams netinka; vertinami tik LV aplinkos objektai."
   },
   {
     "name": "Archnews · konkursai",
     "url": "https://www.archnews.lt/konkursai/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Sąraše pasiektas naujas Plikių bibliotekos paskirties keitimo projektavimo pirkimas 10807018. Oficiali kortelė nenurodo architektūrinės idėjos konkurso, PDF ir sąlygos neprieinami; į patvirtintus neįtrauktas. Birštonas ir Bagaslaviškis jau sąraše."
+    "note": "Naujame išraše bendrojo plano keitimo paslauga ir Plikių projektavimas. Įprasti paslaugų pirkimai neįtraukti į patvirtintus idėjų konkursus; pilna bazės ir dokumentų aprėptis ribota."
   },
   {
     "name": "Latvijos kraštovaizdžio architektų asociacija · konkursai",
     "url": "https://www.laaab.lv/konkursi-main/konkursi/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Konkursų puslapio pradinis išrašas gautas, pakartotiniai atvėrimai nepavyko; alternatyvus asociacijos pradinis puslapis ir paieška pasiekti. Pilna aktualaus archyvo aprėptis ribota."
+    "note": "Konkursų puslapis neprieinamas; alternatyvus asociacijos pradinis puslapis bei tikslinė paieška pasiekti. Pilna aktualaus archyvo aprėptis ribota."
   },
   {
     "name": "Baronese 84 · oficialus konkurso puslapis",
     "url": "https://baronese84.metukonkurss.lv/",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "partial",
-    "note": "Konkurso svetainė neprieinama, alternatyvus LAS organizatoriaus skelbimas perskaitytas. Privalomos I etapo paraiškos iki 12.11 18:00 (1 diena); lieka pastabose."
+    "note": "Konkurso svetainė neprieinama; alternatyvus LAS skelbimas perskaitytas. I etapo paraiškos iki šiandien 12.11 18:00. Lieka pastabose."
   },
   {
     "name": "Turaidos muziejus · konkursai",
     "url": "https://tmr.gov.lv/lv/konkursi",
-    "checked_at": "2026-12-10T07:04:36Z",
+    "checked_at": "2026-12-11T07:01:45Z",
     "status": "ok",
-    "note": "Organizatoriaus skelbimas, 30 p. sąlygų PDF ir IUB TMR2026/5 patvirtina Siguldos ekspozicijos idėjų konkursą iki 2027.01.06 14:00. Liko 27 dienos; į aktualią lentelę neįtrauktas. Techninės specifikacijos priedas neprieinamas."
+    "note": "Organizatoriaus skelbimas perskaitytas: ekspozicijos idėjos konkursas Siguldoje iki 2027.01.06 14:00. Liko 26 dienos, į aktualią lentelę neįtrauktas; sąlygų paketas šįkart neperskaitytas."
   }
 ];
 const cvp=id=>'https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId='+id;
@@ -536,7 +536,7 @@ const competitions=[
     "deadline": "2027-01-12",
     "time": "11:00",
     "timezone": "Europe/Vilnius",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": 26000,
     "prizeText": "26 000 €",
     "prizeNote": "I vieta – 11 000 €. Fondas skirtas trims vietoms; II ir III vietų sumos bei PVM savivaldybės pranešime nenurodyti.",
@@ -548,7 +548,7 @@ const competitions=[
     "questions": "Klausimai iki 2026.12.19 00:00 (CVP IS).",
     "registration": "Oficiali kortelė leidžia pareikšti susidomėjimą; ankstesnis atskiras registracijos terminas kortelėje nenurodytas. Visų sąlygų patvirtinti nepavyko.",
     "next": "Paskelbta 2026.10.30 05:30. Tai atskiras konkursas 10263799, pakeičiantis stebėtą rinkos konsultacijos įrašą 9775690.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-12 11:00 (33 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-12 11:00 (32 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "links": [
       [
         "CVP IS · 10263799",
@@ -617,10 +617,10 @@ const competitions=[
         "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=9420296"
       ]
     ],
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "timezone": "Europe/Vilnius",
     "registration": "Atskiro ankstesnio privalomos registracijos termino patikrintame skelbime nenustatyta; CVP IS paskyra būtina pateikimui.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-20 15:00 (41 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas. Klausimų terminas atnaujintas pagal oficialų pakeitimo PDF; CVP IS kortelės data nesutampa.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-20 15:00 (40 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "key": "cvp:9420296"
   },
   {
@@ -668,10 +668,10 @@ const competitions=[
         "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=8035260"
       ]
     ],
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "timezone": "Europe/Vilnius",
     "registration": "Atskiro ankstesnio privalomos registracijos termino patikrintame skelbime nenustatyta; CVP IS paskyra būtina pateikimui.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-29 11:00 (50 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-01-29 11:00 (49 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "key": "cvp:8035260"
   },
   {
@@ -685,7 +685,7 @@ const competitions=[
     "deadline": "2027-01-11",
     "time": "12:00",
     "timezone": "Europe/Riga",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": 18000,
     "prizeText": "18 000 € su PVM",
     "prizeNote": "I / II / III: 9 000 / 5 000 / 4 000 € su PVM; žiuri gali perskirstyti išlaikydama bendrą fondą.",
@@ -715,7 +715,7 @@ const competitions=[
         "https://www.ropazi.lv/lv/iepirkums/sabiedriba-balstitu-socialo-pakalpojumu-un-makslas-un-muzikas-skolas-komplekss-ulbroka-attistibas-koncepcijas-un-generalplana-izstrade-instituta-iela-3-ulbroka-stopinu-pagasta-ropazu-novada"
       ]
     ],
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir IUB skelbimas: terminas 2027-01-11 12:00 (32 d.), atvirumas ir fizinė LV vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas. Pateikimo būdo neatitikimą prieš teikiant būtina patikslinti."
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir IUB skelbimas: terminas 2027-01-11 12:00 (31 d.), atvirumas ir fizinė LV vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas. Pateikimo būdo neatitikimą prieš teikiant būtina patikslinti."
   },
   {
     "id": "daugavpils-kulturos-pilis",
@@ -728,7 +728,7 @@ const competitions=[
     "deadline": "2027-01-13",
     "time": "14:00",
     "timezone": "Europe/Riga",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": 6000,
     "prizeText": "6 000 €",
     "prizeNote": "I / II / III: 3 000 / 2 000 / 1 000 €. IUB PVM nenurodytas.",
@@ -739,8 +739,8 @@ const competitions=[
     "requirements": "Idėjų konkursas DVP 2026/199. Vertinama erdvinė ir architektūrinė kokybė, funkcinis zonavimas, prieinamumas, pėsčiųjų ir dviračių srautai, apšvietimas, mažoji architektūra ir želdiniai. Latvių kalba. IUB nurodo elektroninį pateikimą, EIS profilis – be elektroninio pateikimo; būdą būtina patikslinti pagal sąlygas.",
     "questions": "Klausimų terminas peržiūrėtuose skelbimuose nenurodytas.",
     "registration": "Ankstesnio atskiro privalomos registracijos ar apžiūros termino peržiūrėtose kortelėse nenurodyta. Pilno sąlygų paketo perskaityti nepavyko.",
-    "next": "EIS, IUB ir savivaldybė patvirtina 2027.01.13 14:00 terminą; liko 34 dienos nuo 2026.12.10 patikros.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir IUB skelbimas: terminas 2027-01-13 14:00 (34 d.), atvirumas ir fizinė LV vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas. Pateikimo būdo neatitikimą prieš teikiant būtina patikslinti.",
+    "next": "Oficialus terminas 2027.01.13 14:00; liko 33 dienos nuo 2026.12.11 patikros.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir IUB skelbimas: terminas 2027-01-13 14:00 (33 d.), atvirumas ir fizinė LV vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas. Pateikimo būdo neatitikimą prieš teikiant būtina patikslinti.",
     "links": [
       [
         "EIS · 186809",
@@ -767,7 +767,7 @@ const competitions=[
     "deadline": "2027-02-26",
     "time": "15:00",
     "timezone": "Europe/Vilnius",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": 25000,
     "prizeText": "25 000 €",
     "prizeNote": "I / II / III: 12 000 / 8 000 / 5 000 € · naujos procedūros oficialus skelbimas, 5.1.12 p.; premijų PVM nenurodytas.",
@@ -779,7 +779,7 @@ const competitions=[
     "questions": "Klausimai iki 2027.02.03 15:00 (Europe/Vilnius).",
     "registration": "Atskiras ankstesnis registracijos ar privalomos apžiūros terminas peržiūrėtame oficialiame skelbime nenurodytas. Pilnos sąlygos nepasiekiamos: prieš dalyvaujant šiuos reikalavimus būtina patikslinti.",
     "next": "Nauja procedūra CVP IS 10712325 paskelbta 2026.12.03. Ankstesnė 10070039 nutraukta; jos nutraukimas ir sąlygos naujai procedūrai automatiškai netaikomi.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-26 15:00 (78 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-26 15:00 (77 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "links": [
       [
         "CVP IS · 10712325",
@@ -814,7 +814,7 @@ const competitions=[
     "deadline": "2027-02-26",
     "time": "09:30",
     "timezone": "Europe/Vilnius",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": null,
     "prizeText": "Nepatvirtinta",
     "prizeNote": "Atskiras premijų fondas oficialiame skelbime neišskirtas; pilnos sąlygos neprieinamos.",
@@ -826,7 +826,7 @@ const competitions=[
     "questions": "Klausimai iki 2027.02.20 09:30 (Europe/Vilnius), CVP IS.",
     "registration": "Oficiali kortelė leidžia pareikšti susidomėjimą. Atskiro ankstesnio privalomos registracijos ar apžiūros termino skelbime nenurodyta; pilnose sąlygose šie reikalavimai nepatikrinti.",
     "next": "Paskelbta 2026.11.26 15:43. Pirmą kartą į šią apžvalgą įtraukta 2026.12.06; tai nėra šiandien naujai paskelbta procedūra.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-26 09:30 (78 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-26 09:30 (77 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "links": [
       [
         "CVP IS · 10624589",
@@ -853,7 +853,7 @@ const competitions=[
     "deadline": "2027-02-10",
     "time": "00:00",
     "timezone": "Europe/Vilnius",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "prize": 14000,
     "prizeText": "14 000 €",
     "prizeNote": "I vieta – 7 000 €, II – 5 000 €, III – 2 000 €. Patvirtinta oficialiu skelbimo PDF; PVM nenurodytas.",
@@ -865,7 +865,7 @@ const competitions=[
     "questions": "Klausimai iki 2027.01.17 10:00 (Europe/Vilnius), CVP IS.",
     "registration": "Oficiali kortelė leidžia pareikšti susidomėjimą. Ankstesnis privalomas registracijos ar apžiūros terminas kortelėje nenurodytas; pilnose sąlygose šie reikalavimai nepatikrinti.",
     "next": "Paskelbta ir pirmą kartą šioje apžvalgoje aptikta 2026.12.07. Terminas 00:00 reiškia vasario 10 d. pradžią.",
-    "verification_note": "2026.12.10 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-10 00:00 (62 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilno sąlygų paketo turinys šioje patikroje neperskaitytas.",
+    "verification_note": "2026.12.11 perskaityta oficiali kortelė ir oficialus skelbimo PDF: terminas 2027-02-10 00:00 (61 d.), atvirumas ir fizinė LT vieta patvirtinti. Pilnas sąlygų paketas šioje patikroje neperskaitytas.",
     "links": [
       [
         "CVP IS · 10741989",
@@ -892,7 +892,7 @@ const awards=[
     "name": "JUNG loves 2026–2027",
     "text": "Teikiami Lietuvoje įgyvendinti ir ne anksčiau kaip 2025.01.01 užbaigti privatūs arba vieši projektai. Gali dalyvauti Lietuvoje dirbantys architektai, interjero dizaineriai ir studijos; iki penkių projektų vienam dalyviui. Projekte naudojami elektros instaliacijos ar išmaniųjų namų valdymo produktai turi būti JUNG gamybos. Pagrindinis prizas – vieno asmens kelionė į 2027 m. „Salone del Mobile“ parodą Milane. Piniginė vertė nepaskelbta.",
     "date": "2027.02.12",
-    "value": "64 d. nuo patikros",
+    "value": "63 d. nuo patikros",
     "links": [
       [
         "Oficialios taisyklės",
@@ -903,9 +903,9 @@ const awards=[
         "https://loves.jung.lt/"
       ]
     ],
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "country": "LT",
-    "verification_note": "2026.12.10 oficialios taisyklės patvirtina 2027.02.12 terminą ir tik Lietuvoje įgyvendintų projektų atranką."
+    "verification_note": "2026.12.11 oficialios taisyklės patvirtina 2027.02.12 terminą ir tik Lietuvoje įgyvendintus projektus."
   }
 ];
 const watch=[
@@ -929,9 +929,9 @@ const watch=[
         "https://structum.lt/ismanusis-miestas-13-startavo-seime-savivaldybes-pristate-teritorijas-kurioms-ieskos-nauju-ideju/"
       ]
     ],
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "country": "LT",
-    "verification_note": "2026.12.10 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
+    "verification_note": "2026.12.11 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
   },
   {
     "label": "LT · PLANUOJAMAS KONKURSAS",
@@ -939,7 +939,7 @@ const watch=[
     "text": "Vilniaus savivaldybė ir LTG tarptautinį urbanistinės vizijos konkursą planuoja skelbti 2026 m. pabaigoje. Darbų pateikimo ir registracijos terminai, premijų bei projektavimo sumos dar nepatvirtinti. Tai pasirengimo naujiena, ne atviras kvietimas.",
     "date": "Paskelbimas planuojamas 2026 m. pabaigoje",
     "value": "Laukiama oficialių sąlygų",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "links": [
       [
         "Oficialus savivaldybės pranešimas",
@@ -947,7 +947,7 @@ const watch=[
       ]
     ],
     "country": "LT",
-    "verification_note": "2026.12.10 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
+    "verification_note": "2026.12.11 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
   },
   {
     "label": "LV · SUDERINTOS KONKURSO SĄLYGOS",
@@ -965,9 +965,9 @@ const watch=[
         "https://www.bkus.lv/slimnicas-darbiba"
       ]
     ],
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "country": "LV",
-    "verification_note": "2026.12.10 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
+    "verification_note": "2026.12.11 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
   },
   {
     "label": "LV · TARYBOS SPRENDIMAS SKELBTI KONKURSĄ",
@@ -976,7 +976,7 @@ const watch=[
     "text": "Salaspilio savivaldybės taryba 2026.04.24 priėmė sprendimą skelbti konkursą parko idėjai prie Nometņu gatvės tvenkinių. Pirkimo ID SNP 2026/40. Apie 17,1 ha teritorijoje numatytos sporto, vaikų žaidimo ir ramaus poilsio zonos. Taryba patvirtino 30 000 € premijų fondą (15 000 / 10 000 / 5 000 €), PVM nenurodytas. Viešo kvietimo, registracijos, pateikimo termino ir projektavimo sutarties vertės patvirtinti nepavyko.",
     "date": "Pateikimo terminas nepatvirtintas",
     "value": "Laukiama viešo kvietimo",
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "links": [
       [
         "Tarybos protokolas · 13 klausimas",
@@ -987,7 +987,7 @@ const watch=[
         "https://salaspils.lv/lv/jautajumi-un-atbildes/?page=6"
       ]
     ],
-    "verification_note": "2026.12.10 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
+    "verification_note": "2026.12.11 pasiektas oficialus informacijos puslapis ir papildyta paieška; viešo tikslaus pateikimo termino nepatvirtinta."
   }
 ];
 const sources=[
@@ -996,507 +996,513 @@ const sources=[
     "LT",
     "Redakcinis portalas",
     "https://www.statybunaujienos.lt/zyme/Konkursas",
-    "PARTIAL · 2026.12.10 · Pasiekta konkurso žyma; naujų įrašų ir viso archyvo aprėptis šio įrankio išraše ribota."
+    "PARTIAL · 2026.12.11 · Pasiekta konkurso žyma; naujų įrašų ir viso archyvo aprėptis šio įrankio išraše ribota."
   ],
   [
     "Architektūros fondas",
     "LT",
     "Profesinė organizacija",
     "https://archfondas.lt/zyma/konkursas/",
-    "OK · 2026.12.10 · Konkurso žymoje matomi „Dabarties pažadų“ rezultatai ir ankstesni plakatų kvietimai."
+    "OK · 2026.12.11 · Konkurso žymoje matomi „Dabarties pažadų“ rezultatai ir ankstesni plakatų kvietimai."
   ],
   [
     "Nacionalinis architektūros institutas",
     "LT",
     "Profesinė informacija",
     "https://nai.lt/naujienos/",
-    "OK · 2026.12.10 · Naujienų sąrašas pasiektas; matomi fotografijos, paskaitų ir kritikos renginiai."
+    "OK · 2026.12.11 · Naujienų sąrašas pasiektas; matomi fotografijos, paskaitų ir kritikos renginiai."
   ],
   [
     "OpenProcurements · Lietuva",
     "LT",
     "Pirkimų agregatorius",
     "https://lt.openprocurements.com/cpv/71230000/",
-    "PARTIAL · 2026.12.10 · CPV 71230000 archyviniame sąraše 14 pirkimų. Naujausios visų CPV pirkimų aprėpties nepatvirtinta."
+    "PARTIAL · 2026.12.11 · CPV 71230000 archyviniame sąraše 14 pirkimų. Naujausios visų CPV pirkimų aprėpties nepatvirtinta."
   ],
   [
     "TenderGlass",
     "LT",
     "Pirkimų agregatorius",
     "https://tenderglass.com/lt/lietuva-salis-lt/architekturos-ir-susijusios-paslaugos-cpv-71200000",
-    "PARTIAL · 2026.12.10 · CPV 71200000 katalogas pasiektas, tačiau pakartotiniai išrašai rodo skirtingo senumo įrašus. Naujausios bazės aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · CPV 71200000 katalogas pasiektas, tačiau pakartotiniai išrašai rodo skirtingo senumo įrašus. Naujausios bazės aprėptis nepatvirtinta."
   ],
   [
     "VVK · konkursų naujienos",
     "LT",
     "Organizatoriaus naujienos",
     "https://www.vilniausvystymas.lt/naujienos-architekturiniai-konkursai/",
-    "PARTIAL · 2026.12.10 · Konkursų naujienų skiltyje jau pateikti mokyklų darbai. Aktualūs terminai tikrinti CVP IS; visos naujienų istorijos aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Konkursų naujienų skiltyje jau pateikti mokyklų darbai. Aktualūs terminai tikrinti CVP IS; visos naujienų istorijos aprėptis ribota."
   ],
   [
     "Arch.kon.",
     "LT",
     "Specializuotas katalogas",
     "https://www.archkon.lt/",
-    "OK · 2026.12.10 · Katalogas ir papildoma paieška peržiūrėti: apklausa, Utena, Alytus ir ankstesni kvietimai. Žyma „vykstantis“ savaime nepatvirtina oficialaus termino."
+    "OK · 2026.12.11 · Katalogas ir papildoma paieška peržiūrėti: apklausa, Utena, Alytus ir ankstesni kvietimai. Žyma „vykstantis“ savaime nepatvirtina oficialaus termino."
   ],
   [
     "Lietuvos architektų sąjunga",
     "LT",
     "Profesinė organizacija",
     "https://www.architektusajunga.lt/konkursai/",
-    "OK · 2026.12.10 · Konkursų rubrikoje „Mano erdvė“, Priešpilio ir „Žvilgsnio į save“ rezultatai. Naujo tinkamo projektų konkurso matomuose įrašuose nepatvirtinta."
+    "OK · 2026.12.11 · Konkursų rubrikoje „Mano erdvė“, Priešpilio ir „Žvilgsnio į save“ rezultatai. Naujo tinkamo projektų konkurso matomuose įrašuose nepatvirtinta."
   ],
   [
     "LAS Kauno skyrius",
     "LT",
     "Profesinė organizacija",
     "https://www.laskaunas.lt/category/konkursai/",
-    "OK · 2026.12.10 · Organizatoriaus straipsnis atnaujintas 2026.12.07: naujos procedūros 10712325 terminas 2027.02.26 15:00 jau sutampa su CVP IS. Pilnos sąlygos neprieinamos."
+    "OK · 2026.12.11 · Organizatoriaus straipsnis atnaujintas 2026.12.07: naujos procedūros 10712325 terminas 2027.02.26 15:00 jau sutampa su CVP IS. Pilnos sąlygos neprieinamos."
   ],
   [
     "Architektams · LAS Klaipėda",
     "LT",
     "Profesinė organizacija",
     "https://architektams.lt/konkursai/",
-    "OK · 2026.12.10 · Rubrikoje Priešpilio antro etapo nugalėtojai ir ankstesni įrašai."
+    "OK · 2026.12.11 · Rubrikoje Priešpilio antro etapo nugalėtojai ir ankstesni įrašai."
   ],
   [
     "Lietuvos architektų rūmai",
     "LT",
     "Profesinė informacija",
     "https://www.architekturumai.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis pasiektas ir papildyta konkursų paieška; viso naujienų archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis pasiektas ir papildyta konkursų paieška; viso naujienų archyvo aprėptis ribota."
   ],
   [
     "CVP IS / Viešieji pirkimai",
     "LT",
     "Oficialus registras",
     "https://viesiejipirkimai.lt/",
-    "PARTIAL · 2026.12.10 · Paieškos forma ir indeksuota paieška pasiektos; pilna rezultatų aprėptis ribota, paieškos kopijų aktualumas skiriasi. Perskaitytos šešių aktualių LT konkursų kortelės ir oficialūs PDF; darbų terminai nepasikeitė. Tauralaukio PDF klausimų data 12.27 23:59 skiriasi nuo kortelės. Šiaulių dokumentų sąrašas skaitomas, pilni sąlygų paketai neperskaityti."
+    "PARTIAL · 2026.12.11 · Paieškos forma ir indeksuota paieška pasiektos; pilna rezultatų aprėptis ribota, paieškos kopijų aktualumas skiriasi. Perskaitytos šešių aktualių LT konkursų kortelės ir oficialūs PDF; darbų terminai nepasikeitė. Tauralaukio PDF klausimų data 12.27 23:59 skiriasi nuo kortelės. Šiaulių dokumentų sąrašas skaitomas, pilni sąlygų paketai neperskaityti."
   ],
   [
     "Vilniaus vystymo kompanija",
     "LT",
     "Organizatorius",
     "https://www.vilniausvystymas.lt/architekturiniai-konkursai/",
-    "PARTIAL · 2026.12.10 · Konkursų apžvalga pasiekta; matomi jau pateikti mokyklų ir viešųjų erdvių projektai. Papildyta konkursų paieška."
+    "PARTIAL · 2026.12.11 · Konkursų apžvalga pasiekta; matomi jau pateikti mokyklų ir viešųjų erdvių projektai. Papildyta konkursų paieška."
   ],
   [
     "Vilniaus savivaldybė",
     "LT",
     "Savivaldybė",
     "https://vilnius.lt/naujienos",
-    "PARTIAL · 2026.12.10 · Naujienos, Panerių planuojamo konkurso pranešimas ir papildoma paieška pasiekti. Panerių viešas pateikimo terminas nepatvirtintas."
+    "PARTIAL · 2026.12.11 · Naujienos, Panerių planuojamo konkurso pranešimas ir papildoma paieška pasiekti. Panerių viešas pateikimo terminas nepatvirtintas."
   ],
   [
     "Alytaus savivaldybė",
     "LT",
     "Savivaldybė",
     "https://alytus.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir papildoma tikslinė paieška pasiekti; pilna savivaldybės archyvo aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir papildoma tikslinė paieška pasiekti; pilna savivaldybės archyvo aprėptis nepatvirtinta."
   ],
   [
     "Klaipėdos savivaldybė",
     "LT",
     "Savivaldybė",
     "https://www.klaipeda.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir atvirų architektūrinių konkursų skiltis pasiekti. Tauralaukio 2027.01.20 15:00 terminas ir sumos tikrinti CVP IS."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir atvirų architektūrinių konkursų skiltis pasiekti. Tauralaukio 2027.01.20 15:00 terminas ir sumos tikrinti CVP IS."
   ],
   [
     "Utenos savivaldybė",
     "LT",
     "Savivaldybė",
     "https://www.utena.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir papildoma paieška pasiekti; matomi teritorijų planavimo skelbimai nėra projektų konkursai. Viso archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir papildoma paieška pasiekti; matomi teritorijų planavimo skelbimai nėra projektų konkursai. Viso archyvo aprėptis ribota."
   ],
   [
     "Šiaulių savivaldybė",
     "LT",
     "Savivaldybė",
     "https://www.siauliai.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis pasiektas; Šiaulių CVP IS kortelė ir oficialus pakeitimo PDF patvirtina 2027.01.29 11:00 terminą. Viso savivaldybės archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis pasiektas; Šiaulių CVP IS kortelė ir oficialus pakeitimo PDF patvirtina 2027.01.29 11:00 terminą. Viso savivaldybės archyvo aprėptis ribota."
   ],
   [
     "Šiaulių akcentai",
     "LT",
     "Projekto puslapis",
     "https://siauliuakcentai.lt/",
-    "OK · 2026.12.10 · Projekto puslapis nurodo Prisikėlimo aikštę ir CVP IS 8035260. Oficiali kortelė ir PDF patvirtina 2027.01.29 11:00 terminą, liko 50 dienų."
+    "OK · 2026.12.11 · Projekto puslapis pasiektas. Oficiali CVP IS 8035260 kortelė ir PDF patvirtina 2027.01.29 11:00 terminą; liko 49 dienos."
   ],
   [
     "PILOTAS.LT",
     "LT",
     "Redakcinis portalas",
     "https://pilotas.lt/kategorija/architektura/konkursai/",
-    "OK · 2026.12.10 · Konkursų rubrika ir papildoma paieška peržiūrėtos; naujausi matomi projektų pateikimo ir rezultatų pranešimai."
+    "OK · 2026.12.11 · Konkursų rubrika ir papildoma paieška peržiūrėtos; naujausi matomi projektų pateikimo ir rezultatų pranešimai."
   ],
   [
     "SA.lt",
     "LT",
     "Redakcinis portalas",
     "https://sa.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir papildoma paieška pasiekti. Naujausios Vilkpėdės naujienos – rezultatai, JUNG loves – įgyvendintų LT darbų apdovanojimai."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir papildoma paieška pasiekti. Naujausios Vilkpėdės naujienos – rezultatai, JUNG loves – įgyvendintų LT darbų apdovanojimai."
   ],
   [
     "Structum · konkursai",
     "LT",
     "Organizatorius / portalas",
     "https://structum.lt/konkursai/",
-    "PARTIAL · 2026.12.10 · Rubrika pasiekta. Daliai konceptualių kvietimų objekto fizinė vieta ar aktualus terminas nepatvirtinti; į sąrašus neįtraukti."
+    "PARTIAL · 2026.12.11 · Rubrika pasiekta. Daliai konceptualių kvietimų objekto fizinė vieta ar aktualus terminas nepatvirtinti; į sąrašus neįtraukti."
   ],
   [
     "Structum · Išmanusis miestas",
     "LT",
     "Urbanistinių idėjų platforma",
     "https://structum.lt/ismanusis-miestas/",
-    "PARTIAL · 2026.12.10 · Registracijos ir 13-ojo ciklo puslapiai pasiekti; Lietuvos teritorijos patvirtintos, tiksli pateikimo data vis dar nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Registracijos ir 13-ojo ciklo puslapiai pasiekti; Lietuvos teritorijos patvirtintos, tiksli pateikimo data vis dar nepatvirtinta."
   ],
   [
     "Interjeras.lt",
     "LT",
     "Organizatorius / portalas",
     "https://www.interjeras.lt/konkursai",
-    "OK · 2026.12.10 · Organizatoriaus sąlygos perskaitytos: privaloma registracija iki 2026.12.31 (21 diena), darbai iki 2027.01.30. Į aktualius apdovanojimus negrąžintas; taikoma tik LT interjerams."
+    "OK · 2026.12.11 · Sąlygos perskaitytos: privaloma registracija iki 2026.12.31 (20 dienų), darbai iki 2027.01.30. Aktualiems apdovanojimams netinka; taikoma tik LT interjerams."
   ],
   [
     "Lrytas · Mano erdvė",
     "LT",
     "Apdovanojimų organizatorius",
     "https://www.lrytas.lt/bustas/mano-erdve",
-    "PARTIAL · 2026.12.10 · Rubrika pasiekta; naujausio viso archyvo ir pratęsimo pakartotinė pilna patikra ribota. Ankstesnio LT interjerų įrašo į aktualų sąrašą negrąžinta."
+    "PARTIAL · 2026.12.11 · Rubrika pasiekta; naujausio viso archyvo ir pratęsimo pakartotinė pilna patikra ribota. Ankstesnio LT interjerų įrašo į aktualų sąrašą negrąžinta."
   ],
   [
     "CityNow",
     "LT",
     "Redakcinis portalas",
     "https://blog.citynow.org/",
-    "PARTIAL · 2026.12.10 · Naujienų sąrašas ir papildoma konkursų paieška pasiekti; pilna archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Naujienų sąrašas ir papildoma konkursų paieška pasiekti; pilna archyvo aprėptis ribota."
   ],
   [
     "Latvijas Arhitektu savienība",
     "LV",
     "Profesinė organizacija",
     "https://latarh.lv/konkursi/",
-    "OK · 2026.12.10 · Katalogas ir LAS Barona g. 84 skelbimas perskaityti. Privalomos I etapo paraiškos iki 12.11 18:00 (1 diena); netinka 28 dienų kriterijui."
+    "OK · 2026.12.11 · LAS katalogas ir Barona g. 84 skelbimas perskaityti: I etapo paraiškos iki šiandien 12.11 18:00. Mažiau nei 28 dienos, lieka pastabose."
   ],
   [
     "LAS · konkursų naujienos",
     "LV",
     "Profesinė organizacija",
     "https://latarh.lv/jaunumi/konkursi",
-    "OK · 2026.12.10 · Matomi Salaspilio devizų atvėrimo ir Barona g. 84 susitikimo pranešimai. Barona g. 84 paraiškų terminas 12.11 18:00, liko 1 diena."
+    "OK · 2026.12.11 · Konkursų naujienose Salaspilio devizų atvėrimas ir Barona g. 84 susitikimas. Barona g. 84 paraiškos iki šiandien 12.11 18:00."
   ],
   [
     "LAS · užsienio konkursai",
     "LV",
     "Tarptautiniai skelbimai",
     "https://latarh.lv/konkursi/arzemju",
-    "OK · 2026.12.10 · Tarptautinių skelbimų skiltis pasiekta. Tikrinta pagal fizinę objekto vietą; tinkamo naujo LT/LV kvietimo matomame sąraše nepatvirtinta."
+    "OK · 2026.12.11 · Tarptautinių skelbimų skiltis pasiekta. Tikrinta pagal fizinę objekto vietą; tinkamo naujo LT/LV kvietimo matomame sąraše nepatvirtinta."
   ],
   [
     "FOLD · galimybės",
     "LV",
     "Redakcinis portalas",
     "https://www.fold.lv/category/atbalsts/",
-    "PARTIAL · 2026.12.10 · Galimybių skiltis ir naujausia 2026.12.10 „Decembris #2“ suvestinė perskaitytos pagal objekto vietą. Tinkamo LT/LV architektūros projekto kvietimo joje nepatvirtinta; viso archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Galimybių skiltis ir naujausia 2026.12.10 „Decembris #2“ suvestinė peržiūrėtos pagal objekto vietą. Tinkamo naujo LT/LV projekto kvietimo nepatvirtinta; viso archyvo aprėptis ribota."
   ],
   [
     "A4D",
     "LV",
     "Architektūros portalas",
     "https://a4d.lv/tag/konkursi/",
-    "PARTIAL · 2026.12.10 · Konkursų žyma pasiekta, matomi archyviniai įrašai; aktualumo ir viso portalo archyvo aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Konkursų žyma pasiekta, matomi archyviniai įrašai; aktualumo ir viso portalo archyvo aprėptis nepatvirtinta."
   ],
   [
     "Archidea",
     "LV",
     "Redakcinis portalas",
     "https://archidea.lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis neprieinamas; /lv/ pasiektas ir papildyta paieška. Pilna aktualaus konkursų archyvo aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis neprieinamas; /lv/ pasiektas ir papildyta paieška. Pilna aktualaus konkursų archyvo aprėptis nepatvirtinta."
   ],
   [
     "Rīgas Pilsētas attīstības departaments",
     "LV",
     "Savivaldybės organizatorius",
     "https://www.rdpad.lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis, naujienų skiltis ir 11.05 tarybos sprendimo puslapis pasiekti, papildyta konkursų paieška. Pilna archyvo bei priedų aprėptis ribota; ligoninės viešo pateikimo termino nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis, naujienų skiltis ir 11.05 tarybos sprendimo puslapis pasiekti, papildyta konkursų paieška. Pilna archyvo bei priedų aprėptis ribota; ligoninės viešo pateikimo termino nepatvirtinta."
   ],
   [
     "Rygos savivaldybė",
     "LV",
     "Savivaldybė",
     "https://www.riga.lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso savivaldybės archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso savivaldybės archyvo aprėptis ribota."
   ],
   [
     "IUB / PVS",
     "LV",
     "Oficialus registras",
     "https://info.iub.gov.lv/",
-    "PARTIAL · 2026.12.10 · Bendroji paieška be skaitomo turinio. Tiesioginiai Ulbrokos ir Daugpilio IUB skelbimai perskaityti, terminai ir premijos patvirtinti. Turaidos ekspozicijos TMR2026/5 terminas 2027.01.06 14:00 (27 dienos), netinka atrankos ribai. Visos paieškos aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Bendroji paieška be skaitomo turinio. Tiesioginiai Ulbrokos ir Daugpilio IUB skelbimai perskaityti, terminai ir premijos patvirtinti. Turaidos ekspozicijos TMR2026/5 terminas 2027.01.06 14:00 (26 dienos), netinka atrankos ribai. Visos paieškos aprėptis nepatvirtinta."
   ],
   [
     "EIS · tiekėjų sistema",
     "LV",
     "Oficialūs dokumentai",
     "https://www.eis.gov.lv/EKEIS/Supplier/",
-    "PARTIAL · 2026.12.10 · Bendroji EIS paieška neprieinama. Tiesioginės abiejų aktualių konkursų kortelės bei IUB skelbimai perskaityti; Ulbroka 2027.01.11 12:00, Daugpilis 2027.01.13 14:00. Pilna paieškos ir dokumentų aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Bendroji EIS paieškos forma šįkart pasiekta, tačiau pilnas rezultatų ir dokumentų sąrašas neperskaitytas. Abi aktualios kortelės ir IUB skelbimai patvirtina Ulbrokos 2027.01.11 12:00 ir Daugpilio 2027.01.13 14:00 terminus."
   ],
   [
     "Iepirkumi.lv",
     "LV",
     "Pirkimų agregatorius",
     "https://www.iepirkumi.lv/lv/",
-    "PARTIAL · 2026.12.10 · Viešas pradinis puslapis pasiektas; mokamos duomenų bazės ir visų pirkimų aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Viešas pradinis puslapis pasiektas; mokamos duomenų bazės ir visų pirkimų aprėptis nepatvirtinta."
   ],
   [
     "Metukonkurss.lv · Stacijas laukums",
     "LV",
     "Individualaus konkurso puslapis",
     "https://stacijaslaukums.metukonkurss.lv/",
-    "PARTIAL · 2026.12.10 · Konkurso puslapis neprieinamas. Oficialus Linstow naujienų archyvas pasiektas, pateikia rezultatus; naujo kvietimo nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Konkurso puslapis neprieinamas. Oficialus Linstow naujienų archyvas pasiektas, pateikia rezultatus; naujo kvietimo nepatvirtinta."
   ],
   [
     "Metukonkurss.lv · RRTS tornis",
     "LV",
     "Individualaus konkurso puslapis",
     "https://rrts-tornis.metukonkurss.lv/",
-    "PARTIAL · 2026.12.10 · Konkurso puslapis neprieinamas. Alternatyvi LVRTC pirkimų skiltis pasiekta; pilna bokšto konkurso archyvo aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Konkurso puslapis neprieinamas. Alternatyvi LVRTC pirkimų skiltis pasiekta; pilna bokšto konkurso archyvo aprėptis nepatvirtinta."
   ],
   [
     "Latvijos kultūros ministerija",
     "LV",
     "Valstybinis organizatorius",
     "https://www.km.gov.lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso archyvo aprėptis ribota. Dizaino apdovanojimų terminai tikrinti organizatoriaus puslapyje."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir papildoma konkursų paieška pasiekti; viso archyvo aprėptis ribota. Dizaino apdovanojimų terminai tikrinti organizatoriaus puslapyje."
   ],
   [
     "Salaspilio savivaldybė",
     "LV",
     "Savivaldybė",
     "https://salaspils.lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir parko tarybos protokolas pasiekti. Naujo viešo parko konkurso pateikimo termino nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir parko tarybos protokolas pasiekti. Naujo viešo parko konkurso pateikimo termino nepatvirtinta."
   ],
   [
     "Daugavpilio viešieji pirkimai",
     "LV",
     "Savivaldybė",
     "https://www.daugavpils.lv/pasvaldiba/publiskie-iepirkumi/izsludinatie-iepirkumi-un-iepirkuma-proceduras",
-    "PARTIAL · 2026.12.10 · Pirkimų sąrašas pasiektas; žinomas DVP 2026/199 terminas ir 6 000 € premijos patvirtinti EIS bei IUB. Pilnas sąlygų paketas neperskaitytas."
+    "PARTIAL · 2026.12.11 · Pirkimų sąrašas pasiektas; žinomas DVP 2026/199 terminas ir 6 000 € premijos patvirtinti EIS bei IUB. Pilnas sąlygų paketas neperskaitytas."
   ],
   [
     "SIRIN · Latvija",
     "LV",
     "Privatus organizatorius",
     "https://www.sirin.eu/lv/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis ir tikslinė paieška pasiekti. „Sirin Park Airport“ pirminiame pranešime – atrinktos komandos ir vertinimas gruodį; naujo atviro kvietimo nepatvirtinta, viso archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis ir tikslinė paieška pasiekti. „Sirin Park Airport“ pirminiame pranešime – atrinktos komandos ir vertinimas gruodį; naujo atviro kvietimo nepatvirtinta, viso archyvo aprėptis ribota."
   ],
   [
     "LAS · LAS konkursai",
     "LT",
     "Profesinė organizacija",
     "https://www.architektusajunga.lt/category/konkursai/las-konkursai/",
-    "OK · 2026.12.10 · LAS konkursų rubrika pasiekta; matomi apdovanojimų ir užbaigtų projektų konkursų įrašai."
+    "OK · 2026.12.11 · LAS konkursų rubrika pasiekta; matomi apdovanojimų ir užbaigtų projektų konkursų įrašai."
   ],
   [
     "Jelgavos rajono savivaldybė · pirkimai",
     "LV",
     "Oficialus organizatorius",
     "https://www.jelgavasnovads.lv/lv/iepirkumi",
-    "PARTIAL · 2026.12.10 · Savivaldybės pirkimų katalogas pasiektas; pilna archyvo aprėptis nepatvirtinta. Ankstesnių mokyklų konkursų į aktualius negrąžinta."
+    "PARTIAL · 2026.12.11 · Savivaldybės pirkimų katalogas pasiektas; pilna archyvo aprėptis nepatvirtinta. Ankstesnių mokyklų konkursų į aktualius negrąžinta."
   ],
   [
     "VissVienā · pirkimų katalogas",
     "LV",
     "Pirkimų agregatorius",
     "https://vissviena.lv/iepirkumi/",
-    "PARTIAL · 2026.12.10 · Aktualių pirkimų katalogas pasiektas, matomi gruodžio ir 2027 m. terminai. Pilna bazės aprėptis nepatvirtinta; aktualių konkursų terminai tikrinti EIS/IUB."
+    "PARTIAL · 2026.12.11 · Aktualių pirkimų katalogas pasiektas, matomi gruodžio ir 2027 m. terminai. Pilna bazės aprėptis nepatvirtinta; aktualių konkursų terminai tikrinti EIS/IUB."
   ],
   [
     "Zemgales Ziņas / ZZ.lv",
     "LV",
     "Regioninis naujienų portalas",
     "https://zz.lv/?s=metu+konkurss",
-    "PARTIAL · 2026.12.10 · Paieškos adresas neprieinamas, pradinis puslapis ir papildoma paieška pasiekti. Visos paieškos aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Paieškos adresas neprieinamas, pradinis puslapis ir papildoma paieška pasiekti. Visos paieškos aprėptis nepatvirtinta."
   ],
   [
     "Jelgavniekiem.lv · konkursų skelbimai",
     "LV",
     "Regioninis naujienų portalas",
     "https://www.jelgavniekiem.lv/zinas/novadu-zinas/izsludinati-metu-konkursi-aizupes-pamatskolas-un-ozolnieku-vidusskolas-piebuvem/",
-    "UNAVAILABLE · 2026.12.10 · Straipsnis ir alternatyvus pradinis puslapis neprieinami. Naujausio turinio patvirtinti nepavyko."
+    "UNAVAILABLE · 2026.12.11 · Straipsnis ir alternatyvus pradinis puslapis neprieinami. Naujausio turinio patvirtinti nepavyko."
   ],
   [
     "LookUP · Jelgavos pirkimai",
     "LV",
     "Pirkimų agregatorius",
     "https://lookup.lv/pasutitajs/jelgavas-novada-pasvaldiba-90009118031",
-    "PARTIAL · 2026.12.10 · Jelgavos užsakovo katalogas pasiektas; matomi pirkimų statistikos ir kategorijų duomenys, pilna bazė neperskaityta."
+    "PARTIAL · 2026.12.11 · Jelgavos užsakovo katalogas pasiektas; matomi pirkimų statistikos ir kategorijų duomenys, pilna bazė neperskaityta."
   ],
   [
     "OPP · IUB pirkimų paieška",
     "LV",
     "Pirkimų paieška",
     "https://opp.lv/procurement/",
-    "PARTIAL · 2026.12.10 · Pradinis /procurement/ neprieinamas; /procurement/?lang=lv pasiektas. Viso paieškos rezultatų sąrašo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pradinis /procurement/ neprieinamas; /procurement/?lang=lv pasiektas. Viso paieškos rezultatų sąrašo aprėptis ribota."
   ],
   [
     "Atradimų konkursai · oficialus puslapis",
     "LT",
     "Organizatoriaus konkursų puslapis",
     "https://atradimu404.lt/",
-    "OK · 2026.12.10 · Organizatoriaus puslapyje pateikti darbai ir rezultatai; balsavimas baigėsi 2026.11.20 15:00, tai ne naujas darbų pateikimo terminas."
+    "OK · 2026.12.11 · Organizatoriaus puslapyje pateikti darbai ir rezultatai; balsavimas baigėsi 2026.11.20 15:00, tai ne naujas darbų pateikimo terminas."
   ],
   [
     "Pirkimų Radaras · projektavimas",
     "LT",
     "Pirkimų agregatorius",
     "https://pirkimuradaras.lt/pirkimai/projektavimas",
-    "PARTIAL · 2026.12.10 · Projektavimo katalogas pasiektas; pakartotiniai išrašai rodo 81–84 pirkimus ir skirtingą aktualumą. Pilna bazės aprėptis nepatvirtinta; projektų konkursai tikrinti CVP IS."
+    "PARTIAL · 2026.12.11 · Projektavimo katalogas pasiektas, matomi 84 atviri pirkimai, atnaujinimas 2026.12.10. Pilna bazės aprėptis nepatvirtinta; projektų konkursai tikrinti CVP IS."
   ],
   [
     "Savanorių pr. 178B · organizatorius",
     "LT",
     "Individualių konkursų puslapis",
     "https://www.savanoriu178b.lt/paskelbimas-2/",
-    "OK · 2026.12.10 · Pasiektame pranešime uždarų konkursų pateikimas nukeltas į 2026.11.12 12:00; terminas praėjęs."
+    "OK · 2026.12.11 · Pasiektame pranešime uždarų konkursų pateikimas nukeltas į 2026.11.12 12:00; terminas praėjęs."
   ],
   [
     "TenderRoster · architektūra",
     "LT",
     "Pirkimų agregatorius",
     "https://tenderroster.com/lt/viesieji-pirkimai/lietuva/cpv-71/",
-    "PARTIAL · 2026.12.10 · CPV 71 katalogas pasiektas, matomas 71 vykstantis pirkimas. Pilna bazės ir dokumentų aprėptis nepatvirtinta."
+    "PARTIAL · 2026.12.11 · CPV 71 katalogas pasiektas, matomi 74 vykstantys pirkimai. Pilna bazės ir dokumentų aprėptis nepatvirtinta."
   ],
   [
     "El Vínculo · Latvijos pirkimai",
     "LV",
     "Pirkimų agregatorius",
     "https://el-vinculo.com/lv/iepirkumi",
-    "PARTIAL · 2026.12.10 · Latvijos viešųjų pirkimų katalogas pasiektas; visa bazė ir dokumentai neperskaityti."
+    "PARTIAL · 2026.12.11 · Latvijos viešųjų pirkimų katalogas pasiektas; visa bazė ir dokumentai neperskaityti."
   ],
   [
     "JUNG loves · oficialios taisyklės",
     "LT",
     "Apdovanojimų organizatorius",
     "https://loves.jung.lt/",
-    "OK · 2026.12.10 · Organizatoriaus taisyklės patvirtina 2027.02.12 terminą (64 dienos) ir tik Lietuvoje įgyvendintų projektų atranką."
+    "OK · 2026.12.11 · Organizatoriaus taisyklės patvirtina 2027.02.12 terminą (63 dienos) ir tik Lietuvoje įgyvendintus projektus."
   ],
   [
     "Ropažų savivaldybė · pirkimai",
     "LV",
     "Oficialus organizatorius",
     "https://www.ropazi.lv/lv/iepirkumi",
-    "PARTIAL · 2026.12.10 · Pirkimų sąrašas pasiektas; Ulbrokos terminas ir premijos tikrinti tiesiogiai EIS/IUB. Pilnos užsakovo archyvo aprėpties nepatvirtinta."
+    "PARTIAL · 2026.12.11 · Pirkimų sąrašas pasiektas; Ulbrokos terminas ir premijos tikrinti tiesiogiai EIS/IUB. Pilnos užsakovo archyvo aprėpties nepatvirtinta."
   ],
   [
     "ES leidinių biuras · viešieji pirkimai",
     "LV",
     "Oficiali ES pirkimų paieška",
     "https://op.europa.eu/lv/web/public-procurement",
-    "PARTIAL · 2026.12.10 · ES leidinių biuro paieškos puslapis pasiektas, pilna TED rezultatų aprėptis nepatvirtinta. Šeši LT skelbimai perskaityti per oficialų CVP IS PDF."
+    "PARTIAL · 2026.12.11 · ES leidinių biuro paieškos puslapis pasiektas, pilna TED rezultatų aprėptis nepatvirtinta. Šeši LT skelbimai perskaityti per oficialų CVP IS PDF."
   ],
   [
     "Gervėčių g. 4 · organizatorius",
     "LT",
     "Individualaus konkurso puslapis",
     "https://www.gerveciu4.lt/",
-    "OK · 2026.12.10 · Organizatoriaus puslapis patvirtina uždarą kviestinį konkursą ir pateikimo datą 2026.09.28 17:00; darbai jau pateikti."
+    "OK · 2026.12.11 · Organizatoriaus puslapis patvirtina uždarą kviestinį konkursą ir pateikimo datą 2026.09.28 17:00; darbai jau pateikti."
   ],
   [
     "Linstow Baltic · naujienos",
     "LV",
     "Oficialus organizatorius",
     "https://www.linstowbaltic.lv/news/",
-    "OK · 2026.12.10 · Oficialiame naujienų archyve 2026.10.15 stoties aikštės konkurso rezultatai; naujo atviro kvietimo matomuose įrašuose nepatvirtinta."
+    "OK · 2026.12.11 · Oficialiame naujienų archyve 2026.10.15 stoties aikštės konkurso rezultatai; naujo atviro kvietimo matomuose įrašuose nepatvirtinta."
   ],
   [
     "LVRTC · viešieji pirkimai",
     "LV",
     "Oficialus organizatorius",
     "https://www.lvrtc.lv/iepirkumi/",
-    "PARTIAL · 2026.12.10 · Pirkimų skiltis pasiekta; visų pirkimų ir TV bokšto archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Pirkimų skiltis pasiekta; visų pirkimų ir TV bokšto archyvo aprėptis ribota."
   ],
   [
     "Klaipėdos rajono savivaldybė",
     "LT",
     "Oficialus organizatorius",
     "https://klaipedos-r.lt/",
-    "PARTIAL · 2026.12.10 · Pradinis puslapis šįkart pasiektas ir papildytas konkursų paieška. Gargždų 10624589 oficiali kortelė ir PDF patikrinti; terminas 2027.02.26 09:30 nepasikeitė."
+    "PARTIAL · 2026.12.11 · Pradinis puslapis šįkart pasiektas ir papildytas konkursų paieška. Gargždų 10624589 oficiali kortelė ir PDF patikrinti; terminas 2027.02.26 09:30 nepasikeitė."
   ],
   [
     "Iepirkumu risks · architektūra ir inžinerija",
     "LV",
     "Pirkimų katalogas pagal IUB duomenis",
     "https://uznemejiem.iepirkumurisks.lv/u/71-arhitektura-inzenierija/",
-    "PARTIAL · 2026.12.10 · CPV 71 suvestinė pasiekta; pakartotiniai išrašai rodo 72–73 atvirus pirkimus. Pilna bazė ir dokumentai neperskaityti."
+    "PARTIAL · 2026.12.11 · CPV 71 katalogas pasiektas, 70 atvirų pirkimų, suvestinė parengta 2026.12.10. Pilna bazė ir dokumentai neperskaityti."
   ],
   [
     "Latvijos dailės akademija · konkursų skelbimai",
     "LV",
     "Oficialus organizatorius",
     "https://www.lma.lv/aktuali/izsludinats-lma-studentu-ideju-skicu-konkurss-hartmana-kvartala-jumta-darzam",
-    "PARTIAL · 2026.12.10 · LMA pratęsimo skelbimo tekstas perskaitytas: terminas 2026.12.15, liko 5 dienos, netinka 28 dienų kriterijui. Pilnas sąlygų DOCX šįkart neperskaitytas."
+    "PARTIAL · 2026.12.11 · LMA pratęsimo pranešimo tekstas patvirtina 2026.12.15 terminą; liko 4 dienos, į aktualią lentelę negrąžintas. Pilnos sąlygos šįkart neperskaitytos."
   ],
   [
     "Latvijos statybos inžinierių sąjunga · konkurso naujiena",
     "LV",
     "Profesinė organizacija",
     "https://blbs.lv/jaunumi/mekle-radosas-un-neparastas-dizaina-idejas-toposajam-jumta-darzam-tornakalna/",
-    "PARTIAL · 2026.12.10 · Konkurso publikacija pasiekta; visos naujienų skilties aprėptis ribota. Žinomas stogo sodo kvietimas į aktualią lentelę negrąžintas."
+    "PARTIAL · 2026.12.11 · Konkurso publikacija pasiekta; visos naujienų skilties aprėptis ribota. Žinomas stogo sodo kvietimas į aktualią lentelę negrąžintas."
   ],
   [
     "„Bonava Latvija“ · konkurso skelbimas",
     "LV",
     "Oficialus organizatorius",
     "https://www.bonava.lv/ideju-skicu-konkurss-Hartmana-kvartals",
-    "PARTIAL · 2026.12.10 · Konkurso adresas neprieinamas, alternatyvus organizatoriaus pradinis puslapis pasiektas. Pilnos konkurso informacijos pakartotinai perskaityti nepavyko."
+    "PARTIAL · 2026.12.11 · Konkurso adresas neprieinamas, alternatyvus organizatoriaus pradinis puslapis pasiektas. Pilnos konkurso informacijos pakartotinai perskaityti nepavyko."
   ],
   [
     "Projektų signalai · viešieji pirkimai",
     "LT",
     "Pirkimų agregatorius",
     "https://projektusignalai.lt/viesieji-pirkimai",
-    "PARTIAL · 2026.12.10 · Katalogas pasiektas, pakartotiniai išrašai rodo skirtingą įrašų skaičių. Pilna bazės aprėptis ribota, indeksuota paieška papildyta oficialiomis CVP IS kortelėmis."
+    "PARTIAL · 2026.12.11 · Katalogas pasiektas, pakartotiniai išrašai rodo skirtingą įrašų skaičių. Pilna bazės aprėptis ribota, indeksuota paieška papildyta oficialiomis CVP IS kortelėmis."
   ],
   [
     "Latvijos dizaino apdovanojimai · paraiškos",
     "LV",
     "Apdovanojimų organizatorius",
     "https://dizainabalva.lv/pieteiksanas/",
-    "OK · 2026.12.10 · Oficialus paraiškų puslapis skaitomas: rudens priėmimas iki 2026.12.10 (šiandien), žiemos etapas 2027.02.15–03.20 dar neprasidėjęs. Į aktualius apdovanojimus neįtrauktas; vertinami tik LV aplinkos objektai."
+    "OK · 2026.12.11 · Oficialus paraiškų puslapis patvirtina naują rudens terminą 2026.12.17 (6 dienos); žiemos etapas 2027.02.15–03.20 dar neprasidėjęs. Aktualiems apdovanojimams netinka; vertinami tik LV aplinkos objektai."
   ],
   [
     "Archnews · konkursai",
     "LT",
     "Architektūros pirkimų ir konkursų katalogas",
     "https://www.archnews.lt/konkursai/",
-    "PARTIAL · 2026.12.10 · Sąraše pasiektas naujas Plikių bibliotekos paskirties keitimo projektavimo pirkimas 10807018. Oficiali kortelė nenurodo architektūrinės idėjos konkurso, PDF ir sąlygos neprieinami; į patvirtintus neįtrauktas. Birštonas ir Bagaslaviškis jau sąraše."
+    "PARTIAL · 2026.12.11 · Naujame išraše bendrojo plano keitimo paslauga ir Plikių projektavimas. Įprasti paslaugų pirkimai neįtraukti į patvirtintus idėjų konkursus; pilna bazės ir dokumentų aprėptis ribota."
   ],
   [
     "Latvijos kraštovaizdžio architektų asociacija · konkursai",
     "LV",
     "Profesinė organizacija",
     "https://www.laaab.lv/konkursi-main/konkursi/",
-    "PARTIAL · 2026.12.10 · Konkursų puslapio pradinis išrašas gautas, pakartotiniai atvėrimai nepavyko; alternatyvus asociacijos pradinis puslapis ir paieška pasiekti. Pilna aktualaus archyvo aprėptis ribota."
+    "PARTIAL · 2026.12.11 · Konkursų puslapis neprieinamas; alternatyvus asociacijos pradinis puslapis bei tikslinė paieška pasiekti. Pilna aktualaus archyvo aprėptis ribota."
   ],
   [
     "Baronese 84 · oficialus konkurso puslapis",
     "LV",
     "Individualaus konkurso organizatorius",
     "https://baronese84.metukonkurss.lv/",
-    "PARTIAL · 2026.12.10 · Konkurso svetainė neprieinama, alternatyvus LAS organizatoriaus skelbimas perskaitytas. Privalomos I etapo paraiškos iki 12.11 18:00 (1 diena); lieka pastabose."
+    "PARTIAL · 2026.12.11 · Konkurso svetainė neprieinama; alternatyvus LAS skelbimas perskaitytas. I etapo paraiškos iki šiandien 12.11 18:00. Lieka pastabose."
   ],
   [
     "Turaidos muziejus · konkursai",
     "LV",
     "Oficialus organizatorius",
     "https://tmr.gov.lv/lv/konkursi",
-    "OK · 2026.12.10 · Organizatoriaus skelbimas, 30 p. sąlygų PDF ir IUB TMR2026/5 patvirtina Siguldos ekspozicijos idėjų konkursą iki 2027.01.06 14:00. Liko 27 dienos; į aktualią lentelę neįtrauktas. Techninės specifikacijos priedas neprieinamas."
+    "OK · 2026.12.11 · Organizatoriaus skelbimas perskaitytas: ekspozicijos idėjos konkursas Siguldoje iki 2027.01.06 14:00. Liko 26 dienos, į aktualią lentelę neįtrauktas; sąlygų paketas šįkart neperskaitytas."
   ]
 ];
 const audit=[
+  [
+    "Latvijos dizaino apdovanojimai 2027 · tik LV aplinkos objektai",
+    "2026.12.11 patikra · rudens priėmimas iki 2026.12.17 · 6 dienos",
+    "Oficialiame paraiškų puslapyje rudens terminas pratęstas iš 12.10 į 12.17. Lieka mažiau nei 28 dienos, todėl į aktualius apdovanojimus negrąžintas. Žiemos priėmimas 2027.02.15–03.20 dar neprasidėjęs. Ši pastaba taikoma tik Latvijoje įgyvendintiems aplinkos dizaino objektams.",
+    "https://dizainabalva.lv/pieteiksanas/"
+  ],
   [
     "Tauragės buvusio Lietuvos banko pastato rekonstravimo projektavimas · Lietuva",
     "2026.12.10 · CVP IS 10726620 · terminas 2027.01.11 13:00",
