@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-10**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-07 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-11**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-08 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-11
+
+Aplankyti visi 72 LT/LV katalogo šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.08. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus; žinomų prizų ir projektavimo sumų pakeitimų nepatvirtinta. Tauralaukio klausimų data pagal oficialų PDF lieka 2026.12.27 23:59, kortelėje ankstesnė data. Latvijos dizaino apdovanojimų paraiškų puslapyje rudens terminas pratęstas iki 2026.12.17 (6 dienos); pastaba taikoma tik LV aplinkos objektams, į aktualius apdovanojimus negrąžinta. Barona g. 84 I etapo paraiškos iki šiandien 12.11 18:00; „Hartmaņa kvartāls“ iki 12.15 (4 dienos), Turaidos ekspozicija iki 2027.01.06 (26 dienos). Šie kvietimai neatitinka 28 dienų kriterijaus. Naujausia FOLD suvestinė patikrinta pagal fizinę objekto vietą. Paieškoje rastas LITEXPO 7121989 konkursas baigėsi 2026.04.22; į aktualius negrąžintas. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji forma šįkart skaitoma, tačiau pilna paieškos rezultatų ir dokumentų aprėptis nepatvirtinta; IUB bendras puslapis be skaitomo turinio. Pilni sąlygų paketai, mokamos bazės ir dalis archyvų neperskaityti. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami; kiti sutrikę adresai papildyti alternatyvomis ir tiksline paieška. Dalis interneto išrašų ankstesnio aktualumo. Patikra dalinė.
 
 ## Patikra · 2026-12-10
 
