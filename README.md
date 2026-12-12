@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-11**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-08 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-12**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-09 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-12
+
+Aplankyti visi 72 LT/LV katalogo šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.09. Lieka 8 konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina ankstesnius darbų terminus; žinomų sumų pakeitimų nepatvirtinta. Tauralaukio klausimų data pagal oficialų PDF lieka 2026.12.27 23:59, kortelėje ankstesnė data. Barona g. 84 privalomos I etapo paraiškos baigėsi 2026.12.11 18:00; vėlesnė konkurso pabaiga neleidžia prisijungti nepateikus paraiškos. „Hartmaņa kvartāls“ iki 12.15 (3 dienos), Turaidos ekspozicija iki 2027.01.06 (25 dienos); abu lieka pastabose. Latvijos dizaino apdovanojimų rudens terminas 12.17 (5 dienos), žiemos priėmimas dar neprasidėjęs; vertinami tik LV aplinkos objektai. S. Daukanto progimnazijos oficiali konkurso eilė ir SIRIN Park Airport rezultatų publikacija nėra nauji atviri kvietimai. Mišrūs portalai ir naujausia FOLD suvestinė patikrinti pagal fizinę objekto vietą. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. Bendroji EIS paieška neprieinama, IUB bendras puslapis be skaitomo turinio. Pilni sąlygų paketai, mokamos bazės ir dalis archyvų neperskaityti; Turaidos sąlygų PDF šįkart nepasiektas. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami; kiti sutrikę adresai papildyti alternatyvomis ir tiksline paieška. Dalis interneto kopijų ankstesnio aktualumo. Patikra dalinė.
 
 ## Patikra · 2026-12-11
 
