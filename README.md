@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-13**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-10 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-14**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-11 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-14
+
+Aplankyti visi 72 LT/LV katalogo šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.11. Lieka 8 projektų konkursai (LT 6, LV 2), 1 apdovanojimas ir 4 stebėjimo įrašai. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei abiejų LV konkursų EIS / IUB skelbimai patvirtina tuos pačius darbų terminus; žinomų sumų pakeitimų nepatvirtinta. Ulbrokai liko lygiai 28 dienos, Filaretams 29, Daugpiliui 30, Tauralaukiui 37, Šiauliams 46, Bagaslaviškiui 58, Birštonui ir Gargždams po 74. Tauralaukio klausimų terminas pagal oficialų PDF – 2026.12.27 23:59; kortelėje likusi ankstesnė data. Turaidos sąlygų PDF 3.1 p. patvirtina 2027.01.06 14:00 (23 dienos); Tarandės CVP IS terminas 12.22 10:00 (8 dienos), „Hartmaņa kvartāls“ LMA pratęsimas iki 12.15 (1 diena). Barona g. 84 privalomas I etapas baigėsi 12.11 18:00. „Auksinės paletės“ privalomai registracijai iki 12.31 liko 17 dienų, Latvijos dizaino apdovanojimų rudens priėmimui iki 12.17 – 3 dienos, žiemos etapas dar neprasidėjęs; apdovanojimų pastabos taikomos tik LT/LV objektams. Šie kvietimai aktualiai atrankai netinka. Varėnos 10849377 oficiali kortelė patvirtina paslaugų pirkimą pagal kainą / sąnaudas; Kauno 10851362 kataloge yra rinkos konsultacija, oficiali kortelė neprieinama. Arch.kon. naujausi įrašai palyginti su oficialiomis kortelėmis: Švenčionėlių, Utenos ir Alytaus terminai pasibaigę. Mišrūs portalai ir 12.10 FOLD suvestinė peržiūrėti pagal fizinę projekto vietą. Naujų tinkamų patvirtintų projektų konkursų neaptikta; boto eilė nepildyta. EIS bendroji forma skaitoma, bet pilna rezultatų ir dokumentų aprėptis nepatvirtinta; IUB bendras puslapis be skaitomo turinio. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Archidea, LAAAB, OPP, ZZ ir Bonava tikrinti per alternatyvas; dalis kitų adresų taip pat riboti. Pilni aktualių konkursų sąlygų paketai, mokamos bazės ir dalis archyvų neperskaityti. Interneto kopijų aktualumas skiriasi. Patikra dalinė.
 
 ## Patikra · 2026-12-13
 
