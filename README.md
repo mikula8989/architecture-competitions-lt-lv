@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-14**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-11 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-15**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-12 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -8,7 +8,7 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 
 ## Turinys
 
-- 8 projektų konkursai pagrindinėje lentelėje (LT 6, LV 2).
+- 7 projektų konkursai pagrindinėje lentelėje (LT 6, LV 1).
 - 72 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 28 papildomi).
 - 1 įgyvendintų darbų apdovanojimų konkursas.
 - 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
@@ -22,9 +22,13 @@ Atidarykite `index.html` naršyklėje. Nereikia diegimo, priklausomybių ar suri
 
 Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvieno konkurso pateiktos originalių šaltinių nuorodos. Oficialūs CVP IS / EIS skelbimai ir jų pakeitimai turi pirmenybę prieš portalų santraukas.
 
-Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualūs Latvijos konkursai – Ulbrokos kompleksas iki 2027-01-11 12:00 ir Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
+Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Aktualus Latvijos konkursas – Daugpilio kultūrinė lauko erdvė iki 2027-01-13 14:00 Europe/Riga. Ulbrokos konkursas iki 2027-01-11 12:00 perkeltas į atrankos pastabas: 2026-12-15 liko 27 dienos. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-15
+
+Aplankyti visi 72 LT/LV katalogo šaltiniai: 20 patikrintų pagal prieinamą turinį, 51 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.12. Pagrindinėje lentelėje lieka 7 projektų konkursai (LT 6, LV 1), 1 apdovanojimas ir 4 stebėjimo įrašai. Ulbrokos EIS 184502 ir IUB patvirtina nepakeistą 2027.01.11 12:00 terminą; liko 27 dienos, todėl konkursas iškeltas į atrankos pastabas. Visas paskutinis patvirtintas įrašas ir ankstesnio boto pristatymo istorija išsaugoti. Filaretų konkursui liko lygiai 28 dienos, Daugpiliui 29, Tauralaukiui 36, Šiauliams 45, Bagaslaviškiui 57, Birštonui ir Gargždams po 73. Šešių LT konkursų oficialios kortelės ir skelbimų PDF bei LV EIS / IUB skelbimai patvirtina tuos pačius darbų terminus; žinomų prizų ir projektavimo sumų pakeitimų nepatvirtinta. Tauralaukio klausimų terminas oficialiame PDF lieka 2026.12.27 23:59, kortelėje ankstesnė data. Turaidos sąlygų PDF 3.1 p. terminas 2027.01.06 14:00 (22 dienos), Tarandės CVP IS terminas 12.22 10:00 (7 dienos), LMA stogo sodo pratęsimas iki šiandien 12.15. Barona g. 84 privalomas I etapas jau baigėsi 12.11 18:00. „Auksinės paletės“ privalomai registracijai iki 12.31 liko 16 dienų, darbai iki 2027.01.30; Latvijos dizaino apdovanojimų rudens terminas 12.17 (2 dienos), žiemos priėmimas dar neprasidėjęs. Apdovanojimų pastabos taikomos tik LT/LV objektams. Šie kvietimai aktualiai atrankai netinka. Varėnos 10849377 yra paslaugų pirkimas pagal kainą / sąnaudas. Arch.kon. įrašai ir jų oficialios kortelės patikrinti; Švenčionėlių, Utenos ir Alytaus terminai pasibaigę. Mišrūs portalai ir naujausia 12.10 FOLD suvestinė tikrinti pagal fizinę objekto vietą; nepatvirtintos vietos neįtrauktos. Naujų tinkamų patvirtintų projektų konkursų neaptikta, boto eilė nepildyta. EIS bendroji forma skaitoma, IUB bendras puslapis be skaitomo turinio. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami. Sutrikę ZZ, OPP ir Bonava adresai papildyti alternatyvomis; Stacijas ir RRTS – oficialių organizatorių skiltimis. LAAAB ir Archidea pagrindiniai adresai šįkart skaitomi. Pilni aktualių konkursų sąlygų paketai, mokamos bazės ir dalis registrų bei archyvų neperskaityti. Interneto kopijų aktualumas skiriasi. Patikra dalinė.
 
 ## Patikra · 2026-12-14
 
