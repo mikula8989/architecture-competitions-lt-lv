@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-19**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-16 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-20**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-17 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Daugpilio kultūrinės lauko erdvės konkursas iki 2027-01-13 14:00 Europe/Riga perkeltas į atrankos pastabas: 2026-12-17 liko 27 dienos. Aktualioje lentelėje lieka tik LT konkursai. Ulbrokos konkursas iki 2027-01-11 12:00 perkeltas į atrankos pastabas: 2026-12-15 liko 27 dienos. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-20
+
+Aplankyti visi 72 LT/LV katalogo šaltiniai: 18 patikrintų pagal prieinamą turinį, 54 iš dalies. Atrankos riba 2027.01.17. Lieka 5 patvirtinti LT projektų konkursai, 1 apdovanojimas ir 4 stebėjimo įrašai. Tauralaukiui liko 31 diena, Šiauliams 40, Bagaslaviškiui 52, Birštonui ir Gargždams po 68. Oficialios kortelės ir skelbimų PDF patvirtina nepakeistus terminus; žinomų sumų pakeitimų nepatvirtinta. Pilni sąlygų paketai neperskaityti: keturi sąrašai neprieinami, Šiaulių sąrašas skaitomas, atsisiuntimas nepavyko. Tauralaukio klausimai pagal PDF iki 12.27 23:59. Ulbrokos IUB patvirtina 2027.01.11 12:00 (22 dienos), Daugpilio – 01.13 14:00 (24 dienos), Filaretų kortelė – 01.12 11:00 (23 dienos); lieka atrankos pastabose. Tarandės terminas 12.22 (2 dienos). Barona g. 84 privalomas I etapas baigėsi 12.11, LMA stogo sodo terminas 12.15 praėjęs. Turaidos oficiali skiltis patvirtina 2027.01.06 14:00 (17 dienų), PDF šįkart neprieinamas. „Auksinės paletės“ registracijai liko 11 dienų, darbams 41; apžvalgoje tik LT interjerai. Latvijos dizaino apdovanojimų rudens priėmimas baigėsi, žiemos dar neprasidėjęs; tik LV aplinkos objektai. „Mano erdvės“ vėlesnis Lrytas pratęsimas patvirtina pasibaigusį 12.08 23:59 terminą; sausio 28 d. yra apdovanojimai. Atradimų puslapis šįkart pasiektas su rezultatais. VVK konkursų rubrika ir LAS Kauno bei LAS konkursų rubrikos skaitomos. LAAAB, Archidea, OPP ir Jelgavniekiem pasiekti alternatyvomis; Barona 84 bei stoties aikštės atskiri adresai nepasiekiami, tikrinti organizatorių šaltiniai. IUB bendras puslapis be skaitomo turinio, EIS kortelių pasiekiamumas nepastovus. Ozolniekų alternatyvioje EIS kortelėje likęs 11.30 terminas; Aizupės pakartotinio termino skaitymo nepavyko patvirtinti. PILOTAS ir A4D rodo senesnius archyvus. Mišrūs portalai ir FOLD gruodžio suvestinė tikrinti pagal fizinę projekto vietą; nepatvirtintos vietos neįtrauktos. Archnews naujausi 9407503 ir 10928462 oficialūs įrašai yra rangos ir įprasto projektavimo pirkimai pagal kainą. Naujų tinkamų patvirtintų konkursų neaptikta; boto eilė nepildoma. Stebimų kvietimų tikslaus viešo darbų termino nepatvirtinta. Pilna registrų, mokamų bazių ir dalies archyvų aprėptis nepatvirtinta, todėl patikra dalinė.
 
 ## Patikra · 2026-12-19
 
