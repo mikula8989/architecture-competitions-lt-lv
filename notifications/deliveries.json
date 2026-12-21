@@ -52,6 +52,10 @@
     "competition:cvp:10741989": {
       "status": "sent",
       "updated_at": "2026-12-07T07:08:26.853148+00:00"
+    },
+    "competition:eis:188167": {
+      "status": "sending",
+      "updated_at": "2026-12-21T07:03:44.673983+00:00"
     }
   }
 }
