@@ -4,34 +4,40 @@
   "minimum_preparation_days": 28,
   "initialized_at": "2026-10-19",
   "last_run": {
-    "started_at": "2026-12-20T07:01:38Z",
-    "finished_at": "2026-12-20T07:08:23Z",
+    "started_at": "2026-12-21T06:58:40Z",
+    "finished_at": "2026-12-21T07:05:09Z",
     "status": "partial",
-    "checked_source_count": 72,
-    "total_source_count": 72,
+    "checked_source_count": 73,
+    "total_source_count": 73,
     "successful_source_count": 18,
     "partial_source_count": 54,
-    "unavailable_source_count": 0,
-    "new_competition_keys": [],
-    "notification_status": "not_needed",
-    "error_summary": "Aplankyti visi 72 LT/LV katalogo šaltiniai: 18 patikrintų pagal prieinamą turinį, 54 iš dalies. Atrankos riba 2027.01.17. Lieka 5 patvirtinti LT projektų konkursai, 1 apdovanojimas ir 4 stebėjimo įrašai. Tauralaukiui liko 31 diena, Šiauliams 40, Bagaslaviškiui 52, Birštonui ir Gargždams po 68. Oficialios kortelės ir skelbimų PDF patvirtina nepakeistus terminus; žinomų sumų pakeitimų nepatvirtinta. Pilni sąlygų paketai neperskaityti: keturi sąrašai neprieinami, Šiaulių sąrašas skaitomas, atsisiuntimas nepavyko. Tauralaukio klausimai pagal PDF iki 12.27 23:59. Ulbrokos IUB patvirtina 2027.01.11 12:00 (22 dienos), Daugpilio – 01.13 14:00 (24 dienos), Filaretų kortelė – 01.12 11:00 (23 dienos); lieka atrankos pastabose. Tarandės terminas 12.22 (2 dienos). Barona g. 84 privalomas I etapas baigėsi 12.11, LMA stogo sodo terminas 12.15 praėjęs. Turaidos oficiali skiltis patvirtina 2027.01.06 14:00 (17 dienų), PDF šįkart neprieinamas. „Auksinės paletės“ registracijai liko 11 dienų, darbams 41; apžvalgoje tik LT interjerai. Latvijos dizaino apdovanojimų rudens priėmimas baigėsi, žiemos dar neprasidėjęs; tik LV aplinkos objektai. „Mano erdvės“ vėlesnis Lrytas pratęsimas patvirtina pasibaigusį 12.08 23:59 terminą; sausio 28 d. yra apdovanojimai. Atradimų puslapis šįkart pasiektas su rezultatais. VVK konkursų rubrika ir LAS Kauno bei LAS konkursų rubrikos skaitomos. LAAAB, Archidea, OPP ir Jelgavniekiem pasiekti alternatyvomis; Barona 84 bei stoties aikštės atskiri adresai nepasiekiami, tikrinti organizatorių šaltiniai. IUB bendras puslapis be skaitomo turinio, EIS kortelių pasiekiamumas nepastovus. Ozolniekų alternatyvioje EIS kortelėje likęs 11.30 terminas; Aizupės pakartotinio termino skaitymo nepavyko patvirtinti. PILOTAS ir A4D rodo senesnius archyvus. Mišrūs portalai ir FOLD gruodžio suvestinė tikrinti pagal fizinę projekto vietą; nepatvirtintos vietos neįtrauktos. Archnews naujausi 9407503 ir 10928462 oficialūs įrašai yra rangos ir įprasto projektavimo pirkimai pagal kainą. Naujų tinkamų patvirtintų konkursų neaptikta; boto eilė nepildoma. Stebimų kvietimų tikslaus viešo darbų termino nepatvirtinta. Pilna registrų, mokamų bazių ir dalies archyvų aprėptis nepatvirtinta, todėl patikra dalinė. GitHub pakeitimai nuskaityti atgal, DOM / funkcijų patikros ir Pages publikavimas sėkmingi. Viešo domeno tiesiogiai perskaityti nepavyko. Automatizacija palikta įjungta.",
+    "unavailable_source_count": 1,
+    "new_competition_keys": [
+      "eis:188167",
+      "cvp:10956145"
+    ],
+    "notification_status": "sent",
+    "error_summary": "Aplankyti visi 72 pradinio šios patikros katalogo šaltiniai ir vienas naujai pridėtas oficialus EIS užsakovo profilis: iš viso 73, iš jų 18 patikrintų pagal prieinamą turinį, 54 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.18. Lentelėje 7 konkursai (LT 6 / LV 1), 1 apdovanojimas ir 4 stebėjimo įrašai. Nauji: Rygos centrinio turgaus architektūros ir dizaino koncepcija, EIS 188167 / RN 2026/ 2, iki 2027.03.25 16:00 Europe/Riga (94 dienos), 50 000 € premijų ir paskatinimų fondas; Sondeckių skulptūrinė grupė Šiauliuose, CVP IS 10956145, iki 2027.05.20 (150 dienų), 11 000 € premijų. Fizinių objektų vietos LV ir LT patvirtintos oficialiais šaltiniais. Rygos IUB turi pirmenybę prieš nevienodas katalogų valandas. Sondeckių oficialus PDF rodo 13:30 UTC+2, t. y. gegužę 14:30 Lietuvos laiku, o kortelė – 13:30; laiką būtina patikslinti. Abiejų pilni sąlygų paketai neprieinami, ankstesnė privaloma registracija nepatvirtinta. Nežinomi honorarai neišgalvoti; Sondeckių 200 000 € yra bendra vertė, ne atskiras honoraras. Likusių penkių oficialūs skelbimai patvirtina nepakeistus terminus: Tauralaukis 30 dienų, Šiauliai 39, Bagaslaviškis 51, Birštonas ir Gargždai po 67. Ulbrokai liko 21 diena, Daugpiliui 23, Turaidai 16; negrąžinti į aktualius. Abiejų Jelgavos mokyklų EIS alternatyvos patvirtina pasibaigusį 11.30 terminą. Barona g. 84 privalomas I etapas pasibaigęs. „Auksinės paletės“ registracijai liko 10 dienų, darbams 40; tik LT interjerai. JUNG terminas 2027.02.12 (53 dienos), tik LT objektai. „Mano erdvės“ vėlesnis pratęsimas iki 12.08 pasibaigęs. Latvijos dizaino apdovanojimų rudens priėmimas baigtas, žiemos dar neprasidėjęs; tik LV objektai. Mišrūs portalai ir FOLD tikrinti pagal fizinę projekto vietą. Pilna registrų, mokamų bazių, archyvų ir sąlygų paketų aprėptis ribota; Jelgavniekiem adresai neprieinami. Patikra dalinė. Pakeitimai įrašyti į main ir nuskaityti atgal. Abu nauji pranešimai patvirtinti deliveries status sent ir sėkmingu Slack bot notifications Actions rezultatu. Pages publikavimas sėkmingas; tiesiogiai viešo domeno perskaityti nepavyko. Automatizacija palikta įjungta.",
     "limitations": [
-      "Pilna registrų rezultatų, sąlygų paketų, mokamų bazių ir dalies archyvų aprėptis nepatvirtinta.",
-      "IUB bendras puslapis be skaitomo turinio; EIS pakartotiniai skaitymai nepastovūs. Dalies portalų ir sąlygų PDF adresai neprieinami arba pateikia senas kopijas; alternatyvų rezultatai išvardyti prie šaltinių.",
-      "Viešo domeno tiesiogiai perskaityti nepavyko ir po įrašymo; Pages Actions publikavimas sėkmingas."
+      "Jelgavniekiem adresai neprieinami; dalies registrų ir archyvų aprėptis ribota.",
+      "Pilni sąlygų paketai neperskaityti. Sondeckių termino PDF nurodo 13:30 UTC+2, kortelė 13:30; gegužę PDF laikas atitinka 14:30 Europe/Vilnius, todėl būtina patikslinti.",
+      "Viešo domeno tiesiogiai perskaityti nepavyko; Pages Actions publikavimas sėkmingas."
     ],
     "site_verification": {
-      "index_commit": "5a452eb73395fc67d995886672dd6a254fd28ca4",
+      "index_commit": "9c1154fbcf47dfa3ef536600e73f0c40470e7d08",
       "index_readback": "matched",
       "cname": "konkursai.aimm.lt",
       "pages_conclusion": "success",
-      "pages_workflow_run_id": 50594637699,
-      "pages_source_commit": "0832069a69f1b7ba59a92218d4625d6dcdaef3d3",
-      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/50594637699",
+      "pages_workflow_run_id": 50748015040,
+      "pages_source_commit": "1c7d2a9cd4bc2b4f2f18779e2625c6350dcfaf20",
+      "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/50748015040",
       "live_site_read": "unavailable_via_web_tool",
-      "notification_delivery": "not_needed",
-      "outbox_readback": "unchanged",
-      "validation": "Iš GitHub atgal nuskaityto index.html JavaScript sintaksė ir DOM patikrinti: 5 LT konkursai, šalies filtras, paieška ir 52 dienų skaičius, filtruotas CSV, jo antraštė ir failo data, 1 apdovanojimas, 4 stebėjimo kortelės, 72 šaltiniai su LT / LV filtrais ir visi 5 skirtukai. Terminai >=28 dienų, unikalūs raktai; CSS ir CNAME išsaugoti."
+      "notification_delivery": "sent",
+      "notification_workflow_run_id": 50747970961,
+      "notification_workflow_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/50747970961",
+      "notification_workflow_conclusion": "success",
+      "outbox_readback": "matched",
+      "validation": "GitHub nuskaityto index.html JavaScript sintaksė ir DOM patikrinti: 7 eilutės, LT 6 / LV 1 filtrai, Sondeckių paieška ir 150 dienų, filtruotas CSV ir jo data, 73 šaltiniai (LT 36 / LV 37), visi 5 skirtukai, unikalūs raktai ir >=28 dienų terminai. CSS išsaugoti."
     },
     "automation_enabled": true
   },
@@ -189,7 +195,8 @@
       "project_country": "LV",
       "deadline": "2027-03-25",
       "first_seen": "2026-12-21",
-      "notification": "pending"
+      "notification": "sent",
+      "notified_at": "2026-12-21T07:03:45.923676+00:00"
     },
     {
       "key": "cvp:10956145",
@@ -198,7 +205,8 @@
       "project_country": "LT",
       "deadline": "2027-05-20",
       "first_seen": "2026-12-21",
-      "notification": "pending"
+      "notification": "sent",
+      "notified_at": "2026-12-21T07:03:48.441068+00:00"
     }
   ],
   "source_checks": [
@@ -769,26 +777,23 @@
     },
     {
       "key": "eis:182692",
-      "checked_at": "2026-12-20T07:07:59Z",
+      "checked_at": "2026-12-21T07:02:10Z",
       "deadline": "2026-11-30",
       "status": "expired",
       "official_url": "https://www.eis.gov.lv/EKEIS/Supplier/Procurement/182692",
-      "note": "2026.12.20 Oficiali alternatyvi EIS kortelė patvirtina 2026.11.30 11:00 terminą; lieka atrankos pastabose.",
-      "days_remaining": -20,
-      "last_confirmed_at": "2026-12-20"
+      "note": "2026.12.21 Alternatyvi EIS kortelė patvirtina pasibaigusį 2026.11.30 terminą. Liko -21 d.; lieka atrankos pastabose.",
+      "days_remaining": -21,
+      "last_confirmed_at": "2026-12-21"
     },
     {
       "key": "eis:182693",
-      "checked_at": "2026-12-07T07:04:45Z",
+      "checked_at": "2026-12-21T07:02:10Z",
       "deadline": "2026-11-30",
       "status": "expired",
       "official_url": "https://www.eis.gov.lv/EKEIS/Supplier/Procurement/182693",
-      "note": "2026.12.07 oficiali kortelė perskaityta; terminas 2026-11-30, nuo patikros -7 d. Lieka atrankos pastabose.",
-      "days_remaining": -7,
-      "last_confirmed_at": "2026-12-07",
-      "last_attempt_at": "2026-12-20T07:07:59Z",
-      "latest_attempt_status": "partial",
-      "latest_attempt_note": "2026.12.20 Kortelės pradžia pasiekta, tačiau termino pakartotinis skaitymas ir alternatyva nepavyko; paskutinė patvirtinta data išsaugota."
+      "note": "2026.12.21 Alternatyvi EIS kortelė patvirtina pasibaigusį 2026.11.30 terminą. Liko -21 d.; lieka atrankos pastabose.",
+      "days_remaining": -21,
+      "last_confirmed_at": "2026-12-21"
     },
     {
       "key": "https://eulsukdo-ecoart.com/en/",
@@ -812,13 +817,13 @@
     },
     {
       "key": "eis:184502",
-      "checked_at": "2026-12-20T07:07:59Z",
+      "checked_at": "2026-12-21T07:02:10Z",
       "deadline": "2027-01-11",
       "status": "below_minimum_days",
       "official_url": "https://www.eis.gov.lv/EKEIS/Supplier/Procurement/184502",
-      "note": "2026.12.20 IUB skelbimas patvirtina 2027.01.11 12:00 terminą (22 dienos). EIS pakartotinis skaitymas nepavyko, pilnas paketas neperskaitytas; lieka atrankos pastabose.",
-      "days_remaining": 22,
-      "last_confirmed_at": "2026-12-20",
+      "note": "2026.12.21 IUB skelbimas patvirtina nepakeistą darbų terminą. Liko 21 d.; lieka atrankos pastabose.",
+      "days_remaining": 21,
+      "last_confirmed_at": "2026-12-21",
       "country": "LV"
     },
     {
@@ -854,13 +859,13 @@
     },
     {
       "key": "eis:186809",
-      "checked_at": "2026-12-20T07:07:59Z",
+      "checked_at": "2026-12-21T07:02:10Z",
       "deadline": "2027-01-13",
       "status": "below_minimum_days",
       "official_url": "https://www.eis.gov.lv/EKEIS/Supplier/Procurement/186809",
-      "note": "2026.12.20 IUB skelbimas patvirtina 2027.01.13 14:00 terminą (24 dienos). Pilnas paketas neperskaitytas; lieka atrankos pastabose.",
-      "days_remaining": 24,
-      "last_confirmed_at": "2026-12-20",
+      "note": "2026.12.21 IUB skelbimas patvirtina nepakeistą darbų terminą. Liko 23 d.; lieka atrankos pastabose.",
+      "days_remaining": 23,
+      "last_confirmed_at": "2026-12-21",
       "country": "LV"
     },
     {
@@ -917,16 +922,16 @@
     },
     {
       "key": "https://tmr.gov.lv/lv/konkursi",
-      "checked_at": "2026-12-20T07:07:59Z",
+      "checked_at": "2026-12-21T07:02:10Z",
       "deadline": "2027-01-06",
       "time": "14:00",
       "timezone": "Europe/Riga",
       "status": "below_minimum_days",
       "country": "LV",
       "official_url": "https://tmr.gov.lv/lv/konkursi",
-      "days_remaining": 17,
-      "note": "2026.12.20 Oficiali organizatoriaus skiltis patvirtina 2027.01.06 14:00 terminą Siguldoje (17 dienų); sąlygų PDF ir alternatyvos šįkart nepasiekiami.",
-      "last_confirmed_at": "2026-12-20"
+      "days_remaining": 16,
+      "note": "2026.12.21 Organizatoriaus skiltis patvirtina 2027.01.06 14:00, sąlygų PDF neprieinamas. Liko 16 d.; lieka atrankos pastabose.",
+      "last_confirmed_at": "2026-12-21"
     },
     {
       "key": "eis:188167",
@@ -2886,6 +2891,44 @@
         "validation": "Iš GitHub atgal nuskaityto index.html JavaScript sintaksė ir DOM patikrinti: 5 LT konkursai, šalies filtras, paieška ir 52 dienų skaičius, filtruotas CSV, jo antraštė ir failo data, 1 apdovanojimas, 4 stebėjimo kortelės, 72 šaltiniai su LT / LV filtrais ir visi 5 skirtukai. Terminai >=28 dienų, unikalūs raktai; CSS ir CNAME išsaugoti."
       },
       "automation_enabled": true
+    },
+    {
+      "started_at": "2026-12-21T06:58:40Z",
+      "finished_at": "2026-12-21T07:05:09Z",
+      "status": "partial",
+      "checked_source_count": 73,
+      "total_source_count": 73,
+      "successful_source_count": 18,
+      "partial_source_count": 54,
+      "unavailable_source_count": 1,
+      "new_competition_keys": [
+        "eis:188167",
+        "cvp:10956145"
+      ],
+      "notification_status": "sent",
+      "error_summary": "Aplankyti visi 72 pradinio šios patikros katalogo šaltiniai ir vienas naujai pridėtas oficialus EIS užsakovo profilis: iš viso 73, iš jų 18 patikrintų pagal prieinamą turinį, 54 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.18. Lentelėje 7 konkursai (LT 6 / LV 1), 1 apdovanojimas ir 4 stebėjimo įrašai. Nauji: Rygos centrinio turgaus architektūros ir dizaino koncepcija, EIS 188167 / RN 2026/ 2, iki 2027.03.25 16:00 Europe/Riga (94 dienos), 50 000 € premijų ir paskatinimų fondas; Sondeckių skulptūrinė grupė Šiauliuose, CVP IS 10956145, iki 2027.05.20 (150 dienų), 11 000 € premijų. Fizinių objektų vietos LV ir LT patvirtintos oficialiais šaltiniais. Rygos IUB turi pirmenybę prieš nevienodas katalogų valandas. Sondeckių oficialus PDF rodo 13:30 UTC+2, t. y. gegužę 14:30 Lietuvos laiku, o kortelė – 13:30; laiką būtina patikslinti. Abiejų pilni sąlygų paketai neprieinami, ankstesnė privaloma registracija nepatvirtinta. Nežinomi honorarai neišgalvoti; Sondeckių 200 000 € yra bendra vertė, ne atskiras honoraras. Likusių penkių oficialūs skelbimai patvirtina nepakeistus terminus: Tauralaukis 30 dienų, Šiauliai 39, Bagaslaviškis 51, Birštonas ir Gargždai po 67. Ulbrokai liko 21 diena, Daugpiliui 23, Turaidai 16; negrąžinti į aktualius. Abiejų Jelgavos mokyklų EIS alternatyvos patvirtina pasibaigusį 11.30 terminą. Barona g. 84 privalomas I etapas pasibaigęs. „Auksinės paletės“ registracijai liko 10 dienų, darbams 40; tik LT interjerai. JUNG terminas 2027.02.12 (53 dienos), tik LT objektai. „Mano erdvės“ vėlesnis pratęsimas iki 12.08 pasibaigęs. Latvijos dizaino apdovanojimų rudens priėmimas baigtas, žiemos dar neprasidėjęs; tik LV objektai. Mišrūs portalai ir FOLD tikrinti pagal fizinę projekto vietą. Pilna registrų, mokamų bazių, archyvų ir sąlygų paketų aprėptis ribota; Jelgavniekiem adresai neprieinami. Patikra dalinė. Pakeitimai įrašyti į main ir nuskaityti atgal. Abu nauji pranešimai patvirtinti deliveries status sent ir sėkmingu Slack bot notifications Actions rezultatu. Pages publikavimas sėkmingas; tiesiogiai viešo domeno perskaityti nepavyko. Automatizacija palikta įjungta.",
+      "limitations": [
+        "Jelgavniekiem adresai neprieinami; dalies registrų ir archyvų aprėptis ribota.",
+        "Pilni sąlygų paketai neperskaityti. Sondeckių termino PDF nurodo 13:30 UTC+2, kortelė 13:30; gegužę PDF laikas atitinka 14:30 Europe/Vilnius, todėl būtina patikslinti.",
+        "Viešo domeno tiesiogiai perskaityti nepavyko; Pages Actions publikavimas sėkmingas."
+      ],
+      "site_verification": {
+        "index_commit": "9c1154fbcf47dfa3ef536600e73f0c40470e7d08",
+        "index_readback": "matched",
+        "cname": "konkursai.aimm.lt",
+        "pages_conclusion": "success",
+        "pages_workflow_run_id": 50748015040,
+        "pages_source_commit": "1c7d2a9cd4bc2b4f2f18779e2625c6350dcfaf20",
+        "pages_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/50748015040",
+        "live_site_read": "unavailable_via_web_tool",
+        "notification_delivery": "sent",
+        "notification_workflow_run_id": 50747970961,
+        "notification_workflow_url": "https://github.com/mikula8989/architecture-competitions-lt-lv/actions/runs/50747970961",
+        "notification_workflow_conclusion": "success",
+        "outbox_readback": "matched",
+        "validation": "GitHub nuskaityto index.html JavaScript sintaksė ir DOM patikrinti: 7 eilutės, LT 6 / LV 1 filtrai, Sondeckių paieška ir 150 dienų, filtruotas CSV ir jo data, 73 šaltiniai (LT 36 / LV 37), visi 5 skirtukai, unikalūs raktai ir >=28 dienų terminai. CSS išsaugoti."
+      },
+      "automation_enabled": true
     }
   ],
   "last_confirmed_records": {
@@ -2942,7 +2985,7 @@
       "deadline": "2027-01-11",
       "time": "12:00",
       "timezone": "Europe/Riga",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-21",
       "prize": 18000,
       "prizeText": "18 000 € su PVM",
       "prizeNote": "I / II / III: 9 000 / 5 000 / 4 000 € su PVM; žiuri gali perskirstyti išlaikydama bendrą fondą.",
@@ -2972,7 +3015,7 @@
           "https://www.ropazi.lv/lv/iepirkums/sabiedriba-balstitu-socialo-pakalpojumu-un-makslas-un-muzikas-skolas-komplekss-ulbroka-attistibas-koncepcijas-un-generalplana-izstrade-instituta-iela-3-ulbroka-stopinu-pagasta-ropazu-novada"
         ]
       ],
-      "verification_note": "2026.12.20 IUB skelbimas patvirtina 2027.01.11 12:00 terminą (22 dienos). EIS pakartotinis skaitymas nepavyko, pilnas paketas neperskaitytas; lieka atrankos pastabose."
+      "verification_note": "2026.12.21 IUB skelbimas patvirtina nepakeistą darbų terminą. Liko 21 d.; lieka atrankos pastabose."
     },
     "cvp:9116007": {
       "id": "alytus",
@@ -3124,7 +3167,7 @@
       "deadline": "2026-11-30",
       "time": "11:00",
       "timezone": "Europe/Riga",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-21",
       "prize": 10000,
       "prizeText": "10 000 € be PVM",
       "prizeNote": "I / II / III: 7 000 / 2 000 / 1 000 € · fiziniams asmenims išskaičiuojami taikomi mokesčiai",
@@ -3154,7 +3197,7 @@
           "https://www.jelgavasnovads.lv/lv/jaunums/izsludinati-metu-konkursi-aizupes-pamatskolas-un-ozolnieku-vidusskolas-piebuvem"
         ]
       ],
-      "verification_note": "2026.12.20 Oficiali alternatyvi EIS kortelė patvirtina 2026.11.30 11:00 terminą; lieka atrankos pastabose."
+      "verification_note": "2026.12.21 Alternatyvi EIS kortelė patvirtina pasibaigusį 2026.11.30 terminą. Liko -21 d.; lieka atrankos pastabose."
     },
     "eis:182693": {
       "id": "aizupe",
@@ -3167,7 +3210,7 @@
       "deadline": "2026-11-30",
       "time": "11:00",
       "timezone": "Europe/Riga",
-      "checked_at": "2026-11-03",
+      "checked_at": "2026-12-21",
       "prize": 10000,
       "prizeText": "10 000 € be PVM",
       "prizeNote": "I / II / III: 7 000 / 2 000 / 1 000 € · fiziniams asmenims išskaičiuojami taikomi mokesčiai",
@@ -3197,7 +3240,7 @@
           "https://www.jelgavasnovads.lv/lv/jaunums/izsludinati-metu-konkursi-aizupes-pamatskolas-un-ozolnieku-vidusskolas-piebuvem"
         ]
       ],
-      "verification_note": "2026.11.02 oficialioje CVP IS / EIS kortelėje patikrintas atvirumas ir terminas; nepasikeitė. Sąlygų dokumentų paketai nepasiekiami; kitos sąlygos ir sumos pagal paskutinę perskaitytą redakciją."
+      "verification_note": "2026.12.21 Alternatyvi EIS kortelė patvirtina pasibaigusį 2026.11.30 terminą. Liko -21 d.; lieka atrankos pastabose."
     },
     "cvp:9358433": {
       "id": "utena",
@@ -3431,7 +3474,7 @@
       "deadline": "2027-01-13",
       "time": "14:00",
       "timezone": "Europe/Riga",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-21",
       "prize": 6000,
       "prizeText": "6 000 €",
       "prizeNote": "I / II / III: 3 000 / 2 000 / 1 000 €. IUB PVM nenurodytas.",
@@ -3443,7 +3486,7 @@
       "questions": "Klausimų terminas peržiūrėtuose skelbimuose nenurodytas.",
       "registration": "Ankstesnio atskiro privalomos registracijos ar apžiūros termino peržiūrėtose kortelėse nenurodyta. Pilno sąlygų paketo perskaityti nepavyko.",
       "next": "Oficialus terminas 2027-01-13 14:00; nuo 2026.12.20 patikros liko 24 dienos. Mažiau nei 28 dienos.",
-      "verification_note": "2026.12.20 IUB skelbimas patvirtina 2027.01.13 14:00 terminą (24 dienos). Pilnas paketas neperskaitytas; lieka atrankos pastabose.",
+      "verification_note": "2026.12.21 IUB skelbimas patvirtina nepakeistą darbų terminą. Liko 23 d.; lieka atrankos pastabose.",
       "links": [
         [
           "EIS · 186809",
