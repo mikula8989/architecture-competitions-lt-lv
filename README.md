@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-21**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-18 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-22**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-19 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -9,7 +9,7 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 ## Turinys
 
 - 7 projektų konkursai pagrindinėje lentelėje (LT 6, LV 1).
-- 73 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 29 papildomi).
+- 74 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 30 papildomų).
 - 1 įgyvendintų darbų apdovanojimų konkursas.
 - 4 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
 - Paieška, šalies ir srities filtrai, rikiavimas, vietinė konkursų atranka bei CSV eksportas.
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Daugpilio kultūrinės lauko erdvės konkursas iki 2027-01-13 14:00 Europe/Riga perkeltas į atrankos pastabas: 2026-12-17 liko 27 dienos. Aktualioje lentelėje yra LT ir LV konkursų. Ulbrokos konkursas iki 2027-01-11 12:00 perkeltas į atrankos pastabas: 2026-12-15 liko 27 dienos. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-22
+
+Aplankyti visi 73 šios patikros pradžioje kataloge buvę LT/LV šaltiniai ir naujas oficialus Rygos centrinio turgaus šaltinis: iš viso 74, iš jų 15 patikrintų pagal prieinamą turinį, 56 iš dalies, 3 nepasiekiami. Atrankos riba 2027.01.19. Lentelėje lieka 7 konkursai (LT 6 / LV 1), 1 apdovanojimas ir 4 stebėjimo įrašai. Naujų tinkamų patvirtintų konkursų neaptikta; boto eilė nepildoma. Oficialios LT kortelės ir skelbimų PDF bei Rygos IUB patvirtina nepakeistus terminus: Tauralaukis 29 dienos, Šiauliai 38, Bagaslaviškis 50, Birštonas ir Gargždai po 66, Rygos centrinis turgus 93, Sondeckių skulptūrinė grupė 149. Rygos savivaldybės 12.21 publikacija patikslina 50 000 € premijų ir paskatinimų fondą be PVM bei konkurso apimtį: mėsos paviljonas neįtrauktas. Tai jau žinomas konkursas, pakartotinai nesiunčiamas. Sondeckių PDF nurodo 13:30 UTC+2 (gegužę 14:30 Europe/Vilnius), kortelė – 13:30; laiką būtina patikslinti. Pilni sąlygų paketai neperskaityti, ankstesnės privalomos registracijos nepatvirtintos, nežinomos sumos neišgalvotos. Ulbrokai liko 20 dienų, Daugpiliui 22, Turaidai 15; lieka atrankos pastabose. Turaidos sąlygų PDF 3.1 p. perskaitytas, terminas 2027.01.06 14:00. Abiejų Jelgavos mokyklų EIS alternatyvos patvirtina pasibaigusį 11.30 terminą. JUNG iki 2027.02.12 liko 52 dienos; tik LT objektai. „Auksinės paletės“ registracijai liko 9 dienos, darbams 39; tik LT interjerai. „Mano erdvės“ pratęsimas iki 12.08 pasibaigęs. Latvijos dizaino apdovanojimų rudens priėmimas baigtas, žiemos dar neprasidėjęs; tik LV objektai. Naujausi Archnews įrašai sutikrinti oficialiuose registruose: įprastos projektavimo ir planavimo paslaugos, projekto konkurso nepatvirtinta. Mišrūs portalai ir FOLD tikrinti pagal fizinę projekto vietą. RDPAD, Jelgavniekiem ir naujas turgaus šaltinis neprieinami; bandytos alternatyvos ir paieška. Dalies portalų kopijos senos, pilna registrų, mokamų bazių bei archyvų aprėptis ribota. BKUS stebėjimo įrašo ankstesnė tikroji patikros data išsaugota, pažymėtas naujas nesėkmingas bandymas. Patikra dalinė.
 
 ## Patikra · 2026-12-21
 
