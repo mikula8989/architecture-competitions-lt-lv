@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-25**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-22 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-26**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-23 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Daugpilio kultūrinės lauko erdvės konkursas iki 2027-01-13 14:00 Europe/Riga perkeltas į atrankos pastabas: 2026-12-17 liko 27 dienos. Aktualioje lentelėje yra LT ir LV konkursų. Ulbrokos konkursas iki 2027-01-11 12:00 perkeltas į atrankos pastabas: 2026-12-15 liko 27 dienos. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-26
+
+Aplankyti visi 75 katalogo LT/LV šaltiniai: 14 patikrintų pagal prieinamą turinį, 60 iš dalies, 1 nepasiekiamas. Atrankos riba 2027.01.23. Lieka 6 projektų konkursai (LT 5 / LV 1), 1 apdovanojimas ir 5 stebėjimo įrašai. Naujų tinkamų patvirtintų projektų konkursų neaptikta; boto eilė nepildoma. Penkių LT konkursų oficialios kortelės bei skelbimų PDF ir Rygos turgaus IUB/EIS patvirtina nepakeistus terminus: Šiauliai 34 d., Bagaslaviškis 46 d., Birštonas ir Gargždai po 62 d., Rygos centrinis turgus 89 d., Sondeckių grupė 145 d. Žinomų sumų pakeitimų nepatvirtinta. Rygos turgaus EIS kortelė po pradinių klaidų perskaityta per užsakovo nuorodą: 03.25 16:00, pateikimo vieta Rygoje, kalbos LV/EN. Užsakovas patvirtina 50 000 € be PVM fondą. Keturių LT konkursų pilnų dokumentų sąrašai neprieinami, Šiaulių sąrašas skaitomas; pilni paketai neperskaityti. Sondeckių PDF 13:30 UTC+2 gegužę atitinka 14:30 Europe/Vilnius, kortelėje 13:30; būtina patikslinti. Barona g. 84 LAS atnaujinimas bei atskira 12.23 naujiena perskaityti: II etapas leidžiamas kitiems interesantams, tačiau senas susietas 11.19 PDF reikalauja I etapo paraiškos ir 7.1 p. darbų data neužpildyta. Nauja 12.18 redakcija nepatvirtinta, konkurso ir www adresai neprieinami; lieka stebėjime. Naujausi Archnews 11020118, 10908291 ir 11008911 sutikrinti CVP IS: projektavimo paslaugos, projekto konkurso nepatvirtinta; pirmojo ir trečiojo PDF neprieinami. Pirkimų radaro 12.25 kopijoje 94 pirkimai, rodomi 60; LV CPV 71 kataloge 90. Pilna bazių aprėptis ribota. Tauralaukiui liko 25 d., Ulbrokai 16 d., Daugpiliui 18 d., Turaidai 11 d.; lieka pastabose. Turaidos terminas patvirtintas IUB, PDF ir alternatyva neprieinami. Mokyklų EIS 11.30 terminai pasibaigę. JUNG iki 2027.02.12 (48 d.), tik LT objektai. „Auksinės paletės“ registracijai liko 5 d., darbams 35 d.; tik LT interjerai. Latvijos dizaino apdovanojimų rudens priėmimas baigtas, žiemos dar neprasidėjęs; tik LV objektai. Mišrūs portalai ir FOLD gruodžio #3 tikrinti pagal fizinę projekto vietą; nepatvirtintos vietos neįtrauktos. Jelgavniekiem neprieinamas; LMA straipsnis ir alternatyva neveikė, pradinis puslapis skaitomas. OPP katalogo adresas patikslintas į pasiekiamą paieškos formą. Kai kurios portalų kopijos senos, registrų ir archyvų aprėptis ribota. Patikra dalinė.
 
 ## Patikra · 2026-12-25
 
