@@ -1,6 +1,6 @@
 # Architektūros konkursai · LT / LV
 
-Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-29**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-26 arba vėliau**.
+Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomenys tikrinti **2026-12-30**. Į pagrindinį sąrašą įtraukti oficialiai patvirtinti projektų konkursai, kurių darbų pateikimo data yra **2027-01-27 arba vėliau**.
 
 ## Geografinė atranka
 
@@ -9,8 +9,8 @@ Lietuvos ir Latvijos architektūros bei urbanistikos konkursų apžvalga. Duomen
 ## Turinys
 
 - 6 projektų konkursai pagrindinėje lentelėje (LT 5, LV 1).
-- 75 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 31 papildomas).
-- 1 įgyvendintų darbų apdovanojimų konkursas.
+- 76 Lietuvos ir Latvijos šaltinių katalogas (44 pradiniai ir 32 papildomi).
+- 2 įgyvendintų darbų apdovanojimų konkursai.
 - 5 nepatvirtinti ar papildomo patikslinimo reikalaujantys kvietimai.
 - Paieška, šalies ir srities filtrai, rikiavimas, vietinė konkursų atranka bei CSV eksportas.
 
@@ -25,6 +25,10 @@ Tai momentinė apžvalga, o ne automatiškai atnaujinamas registras. Prie kiekvi
 Prizų fondas, projektavimo honoraras ir statybos / realizacijos biudžetas pateikti atskirai. Nežinomos sumos nežymimos nuliu. Daugpilio kultūrinės lauko erdvės konkursas iki 2027-01-13 14:00 Europe/Riga perkeltas į atrankos pastabas: 2026-12-17 liko 27 dienos. Aktualioje lentelėje yra LT ir LV konkursų. Ulbrokos konkursas iki 2027-01-11 12:00 perkeltas į atrankos pastabas: 2026-12-15 liko 27 dienos. Ankstesni mokyklų priestatų konkursai saugomi atrankos istorijoje.
 
 Duomenys ir puslapio stiliai įtraukti į `index.html`; konkursai aprašyti masyve `competitions`, šaltiniai – `sources`, papildomi kvietimai – `watch`.
+
+## Patikra · 2026-12-30
+
+Aplankyti visi 75 iki šios patikros kataloge buvę LT/LV šaltiniai ir naujas oficialus NAA šaltinis: iš viso 76 (14 patikrintų pagal prieinamą turinį, 61 iš dalies, 1 nepasiekiamas). Atrankos riba 2027.01.27. Lieka 6 projektų konkursai (LT 5 / LV 1), 2 apdovanojimai ir 5 stebėjimo įrašai. Naujas NAA 2027 kvietimas iki 2027.03.31 (91 d.) įtrauktas tik Lietuvos fiziniams objektams; organizatoriaus pranešimas ir LAR kvietimas patvirtina terminą, pilna aktuali E-TAR redakcija ir paraiškos formos turinys neperskaityti. Tai apdovanojimas, boto eilė nepildoma. Naujų patvirtintų projektų konkursų neaptikta. Penkių LT konkursų oficialios kortelės ir PDF bei Rygos turgaus IUB/EIS patvirtina terminus: Šiauliai 30 d., Bagaslaviškis 42 d., Birštonas ir Gargždai po 58 d., Rygos centrinis turgus 85 d., Sondeckių grupė 141 d. Patvirtinti 25 000 €, 14 000 €, 50 000 € be PVM ir 11 000 € premijų fondai išlieka atskirti nuo bendrų pirkimų verčių; kitų premijų ir atskirų honorarų nepatvirtinta. Keturių LT konkursų pilnų sąlygų sąrašai neprieinami; Šiaulių sąrašas ir Rygos EIS kortelė skaitomi, pilni paketai neperskaityti. Sondeckių kortelės 13:30 ir PDF 13:30 UTC+2 neatitikimas išlieka. Filaretų g. 19 iki 01.19 liko 20 d., Tauralaukiui 21 d., Ulbrokai 12 d., Daugpiliui 14 d., Turaidai 7 d.; lieka pastabose. Mokyklų EIS 11.30 ir LMA 12.15 terminai pasibaigę. Barona g. 84 LAS atnaujinimas ir 12.23 žinia perskaityti: susietame 11.19 PDF 7.1 p. darbų data tebėra neužpildyta, nauja 12.18 redakcija nepatvirtinta. Konkurso ir www adresai neprieinami; lieka stebėjime. JUNG terminas 2027.02.12 (44 d.), tik LT objektai. Auksinės paletės privalomai registracijai liko 1 d., darbams 31 d. Latvijos dizaino apdovanojimų rudens priėmimas baigėsi, žiemos dar neprasidėjęs; tik LV objektai. Pirkimų radaro kopijos rodo 92–96, LV CPV 71 katalogas 86 įrašus; pilna bazių aprėptis ribota. Mišrūs portalai tikrinti pagal fizinę vietą. Jelgavniekiem straipsnis ir pradinis puslapis neprieinami, ZZ alternatyva pasiekta. Kai kurios portalų kopijos senos; pilna registrų ir archyvų aprėptis nepatvirtinta. Patikra dalinė.
 
 ## Patikra · 2026-12-29
 
